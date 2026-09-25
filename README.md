@@ -1,3 +1,5 @@
+> **Free beta deployment:** Start with `START-HERE.txt`. Manual Render Free Web Service uses `npm run start:render-free`; paid `render.yaml` is an optional alternative. Database must be hosted separately.
+
 > **InfinityFree + Render edition:** Start with `DEPLOY-START-HERE.txt`. The full static frontend goes to InfinityFree; Render runs the web API, private API, bot and PostgreSQL. Render resources are PAID. No account has been deployed automatically. Existing local `node server.js` usage is retained.
 
 # Prix v3 — Day22

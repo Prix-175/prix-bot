@@ -1,0 +1,8 @@
+Free beta update verified on 2026-09-25.
+PASS: 5 config/supervisor tests with real fixture child processes.
+PASS: 14 split gateway/browser transport logic tests.
+PASS: gateway API bundle build.
+PASS: HTTP integration with real backend/repositories/PGlite SQL; Discord mocked.
+PASS: all 648 bot command source files unchanged.
+NOT RUN: live Render resources/Discord, browser visual checks, 512 MB load test.
+No actual credentials or cloud database supplied. Account deployment remains pending.

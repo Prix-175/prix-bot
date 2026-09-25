@@ -2,6 +2,7 @@
 import { createServer } from "node:http";
 export function startHealthServer({
   port,
+  host = process.env.HEALTH_HOST || "0.0.0.0",
   client,
   pool
 }) {
@@ -29,7 +30,7 @@ export function startHealthServer({
       }));
     }
   });
-  server.listen(port, "0.0.0.0");
+  server.listen(port, host);
   return {
     close: () => new Promise(resolve => server.close(resolve))
   };

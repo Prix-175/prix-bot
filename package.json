@@ -13,7 +13,7 @@
     "shared"
   ],
   "scripts": {
-    "start": "node server.js",
+    "start": "node scripts/start.js",
     "dev": "node scripts/dashboard.js dev",
     "dev:dashboard": "node scripts/dashboard.js dev",
     "build": "npm run typecheck && node scripts/dashboard.js build",
@@ -39,7 +39,10 @@
     "start:web-api": "node gateway/src/index.mjs",
     "test:split": "node scripts/build-split.js api-only && node --test tests/split-deployment.test.mjs tests/split-transport.test.mjs",
     "typecheck:frontend": "tsc --project frontend/tsconfig.json --noEmit",
-    "test:split-http": "node scripts/build-split.js && node tests/split-http-smoke.mjs"
+    "test:split-http": "node scripts/build-split.js && node tests/split-http-smoke.mjs",
+    "start:render-free": "node scripts/render-free.js",
+    "build:render-free": "node scripts/build-split.js api-only",
+    "test:render-free": "node --test tests/render-free.test.mjs"
   },
   "devDependencies": {
     "@electric-sql/pglite": "^0.5.8",

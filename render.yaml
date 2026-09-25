@@ -1,3 +1,5 @@
+# NO CARD? Use manual Free Web Service; see deployment/free/START.txt.
+# This legacy multi-service Blueprint is PAID. Do not apply for free beta.
 # PAID DEPLOYMENT. Review Render's resource/usage estimate before applying.
 # One bot instance, one API, one web API gateway. No autoscaling or payment activation.
 # The free Key Value instance holds cache/invalidation messages, not user records.

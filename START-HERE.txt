@@ -1,23 +1,21 @@
-PRIX — ONE COMPLETE DEPLOYMENT PACKAGE
+PRIX — ONE COMPLETE PACKAGE, FREE WEB SERVICE BETA
 
-Bas isi ZIP ko new folder mein extract karo. Old folder ko overwrite mat karo.
+For the no-card testing route use deployment/free/START.txt.
+Ready website is included at frontend/dist. No second download needed.
 
-Isme sab included hai:
-- bot/                     Discord bot
-- backend/ + gateway/      Render APIs and login
-- dashboard/ + frontend/   Website source
-- frontend/dist/           READY website upload files
-- database/                PostgreSQL migrations
-- render.yaml              Render setup
+Render settings after this updated code is pushed:
+  Runtime: Node
+  Root Directory: blank
+  Build: npm ci --include=dev && npm run build:render-free
+  Start: npm run start:render-free
+  Instance: Free
 
-1. GitHub/Render ke liye: project source use karo. render.yaml root mein hai.
-2. InfinityFree ke liye: ONLY frontend/dist ke CONTENTS htdocs mein upload karo.
-3. Website ka Render API URL: frontend/dist/prix-config.js mein set karna hai.
-   Is file mein sirf PUBLIC URL aayega, koi password ya token nahi.
-4. Secrets Render Environment mein. Website folder mein .env mat upload karna.
+Environment variable list: deployment/free/env.example.
+Cloud PostgreSQL is REQUIRED; old local .env cannot connect to your PC from Render.
+Render Free Postgres is temporary (30 days), not permanent free storage.
+The Free Web Service can sleep: bot, reminders and moderation stop while asleep.
 
-Full exact steps: DEPLOY-START-HERE.txt.
-Ek hi download hai; hosting destinations Render aur InfinityFree alag rahenge.
-Render configuration PAID services banati hai. Cost review karke hi Apply karo.
-Local database automatic transfer nahi hota; DATA-MOVE instructions included.
-Is package ne tumhare accounts par kuch deploy nahi kiya hai.
+render.yaml is the OLD PAID alternative; don't deploy that Blueprint for free beta.
+Full paid instructions retained in DEPLOY-START-HERE.txt for optional future use.
+Existing bot commands, local node server.js, and disabled billing are preserved.
+No cloud account, payment, database or live bot connection was changed here.

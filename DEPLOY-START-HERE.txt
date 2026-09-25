@@ -1,3 +1,6 @@
+PAID MULTI-SERVICE ALTERNATIVE ONLY.
+For FREE WEB SERVICE testing use deployment/free/START.txt instead.
+
 PRIX — INFINITYFREE FRONTEND + RENDER BACKEND (Day22 baseline)
 
 The package is prepared; it has NOT been deployed to your accounts.
