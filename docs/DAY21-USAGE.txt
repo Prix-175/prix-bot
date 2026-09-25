@@ -1,0 +1,80 @@
+DAY21 — COMMAND EXAMPLES
+
+Replace ! with your server prefix. Use real channel mentions when selecting channels.
+The number returned by the command may differ from #1 in these examples.
+
+REMINDERS
+!reminder 10 "Check the event"
+!reminders list
+!reminders show #1
+!reminders edit #1 "Updated reminder text"
+!reminders channel #1 #general
+!reminders reschedule #1 15
+!reminders cancel #1
+
+Slash equivalents: /reminders add, /reminders show, /reminders channel, etc.
+Reminders are managed by their creator. The chosen channel must be accessible
+to both the creator and Prix. No DM fallback is used if delivery fails.
+/extra timer uses the same channel-based delivery.
+
+ANNOUNCEMENTS & EMBEDS
+This is the existing embeds category, now clearly grouped with announcement tools.
+Staff need Manage Server and access to the target channel; Prix needs Send Messages
+and Embed Links. All these features are free in Day21.
+
+1. Create a reusable design:
+   !embeds create "Server update" "Our community event starts this evening."
+   The reply returns a saved embed number, for example #1.
+
+2. Customize it:
+   !embeds color #1 #7955ef
+   !embeds image #1 https://example.com/banner.png
+   !embeds field-add #1 "Time" "7 PM IST"
+   !embeds button-add #1 "Read more" https://example.com
+   !embeds footer #1 "Prix community"
+
+3. Preview and post now:
+   !announcement preview #1
+   !announcement send #1 #announcements
+
+4. Schedule for later instead:
+   !announcement create name:"Event post" text:"Event update" channel:#announcements minutes:30 template:#1
+   This returns an ANNOUNCEMENT number, separate from the saved EMBED number.
+   Without template, the text is sent as a plain announcement.
+   The embed design is copied when scheduled; editing the original later does
+   not silently change a queued post.
+
+5. Manage scheduled posts:
+   !announcement list
+   !announcement show #1
+   !announcement pause #1
+   !announcement reschedule #1 60
+   !announcement template id:#1 template:#2
+   !announcement cancel #1
+   !announcement delete #1 true
+   !announcement history
+
+/announcement edit replaces the scheduled content with plain text. To attach
+an embed again, use /announcement template. A send interrupted during a crash
+is marked failed for manual review rather than blindly duplicated.
+
+You can still use /embeds send. Existing /embeds import and export support manual
+JSON designs. Images, thumbnails, fields and link buttons retain their existing
+validation and Discord limits. A Discord embed has a colour accent, not an arbitrary
+background canvas. Links and image hosting must be real URLs you control or trust.
+
+SHORT NUMBERS
+#1 or 1 works for community records: reminders, notes, polls, suggestions, tasks,
+knowledge entries, events, embeds, announcements, custom responses and panels.
+Marketplace listings and temporary-ban records also accept short numbers.
+Numbers are permanent within a server and record type; deleting #1 does not
+rename #2. Ownership and server isolation still apply. Existing UUID references
+remain compatible. Discord user/role/channel IDs remain Discord IDs; mentions
+are usually easier. Moderation cases already use numeric case IDs.
+
+DM BEHAVIOR
+Normal command replies stay in the invoking channel. Private notes/tasks, backups,
+private logs and moderation history should use slash commands: the response is
+visible only to you in Discord. Those prefix commands show a private-slash hint
+instead of sending a DM or publishing sensitive content.
+Moderation notifications and explicit mail/DM actions have not been removed.

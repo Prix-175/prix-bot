@@ -1,0 +1,89 @@
+DAY17 — BOTH BLUEPRINTS COMPARED WITH THE EXISTING PROJECT
+
+Rule: Day16 remains the base. No command, tier, saved data, editor, support flow or
+checkout demo is removed just because it is absent from a drawing. The diagrams describe
+architecture targets, not proof that a free provider account or 200 commands/sec is ready.
+
+HOSTING BLUEPRINT (9 PAGES)
+1. Public web + persistent Gateway + API + PostgreSQL/Redis + worker:
+   IMPLEMENTED structure. Existing dashboard stays separate. Dedicated worker added.
+2. Deployment locations / HTTPS:
+   ADDED production Compose, Caddy, environment separation and deployment launcher.
+   KEPT Cloudflare Worker/Vinext rather than converting to static Pages and losing OAuth.
+   EXTERNAL: provisioned host, domain/DNS, TLS, deployed Worker, provider eligibility/quotas.
+3. Burst handling:
+   KEPT immediate slash defer, cooldowns and Discord.js REST handling.
+   ADDED bounded command queue, per-guild slots, pending expiry/busy reply and metrics.
+   ADDED synthetic local queue probe; NOT a sustained Discord load-capacity certification.
+4. Data:
+   KEPT PostgreSQL, indexes, transactions, versioned settings, caches, batched metrics.
+   ADDED query/idle-transaction timeouts, production restricted DB role and optional metrics
+   retention (off by default; existing history is preserved). Existing audit/community retention remains intact. No mass member import.
+   EXTERNAL: object storage for future uploaded media; current URL-based media retained.
+5. Payment:
+   KEPT Day16 public no-money demo and private owner test flow. No real payment collection.
+   LIVE remains pending eligible merchant/operator, provider adapter and verification.
+6. Email:
+   KEPT PostgreSQL outbox, support reports, verified sender + Reply-To, opt-in updates,
+   hashed one-use verification code and retries. ADDED separate mail/maintenance worker.
+   Existing code verification stays immediate, preventing expired queued code delivery.
+   Provider acceptance is not delivery; delivered/bounced webhooks remain future work.
+   EXTERNAL: sender/domain verification, provider quota and receiving support inbox.
+7. Security:
+   KEPT OAuth state/cookies, guild authorization, owner checks, CSRF, input/URL checks,
+   command role hierarchy and permission enforcement. ADDED production non-root app
+   containers, read-only filesystem/capability restrictions and closed DB/Redis ports.
+   EXTERNAL: host firewall/SSH policy, MFA, patching, monitoring and secret management.
+8. Operations:
+   ADDED heartbeat/queue/memory/event-loop monitoring, owner operations page, encrypted
+   pg_dump script, authenticated disposable restore drill, daily timer templates and
+   separate production volumes. Existing single local launcher retained.
+   EXTERNAL: run real restore drill with Docker, off-host copy, disk/backup-age alerts,
+   reboot/TLS/host recovery tests. Timer is a template, not installed by this ZIP.
+9. Growth:
+   MAINTAINED service boundaries with a documented sharding/worker/DB migration path.
+   Current launch is one bot process; no fake multi-region/high-availability/sharding claim.
+
+FRONTEND BLUEPRINT (9 PAGES)
+1. Four surfaces:
+   KEPT visitor, guild manager, private owner and Discord member behavior.
+2. Marketing:
+   KEPT logo/theme/landing/plans/legal/contact/beta. ADDED Features and Docs with real
+   catalog content and navigation. No unsupported music availability is advertised.
+3. Login/server selection:
+   KEPT per-guild checks, delegated access, authorized server directory and Discord OAuth.
+   ADDED workspace view/category deep links; server switch retains current section and
+   confirms draft discard. Old behavior of explicitly delegated roles is preserved.
+   A new fine-grained reduced staff-role permission model is NOT silently introduced.
+4. Shell:
+   ADDED Overview, breadcrumb labels, real recorded activity dropdown and mobile drawer.
+   KEEP purple/cyan theme, search, appearance, logs, Plan Maker and all category controls.
+5. Overview:
+   ADDED saved module count, plan/expiry, heartbeat, Gateway latency, own-guild usage/errors,
+   average result timing, configuration checklist, recommendations and recent audit records.
+   Unknown/stale snapshots are labelled honestly; Refresh fetches a new authorized snapshot.
+6. Commands:
+   KEPT every existing handler and usage/editor controls. ADDED alias search, state/plan/
+   configured filters, A-Z/category sort, 20-item pagination and bulk-action confirmation.
+   ADDED module plan availability + actual category usage. No invented health or quota bars.
+   Sorting by popularity/recent edits and a universal per-command quota meter are not added;
+   existing data does not reliably supply all those fields.
+7. Settings/save:
+   KEPT general settings, channels/roles, AutoMod, tickets and high-end embed editor.
+   ADDED leave-link/shared Back/preview guards and browser history state. Internal tabs keep
+   the same draft. Server switches/reloads/resets confirm. Save still waits for API result.
+   File-based uploads, animated image rendering and Discord embed backgrounds are not invented.
+8. Plans/owner:
+   KEPT easier multi-tier category/feature bulk Plan Maker, public plan projection, promos,
+   owner-only controls, demo checkout and private test expiry. ADDED owner Operations link.
+   Live invoices, refunds/reconciliation and real provider success screens are not enabled.
+9. Bot/responsive/QA:
+   KEPT bot UI, errors, role checks and shared prefix/slash settings. Added queue busy reply.
+   ADDED responsive overview/mobile drawer, touch-friendly controls and reduced motion CSS.
+   Automated build/API/DB/queue/crypto/permission checks are recorded separately.
+   Actual Windows Docker, live Discord, real mobile/browser widths, deployed Worker and
+   provider financial operations must be tested on the target setup. They are not certified.
+
+Preservation proof: existing bot command entry/handler files and shared command catalog
+are byte-identical to Day16. The bot main runtime gains bounded dispatch/heartbeat only.
+Day16 pricing/catalog data is not reseeded. Migration 016 only adds service_heartbeats.

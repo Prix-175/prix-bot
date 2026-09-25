@@ -1,0 +1,62 @@
+DAY18 — USER-LINKED SUBSCRIPTIONS
+
+Added:
+- One account subscription per Discord user; ten server slots across all tiers.
+- My Subscription page, login state, slot usage, eligible server picker, unlink confirmation,
+  expiry state, server links, refresh and visible request errors.
+- Private owner Account access page: load user, complimentary tier grants and revocation.
+  Uses Plan Maker's active tiers. Grants replace the end date with N days from now.
+- Database slot checks (1..10), unique account/slot and unique guild binding.
+  Transactions lock the account, then the guild, to serialize slot changes.
+- A shared SQL view makes the API and bot read the effective account tier.
+  Base guild settings cannot be used to permanently copy account entitlements.
+- Same-origin write checks; signed Discord session actor; fresh Manage Server checks;
+  live bot-presence check before attaching; owner-only grants at dashboard and API layers.
+- Access history (Discord user/actor IDs, action, optional guild ID and timestamp).
+  No payment credentials, bank details, PINs or card fields are collected by the new pages.
+- Saved settings and existing unrelated guild-only access are preserved.
+- No new environment variables, dependencies, command changes or architecture rewrite.
+
+Behavior:
+- Ten linked servers is the maximum per account, not ten purchases or ten slots per tier.
+- Every linked server receives that account tier. Existing feature quotas remain per server.
+- Only one account subscription can be attached to a server. Another account cannot take it.
+- The subscriber can release their own slot after leaving/loss of management permission.
+  Linking requires current management permission; existing sponsorship is not automatically
+  revoked when Discord roles change. Server settings access still uses normal authorization.
+- Expiry/revoke returns the linked servers' effective tier to Free. Linked selections remain.
+- Unlink retains configuration; existing premium-only settings are retained but subject to
+  the normal Free tier permission checks. A later grant can re-enable permitted features.
+- Redis publishes changes after commit. If unavailable, existing settings-cache TTL is
+  the fallback (30 seconds by default); already running commands are not cancelled.
+- Unlinking does not uninstall Prix. Installing the free bot is not limited to ten servers.
+- Existing guild-only private test grants must be reset to Free before account linking.
+
+Payment boundary:
+- This build is an account-access release, not a completed live-billing integration.
+- Complimentary access is explicitly labelled and never claimed as purchased access.
+- Production checkout, provider webhooks, real receipt/settlement, refunds and reconciliation
+  have not been connected or tested. Existing checkout demos remain separate.
+- No client success page or body-supplied user ID can issue an account grant.
+
+Code map:
+ database/migrations/017_account_subscriptions.sql — storage and effective settings view
+ backend/src/services/subscriptions.js — grants, slot transactions and API registration
+ backend/src/repositories/settings.js — effective plan read and protected base settings save
+ bot/src/services/settings-cache.js — same effective plan read, existing cache invalidation
+ dashboard/app/api/account/subscription/route.ts — session and Discord authorization
+ dashboard/components/prix/subscription.tsx — subscriber page
+ dashboard/components/owner/subscription-grants.tsx — private complimentary access page
+ dashboard/styles/day18.css — responsive purple/blue account pages
+ tests/day18-*.test.mjs — database/API and built dashboard authorization checks
+
+DAY18 FOLLOW-UP — TYPE ERROR REPAIR
+- All 8 existing TypeScript diagnostics fixed using shared metadata declarations.
+- Added npm run typecheck; npm run build runs this gate before bundling.
+- No command values, plan prices, database state or payment configuration changed.
+- Live payments remain off. A supplied UPI address does not provide trusted payment
+  status or confirm that this wallet supports automated merchant settlement.
+- FamApp consumer eligibility is distinct from a merchant gateway integration:
+  its official homepage advertises ages 11+ (https://www.famapp.in/, checked 2026-09-21).
+  No official merchant API/automatic confirmation path for the supplied account was
+  verified. Provider approval and supported integration details remain outstanding.

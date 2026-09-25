@@ -1,0 +1,23 @@
+PRIX — ONE COMPLETE DEPLOYMENT PACKAGE
+
+Bas isi ZIP ko new folder mein extract karo. Old folder ko overwrite mat karo.
+
+Isme sab included hai:
+- bot/                     Discord bot
+- backend/ + gateway/      Render APIs and login
+- dashboard/ + frontend/   Website source
+- frontend/dist/           READY website upload files
+- database/                PostgreSQL migrations
+- render.yaml              Render setup
+
+1. GitHub/Render ke liye: project source use karo. render.yaml root mein hai.
+2. InfinityFree ke liye: ONLY frontend/dist ke CONTENTS htdocs mein upload karo.
+3. Website ka Render API URL: frontend/dist/prix-config.js mein set karna hai.
+   Is file mein sirf PUBLIC URL aayega, koi password ya token nahi.
+4. Secrets Render Environment mein. Website folder mein .env mat upload karna.
+
+Full exact steps: DEPLOY-START-HERE.txt.
+Ek hi download hai; hosting destinations Render aur InfinityFree alag rahenge.
+Render configuration PAID services banati hai. Cost review karke hi Apply karo.
+Local database automatic transfer nahi hota; DATA-MOVE instructions included.
+Is package ne tumhare accounts par kuch deploy nahi kiya hai.

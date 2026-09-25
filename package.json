@@ -1,0 +1,57 @@
+{
+  "name": "prix-v3",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "workspaces": [
+    "dashboard",
+    "backend",
+    "bot",
+    "shared"
+  ],
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node scripts/dashboard.js dev",
+    "dev:dashboard": "node scripts/dashboard.js dev",
+    "build": "npm run typecheck && node scripts/dashboard.js build",
+    "start:dashboard": "node scripts/dashboard.js start",
+    "generate:owner-secrets": "node scripts/generate-secrets.js",
+    "doctor": "node scripts/check-connection.js",
+    "deploy": "npm run deploy --workspace @prix/bot",
+    "audit:commands": "node scripts/audit-commands.js",
+    "test": "npm run build && node --test tests/*.test.mjs",
+    "test:services": "npm --prefix backend test && npm --prefix bot test && node --test shared/test/*.test.js",
+    "test:organization": "node --test tests/organization.test.mjs",
+    "lint": "npm run lint --workspace @prix/dashboard",
+    "install:ci": "bash scripts/install-ci.sh",
+    "db:generate": "npm run db:generate --workspace @prix/dashboard",
+    "prepare:checkout-test": "node scripts/prepare-checkout-test.js",
+    "backup:init": "node scripts/backup.js init",
+    "backup": "node scripts/backup.js create",
+    "backup:status": "node scripts/backup.js status",
+    "benchmark:queue": "node scripts/benchmark-queue.js",
+    "production:check": "node scripts/production.js check",
+    "typecheck": "tsc --project dashboard/tsconfig.json --noEmit",
+    "build:split": "node scripts/build-split.js",
+    "start:web-api": "node gateway/src/index.mjs",
+    "test:split": "node scripts/build-split.js api-only && node --test tests/split-deployment.test.mjs tests/split-transport.test.mjs",
+    "typecheck:frontend": "tsc --project frontend/tsconfig.json --noEmit",
+    "test:split-http": "node scripts/build-split.js && node tests/split-http-smoke.mjs"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.5.8",
+    "discord.js": "^14.27.0",
+    "fastify": "^5.12.3"
+  },
+  "allowScripts": {
+    "esbuild@0.18.20": true,
+    "esbuild@0.25.12": true,
+    "esbuild@0.28.0": true,
+    "sharp@0.34.5": true,
+    "unrs-resolver@1.11.1": true,
+    "workerd@1.20260515.1": true
+  }
+}

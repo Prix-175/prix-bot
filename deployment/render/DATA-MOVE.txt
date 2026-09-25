@@ -1,0 +1,51 @@
+MOVING EXISTING PC DATA TO RENDER — KEEP THE ORIGINAL
+
+This is a planned migration, not an automatic copy. Do not restore over a live
+or nonempty cloud database. No delete-volume / drop-database commands are used.
+Use a PostgreSQL 17 client (same major version as this project's database).
+
+A. Stop local bot/API writes. Leave PostgreSQL running for backup.
+   Keep an encrypted backup from the existing backup helper if configured.
+   Existing .prixbak files are encrypted; pg_restore cannot read them directly.
+
+B. Make a PostgreSQL CUSTOM format backup using pgAdmin 4's Backup dialog:
+   connect to the local database at 127.0.0.1:5432, with your local .env user/DB
+   and password. Format Custom; include pre-data, data and post-data; exclude
+   ownership and privileges. Save outside the project/repository. Check the
+   Backup process log says successful. A database dump contains private data.
+
+C. In Render create ONLY an EMPTY Postgres 17 database first, named prix-db,
+   region Singapore, database prix, user prix. Review costs before creation.
+   For this one-time import, allow only your current public IP (/32) in External
+   Access. Connect pgAdmin with Render's External Database URL settings and
+   SSL verify-full (do not turn TLS checks off).
+
+D. Confirm that target public schema has NO Prix tables and no user data.
+   Restore the custom backup using pgAdmin Restore: No owner, No privileges,
+   Exit on error and Single transaction. Do not select Clean before restore.
+   If restore fails, do not launch the bot; investigate the restore log.
+   Verify guild_settings rows and representative tickets/economy values against
+   your local database. Treat any mismatch as a failed migration.
+
+E. Remove temporary external IP access after verifying the import. Apply the
+   Blueprint from the SAME Render workspace using the existing name prix-db.
+   Check the resource review shows the EXISTING database, not a second one.
+   The Blueprint sets ipAllowList: [] so database access stays private.
+   The API adds a migration ledger and safely reapplies existing idempotent
+   Day22 migrations once to adopt the database, then checks future versions.
+   Read API migration logs before starting public traffic.
+
+F. Keep the local database and backup untouched until cloud behavior and a
+   separate restore test are verified. After cloud accepts new writes, switching
+   back to the old local DB would lose those newer writes: plan a reverse data
+   transfer instead of blindly running the old folder.
+
+If you already applied the Blueprint and the cloud DB is populated, STOP here.
+Do not restore over it. Export both databases and plan a reviewed migration to
+a separate empty destination instead. Never post database URLs/passwords in chat.
+
+Ongoing backups: enable/check Render's available backup/PITR retention for the
+chosen database plan. Also keep encrypted off-provider exports and practice a
+restore to a separate database. The old scripts/backup.js targets local Docker;
+it is NOT an automatic backup of Render. No automated external backup service
+or schedule is created by this package.

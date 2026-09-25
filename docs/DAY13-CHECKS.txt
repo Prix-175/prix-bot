@@ -1,0 +1,26 @@
+PRIX DAY13 — ORGANIZATION CHECKS
+
+Scope: Files/folders, import paths, startup wiring and code comments only.
+No new product commands or features. No pricing, plan, UI or migration behavior change.
+
+PASS: 604 existing catalog actions in 24 category folders.
+PASS: 5 standalone/alias entry files in those same categories (609 entries total).
+PASS: 44 slash root definitions, names, options, cooldowns and saved defaults match Day12 fingerprints.
+PASS: Every live route passes through its own command entry file and original handler.
+PASS: Fresh root workspace install completed (781 packages; install hooks disabled in this check).
+PASS: Dashboard production build.
+PASS: Full integration suite: 572 passed, 0 failed, 1 skipped.
+PASS: Bot unit suite: 53 passed, 0 failed.
+PASS: API unit suite: 18 passed, 0 failed.
+PASS: Shared unit suite: 8 passed, 0 failed.
+PASS: Static command audit: 604/604, no failures, 115 help category pages.
+PASS: Simulated node server.js start/stop with root .env and dashboard working directory.
+PASS: Existing PostgreSQL migration files are byte-for-byte unchanged.
+PASS: 257 existing JS/TS modules keep the same parsed logic after comments/import paths are ignored.
+
+The reorganization test includes 3 route/contract checks plus the separate launcher check.
+No real Discord token, payment, Brevo sender or live production database was used.
+Docker/Windows startup still needs one live check on your own computer; the automated launcher check uses simulated Docker responses.
+
+An older shared test still expected 615 even though its title said 604.
+Only that old expectation was aligned with the existing Day12 catalog; no commands were added or removed to make it pass.

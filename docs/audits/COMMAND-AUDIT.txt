@@ -1,0 +1,1904 @@
+PRIX COMMAND AUDIT
+Static catalog routing, prefix parsing, permission-label coverage and help payload validation. No live Discord API calls or production data used. Separate suites cover selected handler behavior; this report is not full functional certification.
+
+NOTES
+PASS | /notes add | Everyone | beta
+  p!notes add title:"Community event" text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /notes show | Everyone | beta
+  p!notes show id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /notes list | Everyone | beta
+  p!notes list
+  Beta command; live server acceptance testing is still required.
+PASS | /notes edit | Everyone | beta
+  p!notes edit id:#1 text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /notes delete | Everyone | beta
+  p!notes delete id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /notes pin | Everyone | beta
+  p!notes pin id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /notes unpin | Everyone | beta
+  p!notes unpin id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /notes search | Everyone | beta
+  p!notes search query:welcome
+  Beta command; live server acceptance testing is still required.
+PASS | /notes rename | Everyone | beta
+  p!notes rename id:#1 title:"Community event"
+  Beta command; live server acceptance testing is still required.
+PASS | /notes append | Everyone | beta
+  p!notes append id:#1 text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /notes archive | Everyone | beta
+  p!notes archive id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /notes restore | Everyone | beta
+  p!notes restore id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /notes archived | Everyone | beta
+  p!notes archived
+  Beta command; live server acceptance testing is still required.
+PASS | /notes export | Everyone | beta
+  p!notes export
+  Beta command; live server acceptance testing is still required.
+PASS | /notes stats | Everyone | beta
+  p!notes stats
+  Beta command; live server acceptance testing is still required.
+
+REMINDERS
+PASS | /reminders channel | Everyone | beta
+  p!reminders channel id:#1 channel:<#channel-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /reminders add | Everyone | beta
+  p!reminders add minutes:5 text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /reminders list | Everyone | beta
+  p!reminders list
+  Beta command; live server acceptance testing is still required.
+PASS | /reminders show | Everyone | beta
+  p!reminders show id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /reminders edit | Everyone | beta
+  p!reminders edit id:#1 text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /reminders cancel | Everyone | beta
+  p!reminders cancel id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /reminders pause | Everyone | beta
+  p!reminders pause id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /reminders resume | Everyone | beta
+  p!reminders resume id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /reminders snooze | Everyone | beta
+  p!reminders snooze id:#1 minutes:5
+  Beta command; live server acceptance testing is still required.
+PASS | /reminders reschedule | Everyone | beta
+  p!reminders reschedule id:#1 minutes:5
+  Beta command; live server acceptance testing is still required.
+PASS | /reminders completed | Everyone | beta
+  p!reminders completed
+  Beta command; live server acceptance testing is still required.
+PASS | /reminders delete | Everyone | beta
+  p!reminders delete id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /reminders clear | Everyone | beta
+  p!reminders clear
+  Beta command; live server acceptance testing is still required.
+PASS | /reminders search | Everyone | beta
+  p!reminders search query:welcome
+  Beta command; live server acceptance testing is still required.
+PASS | /reminders stats | Everyone | beta
+  p!reminders stats
+  Beta command; live server acceptance testing is still required.
+PASS | /reminders timezone | Everyone | beta
+  p!reminders timezone
+  Beta command; live server acceptance testing is still required.
+
+POLLS
+PASS | /polls create | Everyone | beta
+  p!polls create question:"Start an event?" options:Yes,No
+  Beta command; live server acceptance testing is still required.
+PASS | /polls vote | Everyone | beta
+  p!polls vote id:#1 choice:5
+  Beta command; live server acceptance testing is still required.
+PASS | /polls unvote | Everyone | beta
+  p!polls unvote id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /polls results | Everyone | beta
+  p!polls results id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /polls list | Everyone | beta
+  p!polls list
+  Beta command; live server acceptance testing is still required.
+PASS | /polls close | Everyone | beta
+  p!polls close id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /polls reopen | Everyone | beta
+  p!polls reopen id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /polls delete | Everyone | beta
+  p!polls delete id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /polls question | Everyone | beta
+  p!polls question id:#1 text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /polls options | Everyone | beta
+  p!polls options id:#1 options:Yes,No
+  Beta command; live server acceptance testing is still required.
+PASS | /polls anonymous | Everyone | beta
+  p!polls anonymous id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /polls public | Everyone | beta
+  p!polls public id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /polls my | Everyone | beta
+  p!polls my
+  Beta command; live server acceptance testing is still required.
+PASS | /polls info | Everyone | beta
+  p!polls info id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /polls export | Everyone | beta
+  p!polls export id:#1
+  Beta command; live server acceptance testing is still required.
+
+SUGGESTIONS
+PASS | /suggestions submit | Everyone | beta
+  p!suggestions submit text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /suggestions view | Everyone | beta
+  p!suggestions view id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /suggestions list | Everyone | beta
+  p!suggestions list
+  Beta command; live server acceptance testing is still required.
+PASS | /suggestions vote | Everyone | beta
+  p!suggestions vote id:#1 choice:2
+  Beta command; live server acceptance testing is still required.
+PASS | /suggestions unvote | Everyone | beta
+  p!suggestions unvote id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /suggestions approve | Manage Server | beta
+  p!suggestions approve id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /suggestions reject | Manage Server | beta
+  p!suggestions reject id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /suggestions implement | Manage Server | beta
+  p!suggestions implement id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /suggestions edit | Everyone | beta
+  p!suggestions edit id:#1 text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /suggestions withdraw | Everyone | beta
+  p!suggestions withdraw id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /suggestions comment | Everyone | beta
+  p!suggestions comment id:#1 text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /suggestions comments | Everyone | beta
+  p!suggestions comments id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /suggestions status | Everyone | beta
+  p!suggestions status state:<state>
+  Beta command; live server acceptance testing is still required.
+PASS | /suggestions stats | Everyone | beta
+  p!suggestions stats
+  Beta command; live server acceptance testing is still required.
+PASS | /suggestions export | Manage Server | beta
+  p!suggestions export
+  Beta command; live server acceptance testing is still required.
+
+TAGS
+PASS | /custom create | Manage Server | beta
+  p!custom create name:example text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /custom edit | Manage Server | beta
+  p!custom edit id:#1 text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /custom delete | Manage Server | beta
+  p!custom delete id:#1 confirm:true
+  Beta command; live server acceptance testing is still required.
+PASS | /custom list | Everyone | beta
+  p!custom list
+  Beta command; live server acceptance testing is still required.
+PASS | /custom show | Everyone | beta
+  p!custom show id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /custom enable | Manage Server | beta
+  p!custom enable id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /custom disable | Manage Server | beta
+  p!custom disable id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /custom rename | Manage Server | beta
+  p!custom rename id:#1 name:example
+  Beta command; live server acceptance testing is still required.
+PASS | /custom channel | Manage Server | beta
+  p!custom channel id:#1 channel:<#channel-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /custom clear-channel | Manage Server | beta
+  p!custom clear-channel id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /custom preview | Manage Server | beta
+  p!custom preview id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /custom run | Everyone | beta
+  p!custom run id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /tags create | Everyone | beta
+  p!tags create name:example text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /tags get | Everyone | beta
+  p!tags get name:example
+  Beta command; live server acceptance testing is still required.
+PASS | /tags list | Everyone | beta
+  p!tags list
+  Beta command; live server acceptance testing is still required.
+PASS | /tags edit | Everyone | beta
+  p!tags edit name:example text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /tags delete | Everyone | beta
+  p!tags delete name:example
+  Beta command; live server acceptance testing is still required.
+PASS | /tags rename | Everyone | beta
+  p!tags rename name:example new-name:new-example
+  Beta command; live server acceptance testing is still required.
+PASS | /tags search | Everyone | beta
+  p!tags search query:welcome
+  Beta command; live server acceptance testing is still required.
+PASS | /tags info | Everyone | beta
+  p!tags info name:example
+  Beta command; live server acceptance testing is still required.
+PASS | /tags raw | Everyone | beta
+  p!tags raw name:example
+  Beta command; live server acceptance testing is still required.
+PASS | /tags random | Everyone | beta
+  p!tags random
+  Beta command; live server acceptance testing is still required.
+PASS | /tags clone | Everyone | beta
+  p!tags clone name:example new-name:new-example
+  Beta command; live server acceptance testing is still required.
+PASS | /tags transfer | Everyone | beta
+  p!tags transfer name:example member:<@member-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /tags lock | Manage Server | beta
+  p!tags lock name:example
+  Beta command; live server acceptance testing is still required.
+PASS | /tags unlock | Manage Server | beta
+  p!tags unlock name:example
+  Beta command; live server acceptance testing is still required.
+PASS | /tags stats | Everyone | beta
+  p!tags stats
+  Beta command; live server acceptance testing is still required.
+
+WELCOME
+PASS | /welcome status | Manage Server | beta
+  p!welcome status
+  Beta command; live server acceptance testing is still required.
+PASS | /welcome enable | Manage Server | beta
+  p!welcome enable
+  Beta command; live server acceptance testing is still required.
+PASS | /welcome disable | Manage Server | beta
+  p!welcome disable
+  Beta command; live server acceptance testing is still required.
+PASS | /welcome channel | Manage Server | beta
+  p!welcome channel channel:<#channel-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /welcome message | Manage Server | beta
+  p!welcome message text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /welcome banner | Manage Server | beta
+  p!welcome banner url:https://example.com
+  Beta command; live server acceptance testing is still required.
+PASS | /welcome color | Manage Server | beta
+  p!welcome color hex:#7955ef
+  Beta command; live server acceptance testing is still required.
+PASS | /welcome preview | Manage Server | beta
+  p!welcome preview
+  Beta command; live server acceptance testing is still required.
+PASS | /welcome test | Manage Server | beta
+  p!welcome test
+  Beta command; live server acceptance testing is still required.
+PASS | /welcome dm | Manage Server | beta
+  p!welcome dm enabled:true
+  Beta command; live server acceptance testing is still required.
+PASS | /welcome join-role | Manage Server | beta
+  p!welcome join-role role:<@&role-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /welcome remove-role | Manage Server | beta
+  p!welcome remove-role role:<@&role-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /welcome joins | Manage Server | beta
+  p!welcome joins
+  Beta command; live server acceptance testing is still required.
+PASS | /welcome reset | Manage Server | beta
+  p!welcome reset
+  Beta command; live server acceptance testing is still required.
+PASS | /welcome variables | Manage Server | beta
+  p!welcome variables
+  Beta command; live server acceptance testing is still required.
+
+LEVELS
+PASS | /levels rank | Everyone | beta
+  p!levels rank
+  Beta command; live server acceptance testing is still required.
+PASS | /levels leaderboard | Everyone | beta
+  p!levels leaderboard
+  Beta command; live server acceptance testing is still required.
+PASS | /levels profile | Everyone | beta
+  p!levels profile
+  Beta command; live server acceptance testing is still required.
+PASS | /levels enable | Manage Server | beta
+  p!levels enable
+  Beta command; live server acceptance testing is still required.
+PASS | /levels disable | Manage Server | beta
+  p!levels disable
+  Beta command; live server acceptance testing is still required.
+PASS | /levels channel | Manage Server | beta
+  p!levels channel channel:<#channel-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /levels xp-rate | Manage Server | beta
+  p!levels xp-rate amount:5
+  Beta command; live server acceptance testing is still required.
+PASS | /levels cooldown | Manage Server | beta
+  p!levels cooldown seconds:10
+  Beta command; live server acceptance testing is still required.
+PASS | /levels reset | Manage Server | beta
+  p!levels reset confirm:true
+  Beta command; live server acceptance testing is still required.
+PASS | /levels reset-user | Manage Server | beta
+  p!levels reset-user member:<@member-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /levels give | Manage Server | beta
+  p!levels give member:<@member-ID> amount:5
+  Beta command; live server acceptance testing is still required.
+PASS | /levels remove | Manage Server | beta
+  p!levels remove member:<@member-ID> amount:5
+  Beta command; live server acceptance testing is still required.
+PASS | /levels rewards | Everyone | beta
+  p!levels rewards
+  Beta command; live server acceptance testing is still required.
+PASS | /levels reward-add | Manage Server | beta
+  p!levels reward-add level:5 role:<@&role-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /levels reward-remove | Manage Server | beta
+  p!levels reward-remove level:5
+  Beta command; live server acceptance testing is still required.
+
+LOGGING
+PASS | /logging status | Manage Server | beta
+  p!logging status
+  Beta command; live server acceptance testing is still required.
+PASS | /logging enable | Manage Server | beta
+  p!logging enable
+  Beta command; live server acceptance testing is still required.
+PASS | /logging disable | Manage Server | beta
+  p!logging disable
+  Beta command; live server acceptance testing is still required.
+PASS | /logging channel | Manage Server | beta
+  p!logging channel channel:<#channel-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /logging events | Manage Server | beta
+  p!logging events
+  Beta command; live server acceptance testing is still required.
+PASS | /logging event-enable | Manage Server | beta
+  p!logging event-enable event:<event>
+  Beta command; live server acceptance testing is still required.
+PASS | /logging event-disable | Manage Server | beta
+  p!logging event-disable event:<event>
+  Beta command; live server acceptance testing is still required.
+PASS | /logging recent | Manage Server | beta
+  p!logging recent
+  Beta command; live server acceptance testing is still required.
+PASS | /logging search | Manage Server | beta
+  p!logging search query:welcome
+  Beta command; live server acceptance testing is still required.
+PASS | /logging member | Manage Server | beta
+  p!logging member member:<@member-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /logging action | Manage Server | beta
+  p!logging action name:example
+  Beta command; live server acceptance testing is still required.
+PASS | /logging stats | Manage Server | beta
+  p!logging stats
+  Beta command; live server acceptance testing is still required.
+PASS | /logging export | Manage Server | beta
+  p!logging export
+  Beta command; live server acceptance testing is still required.
+PASS | /logging retention | Manage Server | beta
+  p!logging retention days:5
+  Beta command; live server acceptance testing is still required.
+PASS | /logging clear | Manage Server | beta
+  p!logging clear confirm:true
+  Beta command; live server acceptance testing is still required.
+
+SERVER MANAGEMENT
+PASS | /backup create | Manage Server | beta
+  p!backup create name:example
+  Beta command; live server acceptance testing is still required.
+PASS | /backup list | Manage Server | beta
+  p!backup list
+  Beta command; live server acceptance testing is still required.
+PASS | /backup show | Manage Server | beta
+  p!backup show id:<ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /backup diff | Manage Server | beta
+  p!backup diff id:<ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /backup restore | Manage Server | beta
+  p!backup restore id:<ID> confirm:true
+  Beta command; live server acceptance testing is still required.
+PASS | /backup rename | Manage Server | beta
+  p!backup rename id:<ID> name:example
+  Beta command; live server acceptance testing is still required.
+PASS | /backup delete | Manage Server | beta
+  p!backup delete id:<ID> confirm:true
+  Beta command; live server acceptance testing is still required.
+PASS | /backup export | Manage Server | beta
+  p!backup export id:<ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /management channel-create | Manage Channels | beta
+  p!management channel-create name:example
+  Beta command; live server acceptance testing is still required.
+PASS | /management category-create | Manage Channels | beta
+  p!management category-create name:example
+  Beta command; live server acceptance testing is still required.
+PASS | /management voice-create | Manage Channels | beta
+  p!management voice-create name:example
+  Beta command; live server acceptance testing is still required.
+PASS | /management channel-rename | Manage Channels | beta
+  p!management channel-rename channel:<#channel-ID> name:example
+  Beta command; live server acceptance testing is still required.
+PASS | /management channel-topic | Manage Channels | beta
+  p!management channel-topic channel:<#channel-ID> text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /management channel-delete | Manage Channels | beta
+  p!management channel-delete channel:<#channel-ID> confirm:true
+  Beta command; live server acceptance testing is still required.
+PASS | /management channel-move | Manage Channels | beta
+  p!management channel-move channel:<#channel-ID> category-id:<ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /management slowmode | Manage Channels | beta
+  p!management slowmode channel:<#channel-ID> seconds:5
+  Beta command; live server acceptance testing is still required.
+PASS | /management voice-limit | Manage Channels | beta
+  p!management voice-limit channel:<#channel-ID> limit:5
+  Beta command; live server acceptance testing is still required.
+PASS | /management voice-bitrate | Manage Channels | beta
+  p!management voice-bitrate channel:<#channel-ID> kbps:8
+  Beta command; live server acceptance testing is still required.
+PASS | /management thread-create | Manage Channels | beta
+  p!management thread-create channel:<#channel-ID> name:example
+  Beta command; live server acceptance testing is still required.
+PASS | /management thread-archive | Manage Threads | beta
+  p!management thread-archive channel:<#channel-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /management thread-unarchive | Manage Threads | beta
+  p!management thread-unarchive channel:<#channel-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /management thread-lock | Manage Threads | beta
+  p!management thread-lock channel:<#channel-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /management thread-unlock | Manage Threads | beta
+  p!management thread-unlock channel:<#channel-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /management invites | Manage Server | beta
+  p!management invites
+  Beta command; live server acceptance testing is still required.
+PASS | /management invite-create | Create Invite | beta
+  p!management invite-create channel:<#channel-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /management invite-revoke | Manage Server | beta
+  p!management invite-revoke code:<code>
+  Beta command; live server acceptance testing is still required.
+PASS | /management emojis | Everyone | beta
+  p!management emojis
+  Beta command; live server acceptance testing is still required.
+PASS | /management stickers | Everyone | beta
+  p!management stickers
+  Beta command; live server acceptance testing is still required.
+PASS | /management channel-info | Everyone | beta
+  p!management channel-info channel:<#channel-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /management categories | Everyone | beta
+  p!management categories
+  Beta command; live server acceptance testing is still required.
+PASS | /management threads | Everyone | beta
+  p!management threads
+  Beta command; live server acceptance testing is still required.
+PASS | /management permissions | Everyone | beta
+  p!management permissions channel:<#channel-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /management boost-capacity | Everyone | beta
+  p!management boost-capacity
+  Beta command; live server acceptance testing is still required.
+
+ANNOUNCEMENTS & EMBEDS
+PASS | /announcement send | Manage Server | beta
+  p!announcement send id:#1 channel:<#channel-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /announcement preview | Manage Server | beta
+  p!announcement preview id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /announcement template | Manage Server | beta
+  p!announcement template id:#1 template:<template>
+  Beta command; live server acceptance testing is still required.
+PASS | /announcement create | Manage Server | beta
+  p!announcement create name:example text:"Your text here" channel:<#channel-ID> minutes:5
+  Beta command; live server acceptance testing is still required.
+PASS | /announcement list | Manage Server | beta
+  p!announcement list
+  Beta command; live server acceptance testing is still required.
+PASS | /announcement show | Manage Server | beta
+  p!announcement show id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /announcement edit | Manage Server | beta
+  p!announcement edit id:#1 text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /announcement pause | Manage Server | beta
+  p!announcement pause id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /announcement resume | Manage Server | beta
+  p!announcement resume id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /announcement cancel | Manage Server | beta
+  p!announcement cancel id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /announcement reschedule | Manage Server | beta
+  p!announcement reschedule id:#1 minutes:5
+  Beta command; live server acceptance testing is still required.
+PASS | /announcement delete | Manage Server | beta
+  p!announcement delete id:#1 confirm:true
+  Beta command; live server acceptance testing is still required.
+PASS | /announcement history | Manage Server | beta
+  p!announcement history
+  Beta command; live server acceptance testing is still required.
+PASS | /embeds create | Manage Server | beta
+  p!embeds create title:"Community event" text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /embeds list | Manage Server | beta
+  p!embeds list
+  Beta command; live server acceptance testing is still required.
+PASS | /embeds show | Manage Server | beta
+  p!embeds show id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /embeds title | Manage Server | beta
+  p!embeds title id:#1 text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /embeds description | Manage Server | beta
+  p!embeds description id:#1 text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /embeds color | Manage Server | beta
+  p!embeds color id:#1 hex:#7955ef
+  Beta command; live server acceptance testing is still required.
+PASS | /embeds footer | Manage Server | beta
+  p!embeds footer id:#1 text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /embeds author | Manage Server | beta
+  p!embeds author id:#1 text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /embeds image | Manage Server | beta
+  p!embeds image id:#1 url:https://example.com
+  Beta command; live server acceptance testing is still required.
+PASS | /embeds thumbnail | Manage Server | beta
+  p!embeds thumbnail id:#1 url:https://example.com
+  Beta command; live server acceptance testing is still required.
+PASS | /embeds url | Manage Server | beta
+  p!embeds url id:#1 url:https://example.com
+  Beta command; live server acceptance testing is still required.
+PASS | /embeds timestamp | Manage Server | beta
+  p!embeds timestamp id:#1 enabled:true
+  Beta command; live server acceptance testing is still required.
+PASS | /embeds field-add | Manage Server | beta
+  p!embeds field-add id:#1 name:example value:<value>
+  Beta command; live server acceptance testing is still required.
+PASS | /embeds field-remove | Manage Server | beta
+  p!embeds field-remove id:#1 position:5
+  Beta command; live server acceptance testing is still required.
+PASS | /embeds fields-clear | Manage Server | beta
+  p!embeds fields-clear id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /embeds button-add | Manage Server | beta
+  p!embeds button-add id:#1 label:<label> url:https://example.com
+  Beta command; live server acceptance testing is still required.
+PASS | /embeds button-remove | Manage Server | beta
+  p!embeds button-remove id:#1 position:5
+  Beta command; live server acceptance testing is still required.
+PASS | /embeds buttons-clear | Manage Server | beta
+  p!embeds buttons-clear id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /embeds validate | Manage Server | beta
+  p!embeds validate id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /embeds send | Manage Server | beta
+  p!embeds send id:#1 channel:<#channel-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /embeds history | Manage Server | beta
+  p!embeds history id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /embeds clone | Manage Server | beta
+  p!embeds clone id:#1 title:"Community event"
+  Beta command; live server acceptance testing is still required.
+PASS | /embeds delete | Manage Server | beta
+  p!embeds delete id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /embeds import | Manage Server | beta
+  p!embeds import json:<json>
+  Beta command; live server acceptance testing is still required.
+PASS | /embeds export | Manage Server | beta
+  p!embeds export id:#1
+  Beta command; live server acceptance testing is still required.
+
+GAMES & PUZZLES
+PASS | /arcade connect4 | Everyone | in-development
+  p!arcade connect4
+  Connect 4 has no playable board yet. Try /play xo for a working board game.
+PASS | /arcade quiz | Everyone | limited
+  p!arcade quiz
+  A question-and-answer card, not an interactive quiz. Use /play trivia for an interactive round.
+PASS | /arcade word-chain | Everyone | limited
+  p!arcade word-chain
+  Shows rules for a manually played word chain; no automatic validation or scores.
+PASS | /arcade unscramble | Everyone | limited
+  p!arcade unscramble
+  Generates a scramble prompt; no automatic answer checking or scoring.
+PASS | /arcade wordle | Everyone | in-development
+  p!arcade wordle
+  Wordle is not playable yet. Try /play word for a supported guessing round.
+PASS | /arcade match-challenge | Everyone | in-development
+  p!arcade match-challenge
+  Match Challenge controls are not implemented yet. Try /play trivia.
+PASS | /arcade coinflip | Everyone | beta
+  p!arcade coinflip
+  Beta command; live server acceptance testing is still required.
+PASS | /arcade truth-dare | Everyone | beta
+  p!arcade truth-dare
+  Beta command; live server acceptance testing is still required.
+PASS | /play trivia | Everyone | beta
+  p!play trivia
+  Beta command; live server acceptance testing is still required.
+PASS | /play word | Everyone | beta
+  p!play word
+  Beta command; live server acceptance testing is still required.
+PASS | /play number | Everyone | beta
+  p!play number
+  Beta command; live server acceptance testing is still required.
+PASS | /play xo | Everyone | beta
+  p!play xo
+  Beta command; live server acceptance testing is still required.
+PASS | /play rps | Everyone | beta
+  p!play rps
+  Beta command; live server acceptance testing is still required.
+PASS | /play flag | Everyone | beta
+  p!play flag
+  Beta command; live server acceptance testing is still required.
+PASS | /play fast-word | Everyone | beta
+  p!play fast-word
+  Beta command; live server acceptance testing is still required.
+PASS | /play fast-sentence | Everyone | beta
+  p!play fast-sentence
+  Beta command; live server acceptance testing is still required.
+PASS | /play hangman | Everyone | beta
+  p!play hangman
+  Beta command; live server acceptance testing is still required.
+PASS | /play first-type | Everyone | beta
+  p!play first-type
+  Beta command; live server acceptance testing is still required.
+PASS | /play first-tap | Everyone | beta
+  p!play first-tap
+  Beta command; live server acceptance testing is still required.
+PASS | /play join | Everyone | beta
+  p!play join
+  Beta command; live server acceptance testing is still required.
+PASS | /play answer | Everyone | beta
+  p!play answer text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /play letter | Everyone | beta
+  p!play letter letter:<letter>
+  Beta command; live server acceptance testing is still required.
+PASS | /play move | Everyone | beta
+  p!play move square:5
+  Beta command; live server acceptance testing is still required.
+PASS | /play choose | Everyone | beta
+  p!play choose choice:rock
+  Beta command; live server acceptance testing is still required.
+PASS | /play tap | Everyone | beta
+  p!play tap
+  Beta command; live server acceptance testing is still required.
+PASS | /play status | Everyone | beta
+  p!play status
+  Beta command; live server acceptance testing is still required.
+PASS | /play stop | Everyone | beta
+  p!play stop
+  Beta command; live server acceptance testing is still required.
+PASS | /play hint | Everyone | beta
+  p!play hint
+  Beta command; live server acceptance testing is still required.
+PASS | /play stats | Everyone | beta
+  p!play stats
+  Beta command; live server acceptance testing is still required.
+PASS | /play leaderboard | Everyone | beta
+  p!play leaderboard
+  Beta command; live server acceptance testing is still required.
+PASS | /play rules | Everyone | beta
+  p!play rules
+  Beta command; live server acceptance testing is still required.
+
+ECONOMY & COLLECTIBLES
+PASS | /market browse | Everyone | beta
+  p!market browse
+  Beta command; live server acceptance testing is still required.
+PASS | /market search | Everyone | beta
+  p!market search query:welcome
+  Beta command; live server acceptance testing is still required.
+PASS | /market item | Everyone | beta
+  p!market item item:<item>
+  Beta command; live server acceptance testing is still required.
+PASS | /market buy | Everyone | beta
+  p!market buy item:<item>
+  Beta command; live server acceptance testing is still required.
+PASS | /market sell | Everyone | beta
+  p!market sell item:<item>
+  Beta command; live server acceptance testing is still required.
+PASS | /market offer | Everyone | beta
+  p!market offer item:<item> price:5
+  Beta command; live server acceptance testing is still required.
+PASS | /market listings | Everyone | beta
+  p!market listings
+  Beta command; live server acceptance testing is still required.
+PASS | /market buy-listing | Everyone | beta
+  p!market buy-listing id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /market cancel-listing | Everyone | beta
+  p!market cancel-listing id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /market my-listings | Everyone | beta
+  p!market my-listings
+  Beta command; live server acceptance testing is still required.
+PASS | /market history | Everyone | beta
+  p!market history
+  Beta command; live server acceptance testing is still required.
+PASS | /market gift | Everyone | beta
+  p!market gift item:<item> member:<@member-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /market transfer | Everyone | beta
+  p!market transfer member:<@member-ID> amount:5
+  Beta command; live server acceptance testing is still required.
+PASS | /market inventory | Everyone | beta
+  p!market inventory
+  Beta command; live server acceptance testing is still required.
+PASS | /market balance | Everyone | beta
+  p!market balance
+  Beta command; live server acceptance testing is still required.
+PASS | /market recipes | Everyone | beta
+  p!market recipes
+  Beta command; live server acceptance testing is still required.
+PASS | /market craft | Everyone | beta
+  p!market craft item:<item>
+  Beta command; live server acceptance testing is still required.
+PASS | /market salvage | Everyone | beta
+  p!market salvage item:<item>
+  Beta command; live server acceptance testing is still required.
+PASS | /market favorite | Everyone | beta
+  p!market favorite item:<item>
+  Beta command; live server acceptance testing is still required.
+PASS | /market favorites | Everyone | beta
+  p!market favorites
+  Beta command; live server acceptance testing is still required.
+PASS | /expedition hunt | Everyone | beta
+  p!expedition hunt
+  Beta command; live server acceptance testing is still required.
+PASS | /expedition forage | Everyone | beta
+  p!expedition forage
+  Beta command; live server acceptance testing is still required.
+PASS | /expedition fish | Everyone | beta
+  p!expedition fish
+  Beta command; live server acceptance testing is still required.
+PASS | /expedition mine | Everyone | beta
+  p!expedition mine
+  Beta command; live server acceptance testing is still required.
+PASS | /expedition map | Everyone | beta
+  p!expedition map
+  Beta command; live server acceptance testing is still required.
+PASS | /expedition travel | Everyone | beta
+  p!expedition travel location:forest
+  Beta command; live server acceptance testing is still required.
+PASS | /expedition location | Everyone | beta
+  p!expedition location
+  Beta command; live server acceptance testing is still required.
+PASS | /expedition cooldowns | Everyone | beta
+  p!expedition cooldowns
+  Beta command; live server acceptance testing is still required.
+PASS | /expedition catches | Everyone | beta
+  p!expedition catches
+  Beta command; live server acceptance testing is still required.
+PASS | /expedition bestiary | Everyone | beta
+  p!expedition bestiary
+  Beta command; live server acceptance testing is still required.
+PASS | /expedition quest | Everyone | beta
+  p!expedition quest
+  Beta command; live server acceptance testing is still required.
+PASS | /expedition claim | Everyone | beta
+  p!expedition claim
+  Beta command; live server acceptance testing is still required.
+PASS | /economy balance | Everyone | beta
+  p!economy balance
+  Beta command; live server acceptance testing is still required.
+PASS | /economy daily | Everyone | beta
+  p!economy daily
+  Beta command; live server acceptance testing is still required.
+PASS | /economy weekly | Everyone | beta
+  p!economy weekly
+  Beta command; live server acceptance testing is still required.
+PASS | /economy work | Everyone | beta
+  p!economy work
+  Beta command; live server acceptance testing is still required.
+PASS | /economy shop | Everyone | beta
+  p!economy shop
+  Beta command; live server acceptance testing is still required.
+PASS | /economy buy | Everyone | beta
+  p!economy buy item:<item>
+  Beta command; live server acceptance testing is still required.
+PASS | /economy inventory | Everyone | beta
+  p!economy inventory
+  Beta command; live server acceptance testing is still required.
+PASS | /economy equip | Everyone | beta
+  p!economy equip item:<item>
+  Beta command; live server acceptance testing is still required.
+PASS | /economy unequip | Everyone | beta
+  p!economy unequip
+  Beta command; live server acceptance testing is still required.
+PASS | /economy profile | Everyone | beta
+  p!economy profile
+  Beta command; live server acceptance testing is still required.
+PASS | /economy leaderboard | Everyone | beta
+  p!economy leaderboard
+  Beta command; live server acceptance testing is still required.
+PASS | /economy history | Everyone | beta
+  p!economy history
+  Beta command; live server acceptance testing is still required.
+PASS | /economy item | Everyone | beta
+  p!economy item item:<item>
+  Beta command; live server acceptance testing is still required.
+PASS | /economy catalog | Everyone | beta
+  p!economy catalog
+  Beta command; live server acceptance testing is still required.
+PASS | /economy collection | Everyone | beta
+  p!economy collection
+  Beta command; live server acceptance testing is still required.
+PASS | /economy gift | Everyone | beta
+  p!economy gift member:<@member-ID> item:<item>
+  Beta command; live server acceptance testing is still required.
+PASS | /economy transfer | Everyone | beta
+  p!economy transfer member:<@member-ID> amount:5
+  Beta command; live server acceptance testing is still required.
+PASS | /economy cooldowns | Everyone | beta
+  p!economy cooldowns
+  Beta command; live server acceptance testing is still required.
+PASS | /economy rules | Everyone | beta
+  p!economy rules
+  Beta command; live server acceptance testing is still required.
+PASS | /economy export | Everyone | beta
+  p!economy export
+  Beta command; live server acceptance testing is still required.
+PASS | /economy reset | Everyone | beta
+  p!economy reset confirm:true
+  Beta command; live server acceptance testing is still required.
+PASS | /economy donate | Everyone | beta
+  p!economy donate amount:5
+  Beta command; live server acceptance testing is still required.
+PASS | /economy donations | Everyone | beta
+  p!economy donations
+  Beta command; live server acceptance testing is still required.
+PASS | /economy rename | Everyone | beta
+  p!economy rename name:example
+  Beta command; live server acceptance testing is still required.
+PASS | /economy stats | Everyone | beta
+  p!economy stats
+  Beta command; live server acceptance testing is still required.
+
+EVENTS & COMMUNITY
+PASS | /events create | Manage Server | beta
+  p!events create title:"Community event" date:"2026-09-27 18:30" text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /events list | Everyone | beta
+  p!events list
+  Beta command; live server acceptance testing is still required.
+PASS | /events show | Everyone | beta
+  p!events show id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /events edit | Manage Server | beta
+  p!events edit id:#1 text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /events rename | Manage Server | beta
+  p!events rename id:#1 title:"Community event"
+  Beta command; live server acceptance testing is still required.
+PASS | /events reschedule | Manage Server | beta
+  p!events reschedule id:#1 date:"2026-09-27 18:30"
+  Beta command; live server acceptance testing is still required.
+PASS | /events publish | Manage Server | beta
+  p!events publish id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /events cancel | Manage Server | beta
+  p!events cancel id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /events delete | Manage Server | beta
+  p!events delete id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /events join | Everyone | beta
+  p!events join id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /events leave | Everyone | beta
+  p!events leave id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /events attendees | Everyone | beta
+  p!events attendees id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /events my | Everyone | beta
+  p!events my
+  Beta command; live server acceptance testing is still required.
+PASS | /events capacity | Manage Server | beta
+  p!events capacity id:#1 capacity:5
+  Beta command; live server acceptance testing is still required.
+PASS | /events location | Manage Server | beta
+  p!events location id:#1 location:<location>
+  Beta command; live server acceptance testing is still required.
+PASS | /events link | Manage Server | beta
+  p!events link id:#1 url:https://example.com
+  Beta command; live server acceptance testing is still required.
+PASS | /events note | Manage Server | beta
+  p!events note id:#1 text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /events search | Everyone | beta
+  p!events search query:welcome
+  Beta command; live server acceptance testing is still required.
+PASS | /events upcoming | Everyone | beta
+  p!events upcoming
+  Beta command; live server acceptance testing is still required.
+PASS | /events past | Everyone | beta
+  p!events past
+  Beta command; live server acceptance testing is still required.
+PASS | /events drafts | Manage Server | beta
+  p!events drafts
+  Beta command; live server acceptance testing is still required.
+PASS | /events export | Manage Server | beta
+  p!events export
+  Beta command; live server acceptance testing is still required.
+PASS | /events stats | Manage Server | beta
+  p!events stats
+  Beta command; live server acceptance testing is still required.
+PASS | /events announce | Manage Server | beta
+  p!events announce id:#1 channel:<#channel-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /events clone | Manage Server | beta
+  p!events clone id:#1 title:"Community event"
+  Beta command; live server acceptance testing is still required.
+
+PRODUCTIVITY & STUDY
+PASS | /productivity task-add | Everyone | beta
+  p!productivity task-add title:"Community event"
+  Beta command; live server acceptance testing is still required.
+PASS | /productivity task-list | Everyone | beta
+  p!productivity task-list
+  Beta command; live server acceptance testing is still required.
+PASS | /productivity task-show | Everyone | beta
+  p!productivity task-show id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /productivity task-edit | Everyone | beta
+  p!productivity task-edit id:#1 text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /productivity task-rename | Everyone | beta
+  p!productivity task-rename id:#1 title:"Community event"
+  Beta command; live server acceptance testing is still required.
+PASS | /productivity task-done | Everyone | beta
+  p!productivity task-done id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /productivity task-reopen | Everyone | beta
+  p!productivity task-reopen id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /productivity task-delete | Everyone | beta
+  p!productivity task-delete id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /productivity task-priority | Everyone | beta
+  p!productivity task-priority id:#1 priority:5
+  Beta command; live server acceptance testing is still required.
+PASS | /productivity task-due | Everyone | beta
+  p!productivity task-due id:#1 date:"2026-09-27 18:30"
+  Beta command; live server acceptance testing is still required.
+PASS | /productivity task-search | Everyone | beta
+  p!productivity task-search query:welcome
+  Beta command; live server acceptance testing is still required.
+PASS | /productivity task-completed | Everyone | beta
+  p!productivity task-completed
+  Beta command; live server acceptance testing is still required.
+PASS | /productivity task-overdue | Everyone | beta
+  p!productivity task-overdue
+  Beta command; live server acceptance testing is still required.
+PASS | /productivity task-export | Everyone | beta
+  p!productivity task-export
+  Beta command; live server acceptance testing is still required.
+PASS | /productivity task-stats | Everyone | beta
+  p!productivity task-stats
+  Beta command; live server acceptance testing is still required.
+PASS | /productivity card-add | Everyone | beta
+  p!productivity card-add question:"Start an event?" answer:<answer>
+  Beta command; live server acceptance testing is still required.
+PASS | /productivity card-list | Everyone | beta
+  p!productivity card-list
+  Beta command; live server acceptance testing is still required.
+PASS | /productivity card-quiz | Everyone | beta
+  p!productivity card-quiz
+  Beta command; live server acceptance testing is still required.
+PASS | /productivity card-answer | Everyone | beta
+  p!productivity card-answer id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /productivity card-delete | Everyone | beta
+  p!productivity card-delete id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /productivity focus-start | Everyone | beta
+  p!productivity focus-start minutes:5
+  Beta command; live server acceptance testing is still required.
+PASS | /productivity focus-status | Everyone | beta
+  p!productivity focus-status
+  Beta command; live server acceptance testing is still required.
+PASS | /productivity focus-cancel | Everyone | beta
+  p!productivity focus-cancel
+  Beta command; live server acceptance testing is still required.
+PASS | /productivity focus-finish | Everyone | beta
+  p!productivity focus-finish
+  Beta command; live server acceptance testing is still required.
+PASS | /productivity focus-history | Everyone | beta
+  p!productivity focus-history
+  Beta command; live server acceptance testing is still required.
+
+PROFILES & PREFERENCES
+PASS | /profiles show | Everyone | beta
+  p!profiles show
+  Beta command; live server acceptance testing is still required.
+PASS | /profiles bio | Everyone | beta
+  p!profiles bio text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /profiles title | Everyone | beta
+  p!profiles title text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /profiles color | Everyone | beta
+  p!profiles color hex:#7955ef
+  Beta command; live server acceptance testing is still required.
+PASS | /profiles banner | Everyone | beta
+  p!profiles banner url:https://example.com
+  Beta command; live server acceptance testing is still required.
+PASS | /profiles website | Everyone | beta
+  p!profiles website url:https://example.com
+  Beta command; live server acceptance testing is still required.
+PASS | /profiles timezone | Everyone | beta
+  p!profiles timezone timezone:Asia/Kolkata
+  Beta command; live server acceptance testing is still required.
+PASS | /profiles language | Everyone | beta
+  p!profiles language language:<language>
+  Beta command; live server acceptance testing is still required.
+PASS | /profiles pronouns | Everyone | beta
+  p!profiles pronouns text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /profiles interests | Everyone | beta
+  p!profiles interests text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /profiles favorite-game | Everyone | beta
+  p!profiles favorite-game text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /profiles favorite-book | Everyone | beta
+  p!profiles favorite-book text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /profiles status | Everyone | beta
+  p!profiles status text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /profiles visibility | Everyone | beta
+  p!profiles visibility public:true
+  Beta command; live server acceptance testing is still required.
+PASS | /profiles clear-bio | Everyone | beta
+  p!profiles clear-bio
+  Beta command; live server acceptance testing is still required.
+PASS | /profiles clear-banner | Everyone | beta
+  p!profiles clear-banner
+  Beta command; live server acceptance testing is still required.
+PASS | /profiles clear-website | Everyone | beta
+  p!profiles clear-website
+  Beta command; live server acceptance testing is still required.
+PASS | /profiles clear-pronouns | Everyone | beta
+  p!profiles clear-pronouns
+  Beta command; live server acceptance testing is still required.
+PASS | /profiles export | Everyone | beta
+  p!profiles export
+  Beta command; live server acceptance testing is still required.
+PASS | /profiles delete | Everyone | beta
+  p!profiles delete confirm:true
+  Beta command; live server acceptance testing is still required.
+PASS | /profiles preview | Everyone | beta
+  p!profiles preview
+  Beta command; live server acceptance testing is still required.
+PASS | /profiles directory | Everyone | beta
+  p!profiles directory
+  Beta command; live server acceptance testing is still required.
+PASS | /profiles search | Everyone | beta
+  p!profiles search query:welcome
+  Beta command; live server acceptance testing is still required.
+PASS | /profiles time | Everyone | beta
+  p!profiles time
+  Beta command; live server acceptance testing is still required.
+PASS | /profiles privacy | Everyone | beta
+  p!profiles privacy
+  Beta command; live server acceptance testing is still required.
+
+KNOWLEDGE & FAQ
+PASS | /knowledge create | Manage Server | beta
+  p!knowledge create title:"Community event" text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /knowledge show | Everyone | beta
+  p!knowledge show id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /knowledge list | Everyone | beta
+  p!knowledge list
+  Beta command; live server acceptance testing is still required.
+PASS | /knowledge search | Everyone | beta
+  p!knowledge search query:welcome
+  Beta command; live server acceptance testing is still required.
+PASS | /knowledge edit | Manage Server | beta
+  p!knowledge edit id:#1 text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /knowledge rename | Manage Server | beta
+  p!knowledge rename id:#1 title:"Community event"
+  Beta command; live server acceptance testing is still required.
+PASS | /knowledge delete | Manage Server | beta
+  p!knowledge delete id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /knowledge publish | Manage Server | beta
+  p!knowledge publish id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /knowledge unpublish | Manage Server | beta
+  p!knowledge unpublish id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /knowledge drafts | Manage Server | beta
+  p!knowledge drafts
+  Beta command; live server acceptance testing is still required.
+PASS | /knowledge archive | Manage Server | beta
+  p!knowledge archive id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /knowledge restore | Manage Server | beta
+  p!knowledge restore id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /knowledge archived | Manage Server | beta
+  p!knowledge archived
+  Beta command; live server acceptance testing is still required.
+PASS | /knowledge append | Manage Server | beta
+  p!knowledge append id:#1 text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /knowledge clone | Manage Server | beta
+  p!knowledge clone id:#1 title:"Community event"
+  Beta command; live server acceptance testing is still required.
+PASS | /knowledge pin | Manage Server | beta
+  p!knowledge pin id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /knowledge unpin | Manage Server | beta
+  p!knowledge unpin id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /knowledge featured | Everyone | beta
+  p!knowledge featured
+  Beta command; live server acceptance testing is still required.
+PASS | /knowledge topic | Manage Server | beta
+  p!knowledge topic id:#1 topic:<topic>
+  Beta command; live server acceptance testing is still required.
+PASS | /knowledge topics | Everyone | beta
+  p!knowledge topics
+  Beta command; live server acceptance testing is still required.
+PASS | /knowledge by-topic | Everyone | beta
+  p!knowledge by-topic topic:<topic>
+  Beta command; live server acceptance testing is still required.
+PASS | /knowledge random | Everyone | beta
+  p!knowledge random
+  Beta command; live server acceptance testing is still required.
+PASS | /knowledge export | Manage Server | beta
+  p!knowledge export
+  Beta command; live server acceptance testing is still required.
+PASS | /knowledge stats | Everyone | beta
+  p!knowledge stats
+  Beta command; live server acceptance testing is still required.
+PASS | /knowledge link | Manage Server | beta
+  p!knowledge link id:#1 url:https://example.com
+  Beta command; live server acceptance testing is still required.
+
+ANALYTICS & INSIGHTS
+PASS | /analytics overview | Manage Server | beta
+  p!analytics overview
+  Beta command; live server acceptance testing is still required.
+PASS | /analytics commands | Manage Server | beta
+  p!analytics commands
+  Beta command; live server acceptance testing is still required.
+PASS | /analytics errors | Manage Server | beta
+  p!analytics errors
+  Beta command; live server acceptance testing is still required.
+PASS | /analytics latency | Manage Server | beta
+  p!analytics latency
+  Beta command; live server acceptance testing is still required.
+PASS | /analytics hourly | Manage Server | beta
+  p!analytics hourly
+  Beta command; live server acceptance testing is still required.
+PASS | /analytics daily | Manage Server | beta
+  p!analytics daily
+  Beta command; live server acceptance testing is still required.
+PASS | /analytics success-rate | Manage Server | beta
+  p!analytics success-rate
+  Beta command; live server acceptance testing is still required.
+PASS | /analytics command | Manage Server | beta
+  p!analytics command command:<command>
+  Beta command; live server acceptance testing is still required.
+PASS | /analytics warnings | Manage Server | beta
+  p!analytics warnings
+  Beta command; live server acceptance testing is still required.
+PASS | /analytics moderation | Manage Server | beta
+  p!analytics moderation
+  Beta command; live server acceptance testing is still required.
+PASS | /analytics moderators | Manage Server | beta
+  p!analytics moderators
+  Beta command; live server acceptance testing is still required.
+PASS | /analytics tickets | Manage Server | beta
+  p!analytics tickets
+  Beta command; live server acceptance testing is still required.
+PASS | /analytics ticket-priority | Manage Server | beta
+  p!analytics ticket-priority
+  Beta command; live server acceptance testing is still required.
+PASS | /analytics ticket-staff | Manage Server | beta
+  p!analytics ticket-staff
+  Beta command; live server acceptance testing is still required.
+PASS | /analytics community | Manage Server | beta
+  p!analytics community
+  Beta command; live server acceptance testing is still required.
+PASS | /analytics polls | Manage Server | beta
+  p!analytics polls
+  Beta command; live server acceptance testing is still required.
+PASS | /analytics suggestions | Manage Server | beta
+  p!analytics suggestions
+  Beta command; live server acceptance testing is still required.
+PASS | /analytics levels | Manage Server | beta
+  p!analytics levels
+  Beta command; live server acceptance testing is still required.
+PASS | /analytics events | Manage Server | beta
+  p!analytics events
+  Beta command; live server acceptance testing is still required.
+PASS | /analytics growth | Manage Server | beta
+  p!analytics growth
+  Beta command; live server acceptance testing is still required.
+PASS | /analytics settings | Manage Server | beta
+  p!analytics settings
+  Beta command; live server acceptance testing is still required.
+PASS | /analytics usage-today | Manage Server | beta
+  p!analytics usage-today
+  Beta command; live server acceptance testing is still required.
+PASS | /analytics export | Manage Server | beta
+  p!analytics export
+  Beta command; live server acceptance testing is still required.
+PASS | /analytics retention | Manage Server | beta
+  p!analytics retention
+  Beta command; live server acceptance testing is still required.
+PASS | /analytics health | Manage Server | beta
+  p!analytics health
+  Beta command; live server acceptance testing is still required.
+
+UTILITY
+PASS | /extra translate | Everyone | beta
+  p!extra translate from:en to:hi text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /extra weather | Everyone | beta
+  p!extra weather city:Surat
+  Beta command; live server acceptance testing is still required.
+PASS | /extra suggest | Everyone | beta
+  p!extra suggest text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /extra emojilist | Everyone | beta
+  p!extra emojilist
+  Beta command; live server acceptance testing is still required.
+PASS | /extra shorten | Everyone | beta
+  p!extra shorten url:https://example.com
+  Beta command; live server acceptance testing is still required.
+PASS | /extra calc | Everyone | beta
+  p!extra calc expression:"25 * 4 + 10"
+  Beta command; live server acceptance testing is still required.
+PASS | /extra timer | Everyone | beta
+  p!extra timer minutes:5
+  Beta command; live server acceptance testing is still required.
+PASS | /tools date | Everyone | beta
+  p!tools date
+  Beta command; live server acceptance testing is still required.
+PASS | /tools day | Everyone | beta
+  p!tools day
+  Beta command; live server acceptance testing is still required.
+PASS | /tools calendar | Everyone | beta
+  p!tools calendar year:1970 month:5
+  Beta command; live server acceptance testing is still required.
+PASS | /tools countdown | Everyone | beta
+  p!tools countdown date:"2026-09-27 18:30"
+  Beta command; live server acceptance testing is still required.
+PASS | /tools timezone | Everyone | beta
+  p!tools timezone zone:<zone>
+  Beta command; live server acceptance testing is still required.
+PASS | /tools timezones | Everyone | beta
+  p!tools timezones
+  Beta command; live server acceptance testing is still required.
+PASS | /tools google | Everyone | beta
+  p!tools google query:welcome
+  Beta command; live server acceptance testing is still required.
+PASS | /tools mail | Everyone | beta
+  p!tools mail to:hi subject:"Need help"
+  Beta command; live server acceptance testing is still required.
+PASS | /tools nickname | Everyone | beta
+  p!tools nickname name:example
+  Beta command; live server acceptance testing is still required.
+PASS | /tools nickname-reset | Everyone | beta
+  p!tools nickname-reset
+  Beta command; live server acceptance testing is still required.
+PASS | /afk set | Everyone | beta
+  p!afk set
+  Beta command; live server acceptance testing is still required.
+PASS | /afk reason | Everyone | beta
+  p!afk reason text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /afk clear-expired | Manage Server | beta
+  p!afk clear-expired
+  Beta command; live server acceptance testing is still required.
+PASS | /utility ping | Everyone | beta
+  p!utility ping
+  Beta command; live server acceptance testing is still required.
+PASS | /utility choose | Everyone | beta
+  p!utility choose choices:one,two
+  Beta command; live server acceptance testing is still required.
+PASS | /utility roll | Everyone | beta
+  p!utility roll
+  Beta command; live server acceptance testing is still required.
+PASS | /utility random | Everyone | beta
+  p!utility random minimum:5 maximum:5
+  Beta command; live server acceptance testing is still required.
+PASS | /utility timestamp | Everyone | beta
+  p!utility timestamp date:"2026-09-27 18:30"
+  Beta command; live server acceptance testing is still required.
+PASS | /utility calculate | Everyone | beta
+  p!utility calculate expression:"25 * 4 + 10"
+  Beta command; live server acceptance testing is still required.
+PASS | /utility color | Everyone | beta
+  p!utility color hex:#7955ef
+  Beta command; live server acceptance testing is still required.
+PASS | /utility reverse | Everyone | beta
+  p!utility reverse text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /utility percent | Everyone | beta
+  p!utility percent percentage:5 number:5
+  Beta command; live server acceptance testing is still required.
+
+INFORMATION
+PASS | /info server | Everyone | beta
+  p!info server
+  Beta command; live server acceptance testing is still required.
+PASS | /info user | Everyone | beta
+  p!info user
+  Beta command; live server acceptance testing is still required.
+PASS | /info avatar | Everyone | beta
+  p!info avatar
+  Beta command; live server acceptance testing is still required.
+PASS | /info role | Everyone | beta
+  p!info role role:<@&role-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /info channel | Everyone | beta
+  p!info channel channel:<#channel-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /info membercount | Everyone | beta
+  p!info membercount
+  Beta command; live server acceptance testing is still required.
+PASS | /info bot | Everyone | beta
+  p!info bot
+  Beta command; live server acceptance testing is still required.
+PASS | /info uptime | Everyone | beta
+  p!info uptime
+  Beta command; live server acceptance testing is still required.
+PASS | /info permissions | Everyone | beta
+  p!info permissions
+  Beta command; live server acceptance testing is still required.
+PASS | /info snowflake | Everyone | beta
+  p!info snowflake id:<ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /info emoji | Everyone | beta
+  p!info emoji emoji:<emoji>
+  Beta command; live server acceptance testing is still required.
+PASS | /info boosts | Everyone | beta
+  p!info boosts
+  Beta command; live server acceptance testing is still required.
+PASS | /info features | Everyone | beta
+  p!info features
+  Beta command; live server acceptance testing is still required.
+PASS | /info roles | Everyone | beta
+  p!info roles
+  Beta command; live server acceptance testing is still required.
+PASS | /info channels | Everyone | beta
+  p!info channels
+  Beta command; live server acceptance testing is still required.
+
+MODERATION
+PASS | /modtools tempban | Ban Members | beta
+  p!modtools tempban member:<@member-ID> minutes:5 reason:"Server rule violation"
+  Beta command; live server acceptance testing is still required.
+PASS | /modtools tempbans | Ban Members | beta
+  p!modtools tempbans
+  Beta command; live server acceptance testing is still required.
+PASS | /modtools cancel-tempban | Ban Members | beta
+  p!modtools cancel-tempban id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /modtools channel-nuke-preview | Manage Channels | beta
+  p!modtools channel-nuke-preview
+  Beta command; live server acceptance testing is still required.
+PASS | /modtools channel-nuke | Manage Channels | beta
+  p!modtools channel-nuke confirm:<confirm>
+  Beta command; live server acceptance testing is still required.
+PASS | /modtools server-lockdown | Server Owner | beta
+  p!modtools server-lockdown action:preview confirm:<confirm>
+  Beta command; live server acceptance testing is still required.
+PASS | /moderation warn | Moderate Members | beta
+  p!moderation warn member:<@member-ID> reason:"Server rule violation"
+  Beta command; live server acceptance testing is still required.
+PASS | /moderation warnings | Moderate Members | beta
+  p!moderation warnings member:<@member-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /moderation clear-warnings | Moderate Members | beta
+  p!moderation clear-warnings member:<@member-ID> reason:"Server rule violation" confirm:true
+  Beta command; live server acceptance testing is still required.
+PASS | /moderation timeout | Moderate Members | beta
+  p!moderation timeout member:<@member-ID> minutes:5 reason:"Server rule violation"
+  Beta command; live server acceptance testing is still required.
+PASS | /moderation untimeout | Moderate Members | beta
+  p!moderation untimeout member:<@member-ID> reason:"Server rule violation"
+  Beta command; live server acceptance testing is still required.
+PASS | /moderation kick | Kick Members | beta
+  p!moderation kick member:<@member-ID> reason:"Server rule violation" confirm:true
+  Beta command; live server acceptance testing is still required.
+PASS | /moderation ban | Ban Members | beta
+  p!moderation ban member:<@member-ID> reason:"Server rule violation" confirm:true
+  Beta command; live server acceptance testing is still required.
+PASS | /moderation unban | Ban Members | beta
+  p!moderation unban user-id:<ID> reason:"Server rule violation"
+  Beta command; live server acceptance testing is still required.
+PASS | /moderation purge | Manage Messages | beta
+  p!moderation purge amount:5 confirm:true
+  Beta command; live server acceptance testing is still required.
+PASS | /moderation slowmode | Manage Channels | beta
+  p!moderation slowmode seconds:5
+  Beta command; live server acceptance testing is still required.
+PASS | /moderation lock | Manage Channels | beta
+  p!moderation lock reason:"Server rule violation"
+  Beta command; live server acceptance testing is still required.
+PASS | /moderation unlock | Manage Channels | beta
+  p!moderation unlock
+  Beta command; live server acceptance testing is still required.
+PASS | /moderation nickname | Manage Nicknames | beta
+  p!moderation nickname member:<@member-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /moderation cases | Moderate Members | beta
+  p!moderation cases
+  Beta command; live server acceptance testing is still required.
+PASS | /moderation case | Moderate Members | beta
+  p!moderation case id:5
+  Beta command; live server acceptance testing is still required.
+
+ROLES
+PASS | /rolemenu create | Manage Roles | beta
+  p!rolemenu create name:"VIP Members" text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /rolemenu list | Manage Roles | beta
+  p!rolemenu list
+  Beta command; live server acceptance testing is still required.
+PASS | /rolemenu show | Manage Roles | beta
+  p!rolemenu show id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /rolemenu add | Manage Roles | beta
+  p!rolemenu add id:#1 role:<@&role-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /rolemenu remove | Manage Roles | beta
+  p!rolemenu remove id:#1 role:<@&role-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /rolemenu rename | Manage Roles | beta
+  p!rolemenu rename id:#1 name:"VIP Members"
+  Beta command; live server acceptance testing is still required.
+PASS | /rolemenu description | Manage Roles | beta
+  p!rolemenu description id:#1 text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /rolemenu enable | Manage Roles | beta
+  p!rolemenu enable id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /rolemenu disable | Manage Roles | beta
+  p!rolemenu disable id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /rolemenu publish | Manage Roles | beta
+  p!rolemenu publish id:#1 channel:<#channel-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /rolemenu delete | Manage Roles | beta
+  p!rolemenu delete id:#1 confirm:true
+  Beta command; live server acceptance testing is still required.
+PASS | /rolemenu join | Everyone | beta
+  p!rolemenu join id:#1 role:<@&role-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /rolemenu leave | Everyone | beta
+  p!rolemenu leave id:#1 role:<@&role-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /roles permissions | Manage Roles | beta
+  p!roles permissions role:<@&role-ID> permissions:ManageMessages
+  Beta command; live server acceptance testing is still required.
+PASS | /roles add | Manage Roles | beta
+  p!roles add member:<@member-ID> role:<@&role-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /roles remove | Manage Roles | beta
+  p!roles remove member:<@member-ID> role:<@&role-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /roles toggle | Manage Roles | beta
+  p!roles toggle member:<@member-ID> role:<@&role-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /roles info | Everyone | beta
+  p!roles info role:<@&role-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /roles list | Everyone | beta
+  p!roles list
+  Beta command; live server acceptance testing is still required.
+PASS | /roles create | Manage Roles | beta
+  p!roles create name:"VIP Members"
+  Beta command; live server acceptance testing is still required.
+PASS | /roles delete | Manage Roles | beta
+  p!roles delete role:<@&role-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /roles rename | Manage Roles | beta
+  p!roles rename role:<@&role-ID> name:"VIP Members"
+  Beta command; live server acceptance testing is still required.
+PASS | /roles color | Manage Roles | beta
+  p!roles color role:<@&role-ID> hex:#7955ef
+  Beta command; live server acceptance testing is still required.
+PASS | /roles members | Everyone | beta
+  p!roles members role:<@&role-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /roles hoist | Manage Roles | beta
+  p!roles hoist role:<@&role-ID> enabled:true
+  Beta command; live server acceptance testing is still required.
+PASS | /roles mentionable | Manage Roles | beta
+  p!roles mentionable role:<@&role-ID> enabled:true
+  Beta command; live server acceptance testing is still required.
+PASS | /roles copy | Manage Roles | beta
+  p!roles copy role:<@&role-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /roles compare | Everyone | beta
+  p!roles compare first:<@&role-ID> second:<@&role-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /roles highest | Everyone | beta
+  p!roles highest
+  Beta command; live server acceptance testing is still required.
+
+TICKETS
+PASS | /ticket setup | Manage Server | beta
+  p!ticket setup
+  Beta command; live server acceptance testing is still required.
+PASS | /ticket transcript | Everyone | beta
+  p!ticket transcript
+  Beta command; live server acceptance testing is still required.
+PASS | /ticket controls | Ticket staff | beta
+  p!ticket controls
+  Beta command; live server acceptance testing is still required.
+PASS | /ticketpanel create | Manage Server | beta
+  p!ticketpanel create name:example text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /ticketpanel show | Manage Server | beta
+  p!ticketpanel show id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /ticketpanel title | Manage Server | beta
+  p!ticketpanel title id:#1 name:example
+  Beta command; live server acceptance testing is still required.
+PASS | /ticketpanel description | Manage Server | beta
+  p!ticketpanel description id:#1 text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /ticketpanel button | Manage Server | beta
+  p!ticketpanel button id:#1 label:<label>
+  Beta command; live server acceptance testing is still required.
+PASS | /ticketpanel enable | Manage Server | beta
+  p!ticketpanel enable id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /ticketpanel disable | Manage Server | beta
+  p!ticketpanel disable id:#1
+  Beta command; live server acceptance testing is still required.
+PASS | /ticketpanel publish | Manage Server | beta
+  p!ticketpanel publish id:#1 channel:<#channel-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /ticketpanel delete | Manage Server | beta
+  p!ticketpanel delete id:#1 confirm:true
+  Beta command; live server acceptance testing is still required.
+PASS | /ticketpanel open | Everyone | beta
+  p!ticketpanel open id:#1 subject:"Need help"
+  Beta command; live server acceptance testing is still required.
+PASS | /ticket open | Everyone | beta
+  p!ticket open subject:"Need help"
+  Beta command; live server acceptance testing is still required.
+PASS | /ticket close | Everyone | beta
+  p!ticket close
+  Beta command; live server acceptance testing is still required.
+PASS | /ticket claim | Ticket staff | beta
+  p!ticket claim
+  Beta command; live server acceptance testing is still required.
+PASS | /ticket unclaim | Ticket staff | beta
+  p!ticket unclaim
+  Beta command; live server acceptance testing is still required.
+PASS | /ticket add | Ticket staff | beta
+  p!ticket add member:<@member-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /ticket remove | Ticket staff | beta
+  p!ticket remove member:<@member-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /ticket rename | Ticket staff | beta
+  p!ticket rename name:example
+  Beta command; live server acceptance testing is still required.
+PASS | /ticket priority | Ticket staff | beta
+  p!ticket priority level:low
+  Beta command; live server acceptance testing is still required.
+PASS | /ticket info | Everyone | beta
+  p!ticket info
+  Beta command; live server acceptance testing is still required.
+PASS | /ticket list | Ticket staff | beta
+  p!ticket list
+  Beta command; live server acceptance testing is still required.
+PASS | /ticket my | Everyone | beta
+  p!ticket my
+  Beta command; live server acceptance testing is still required.
+PASS | /ticket stats | Ticket staff | beta
+  p!ticket stats
+  Beta command; live server acceptance testing is still required.
+PASS | /ticket subject | Everyone | beta
+  p!ticket subject text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /ticket reopen | Ticket staff | beta
+  p!ticket reopen
+  Beta command; live server acceptance testing is still required.
+PASS | /ticket staff | Everyone | beta
+  p!ticket staff
+  Beta command; live server acceptance testing is still required.
+
+AUTOMOD
+PASS | /automod emojis | Manage Server | beta
+  p!automod emojis maximum:5
+  Beta command; live server acceptance testing is still required.
+PASS | /security status | Manage Server | beta
+  p!security status
+  Beta command; live server acceptance testing is still required.
+PASS | /security anti-raid | Server Owner | beta
+  p!security anti-raid enabled:true
+  Beta command; live server acceptance testing is still required.
+PASS | /security anti-nuke | Server Owner | beta
+  p!security anti-nuke enabled:true
+  Beta command; live server acceptance testing is still required.
+PASS | /security trusted-add | Server Owner | beta
+  p!security trusted-add member:<@member-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /security trusted-remove | Server Owner | beta
+  p!security trusted-remove member:<@member-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /security log-channel | Server Owner | beta
+  p!security log-channel channel:<#channel-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /shield spam-enable | Manage Server | beta
+  p!shield spam-enable
+  Beta command; live server acceptance testing is still required.
+PASS | /shield spam-disable | Manage Server | beta
+  p!shield spam-disable
+  Beta command; live server acceptance testing is still required.
+PASS | /shield spam-limit | Manage Server | beta
+  p!shield spam-limit messages:5
+  Beta command; live server acceptance testing is still required.
+PASS | /shield spam-window | Manage Server | beta
+  p!shield spam-window seconds:5
+  Beta command; live server acceptance testing is still required.
+PASS | /shield spam-status | Manage Server | beta
+  p!shield spam-status
+  Beta command; live server acceptance testing is still required.
+PASS | /shield duplicates-enable | Manage Server | beta
+  p!shield duplicates-enable
+  Beta command; live server acceptance testing is still required.
+PASS | /shield duplicates-disable | Manage Server | beta
+  p!shield duplicates-disable
+  Beta command; live server acceptance testing is still required.
+PASS | /shield test | Manage Server | beta
+  p!shield test text:"Your text here"
+  Beta command; live server acceptance testing is still required.
+PASS | /automod status | Manage Server | beta
+  p!automod status
+  Beta command; live server acceptance testing is still required.
+PASS | /automod enable | Manage Server | beta
+  p!automod enable
+  Beta command; live server acceptance testing is still required.
+PASS | /automod disable | Manage Server | beta
+  p!automod disable
+  Beta command; live server acceptance testing is still required.
+PASS | /automod add-word | Manage Server | beta
+  p!automod add-word word:example
+  Beta command; live server acceptance testing is still required.
+PASS | /automod remove-word | Manage Server | beta
+  p!automod remove-word word:example
+  Beta command; live server acceptance testing is still required.
+PASS | /automod words | Manage Server | beta
+  p!automod words
+  Beta command; live server acceptance testing is still required.
+PASS | /automod links | Manage Server | beta
+  p!automod links mode:allow
+  Beta command; live server acceptance testing is still required.
+PASS | /automod invites | Manage Server | beta
+  p!automod invites mode:allow
+  Beta command; live server acceptance testing is still required.
+PASS | /automod caps | Manage Server | beta
+  p!automod caps percentage:5
+  Beta command; live server acceptance testing is still required.
+PASS | /automod mentions | Manage Server | beta
+  p!automod mentions maximum:5
+  Beta command; live server acceptance testing is still required.
+PASS | /automod reset | Manage Server | beta
+  p!automod reset
+  Beta command; live server acceptance testing is still required.
+PASS | /automod exempt-role | Manage Server | beta
+  p!automod exempt-role role:<@&role-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /automod unexempt-role | Manage Server | beta
+  p!automod unexempt-role role:<@&role-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /automod exempt-channel | Manage Server | beta
+  p!automod exempt-channel channel:<#channel-ID>
+  Beta command; live server acceptance testing is still required.
+PASS | /automod unexempt-channel | Manage Server | beta
+  p!automod unexempt-channel channel:<#channel-ID>
+  Beta command; live server acceptance testing is still required.
+
+FUN
+PASS | /social kill | Everyone | limited
+  p!social kill
+  Text-only non-graphic reaction. Animated anime media is not implemented for this action.
+PASS | /social shoot | Everyone | limited
+  p!social shoot
+  Text-only non-graphic reaction. Animated anime media is not implemented for this action.
+PASS | /social 8ball | Everyone | beta
+  p!social 8ball question:"Start an event?"
+  Beta command; live server acceptance testing is still required.
+PASS | /social ratewaifu | Everyone | beta
+  p!social ratewaifu character:<character>
+  Beta command; live server acceptance testing is still required.
+PASS | /social howsimp | Everyone | beta
+  p!social howsimp
+  Beta command; live server acceptance testing is still required.
+PASS | /social howgay | Everyone | beta
+  p!social howgay
+  Beta command; live server acceptance testing is still required.
+PASS | /social pickup | Everyone | beta
+  p!social pickup
+  Beta command; live server acceptance testing is still required.
+PASS | /social random-banner | Everyone | limited
+  p!social random-banner
+  Chooses among three Prix preview banners, not a searchable artwork library.
+PASS | /social random-pfp | Everyone | limited
+  p!social random-pfp
+  Chooses among three Prix preview avatars, not a searchable artwork library.
+PASS | /social facts | Everyone | beta
+  p!social facts
+  Beta command; live server acceptance testing is still required.
+PASS | /react hug | Everyone | beta
+  p!react hug
+  Beta command; live server acceptance testing is still required.
+PASS | /react kiss | Everyone | beta
+  p!react kiss
+  Beta command; live server acceptance testing is still required.
+PASS | /react lick | Everyone | beta
+  p!react lick
+  Beta command; live server acceptance testing is still required.
+PASS | /react cry | Everyone | beta
+  p!react cry
+  Beta command; live server acceptance testing is still required.
+PASS | /react smile | Everyone | beta
+  p!react smile
+  Beta command; live server acceptance testing is still required.
+PASS | /react happy | Everyone | beta
+  p!react happy
+  Beta command; live server acceptance testing is still required.
+PASS | /react hit | Everyone | beta
+  p!react hit
+  Beta command; live server acceptance testing is still required.
+PASS | /react slap | Everyone | beta
+  p!react slap
+  Beta command; live server acceptance testing is still required.
+PASS | /react pat | Everyone | beta
+  p!react pat
+  Beta command; live server acceptance testing is still required.
+PASS | /react wave | Everyone | beta
+  p!react wave
+  Beta command; live server acceptance testing is still required.
+PASS | /react highfive | Everyone | beta
+  p!react highfive
+  Beta command; live server acceptance testing is still required.
+PASS | /react dance | Everyone | beta
+  p!react dance
+  Beta command; live server acceptance testing is still required.
+PASS | /react blush | Everyone | beta
+  p!react blush
+  Beta command; live server acceptance testing is still required.
+PASS | /react smug | Everyone | beta
+  p!react smug
+  Beta command; live server acceptance testing is still required.
+PASS | /react poke | Everyone | beta
+  p!react poke
+  Beta command; live server acceptance testing is still required.
+PASS | /react cuddle | Everyone | beta
+  p!react cuddle
+  Beta command; live server acceptance testing is still required.
+PASS | /react wink | Everyone | beta
+  p!react wink
+  Beta command; live server acceptance testing is still required.
+PASS | /react cheer | Everyone | beta
+  p!react cheer
+  Beta command; live server acceptance testing is still required.
+PASS | /react roast | Everyone | beta
+  p!react roast
+  Beta command; live server acceptance testing is still required.
+PASS | /react meme | Everyone | beta
+  p!react meme
+  Beta command; live server acceptance testing is still required.
+PASS | /react jokes | Everyone | beta
+  p!react jokes
+  Beta command; live server acceptance testing is still required.
+PASS | /react dark-joke | Everyone | beta
+  p!react dark-joke
+  Beta command; live server acceptance testing is still required.
+PASS | /react optout | Everyone | beta
+  p!react optout
+  Beta command; live server acceptance testing is still required.
+PASS | /react optin | Everyone | beta
+  p!react optin
+  Beta command; live server acceptance testing is still required.
+PASS | /fun coin | Everyone | beta
+  p!fun coin
+  Beta command; live server acceptance testing is still required.
+PASS | /fun dice | Everyone | beta
+  p!fun dice
+  Beta command; live server acceptance testing is still required.
+PASS | /fun rps | Everyone | beta
+  p!fun rps choice:rock
+  Beta command; live server acceptance testing is still required.
+PASS | /fun shuffle | Everyone | beta
+  p!fun shuffle items:<items>
+  Beta command; live server acceptance testing is still required.
+PASS | /fun magic8 | Everyone | beta
+  p!fun magic8 question:"Start an event?"
+  Beta command; live server acceptance testing is still required.
+PASS | /fun math | Everyone | beta
+  p!fun math
+  Beta command; live server acceptance testing is still required.
+PASS | /fun trivia | Everyone | beta
+  p!fun trivia
+  Beta command; live server acceptance testing is still required.
+PASS | /fun scramble | Everyone | beta
+  p!fun scramble
+  Beta command; live server acceptance testing is still required.
+PASS | /fun number | Everyone | beta
+  p!fun number guess:5
+  Beta command; live server acceptance testing is still required.
+PASS | /fun rate | Everyone | beta
+  p!fun rate thing:<thing>
+  Beta command; live server acceptance testing is still required.
+PASS | /fun fact | Everyone | beta
+  p!fun fact
+  Beta command; live server acceptance testing is still required.
+PASS | /fun joke | Everyone | beta
+  p!fun joke
+  Beta command; live server acceptance testing is still required.
+PASS | /fun would-you-rather | Everyone | beta
+  p!fun would-you-rather
+  Beta command; live server acceptance testing is still required.
+PASS | /fun odd-even | Everyone | beta
+  p!fun odd-even choice:odd number:5
+  Beta command; live server acceptance testing is still required.
+PASS | /fun teams | Everyone | beta
+  p!fun teams members:<members> teams:5
+  Beta command; live server acceptance testing is still required.

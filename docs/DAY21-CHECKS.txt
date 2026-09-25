@@ -1,0 +1,31 @@
+DAY21 CHECKS
+
+Build: npm run build passed, including strict TypeScript validation.
+Full root suite: 595 passed, 0 failed, 12 skipped.
+Service suites: backend 18 passed, bot 55 passed, shared 8 passed.
+Total passing checks across the main suites: 676.
+After the paused-reminder listing adjustment, the targeted reminder/database
+suite passed again: 134 passed, 0 failed, 1 commercial-mode skip.
+
+The 12 root skips retain tests for paused commercial functionality and the optional
+Worker runtime profile unavailable here. Tests have not been deleted to hide failures.
+
+Command audit: 608 actions, 24 categories, 44 Discord root commands, 115 help
+category pages checked, zero routing/help/prefix-schema failures. Existing readiness
+labels still identify 3 unimplemented actions and 7 limited actions; this release
+does not claim those are finished.
+
+New tests use PostgreSQL-compatible PGlite with real migrations and handlers:
+- Existing records receive stable numbers without losing UUIDs or content.
+- Delete/restart does not reuse numbers; ownership and server isolation stay intact.
+- Legacy DM reminders pause without exposing text in a guessed channel.
+- Reminders deliver to the saved channel once and fail safely if access is lost.
+- Announcement embeds retain images, fields and buttons for immediate/scheduled sends.
+- Nonstaff cannot send announcements; mention parsing stays restricted.
+- Prefix output stays in-channel; sensitive notes require private slash replies.
+- Short marketplace IDs preserve atomic sale and cross-server checks.
+- Temporary-ban cancellation accepts short references with existing permission checks.
+
+Not performed: live Discord acceptance, Windows Docker Desktop execution,
+interactive browser visual review or production deployment. Test the quick examples
+on your server after startup. No real email or payment was sent.

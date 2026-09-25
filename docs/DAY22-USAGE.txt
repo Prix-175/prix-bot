@@ -1,0 +1,102 @@
+PRIX DAY22 — TICKETS AND PROTECTION
+
+TICKETS
+!ticket setup
+Posts a persistent support embed with a Create ticket button in that channel.
+Running setup again refreshes the same saved quick-setup panel. Moving it to a
+new channel invalidates the previous button. No collector timeout is used.
+It persists while its message/database record exists and Prix is online.
+
+/ticket setup channel:#support support-role:@Support category:Tickets
+Use Discord's channel/role pickers. Manage Server is required for setup.
+Configure a support role so non-administrator staff can view private tickets.
+Otherwise server administrators can assist. New channels deny @everyone and
+allow the opener, Prix and configured support roles; Discord administrators
+can always view them. Server settings control maximum open tickets per member.
+
+Claim: support staff only. Close: opener or staff. Reopen: staff only.
+Transcript: opener or staff, if enabled in ticket settings. Up to the latest
+500 messages as text, with attachment links. Not a full archive; deleted
+messages and expired attachment links cannot be recovered.
+/ticket controls restores the action panel inside an older/current ticket.
+Refreshing it invalidates earlier control buttons in that channel.
+
+Ticket settings in Dashboard -> Tickets still control welcome title/message,
+banner, support roles, parent category and transcripts. Advanced ticketpanel
+commands remain. Use /ticketpanel list for the short record reference; edit
+panel title/description with those commands, then run setup again to refresh.
+The quick-setup button remains labelled Create ticket.
+
+SERVER PROTECTION
+First complete the environment/Discord permission steps in START-DAY22.txt.
+Keep Dashboard -> AutoMod category enabled. The security configuration commands
+are server-owner only; managers can read /security status. The Prix app owner
+has no special permission to configure somebody else's server.
+
+1. Create a private #security-log channel for staff.
+   /security log-channel channel:#security-log
+2. Observe normal activity before using automatic containment:
+   /security anti-raid enabled:true joins:10 seconds:10 action:alert
+   /security anti-nuke enabled:true actions:3 seconds:10 action:alert
+   /security status
+3. When appropriate for your server, explicitly enable containment:
+   /security anti-raid enabled:true joins:10 seconds:10 action:timeout account-hours:24
+   /security anti-nuke enabled:true actions:3 seconds:10 action:strip-roles
+4. Exempt only an executor you have deliberately trusted, such as a migration bot:
+   /security trusted-add member:@TrustedBot
+   /security trusted-remove member:@TrustedBot
+5. Stop an individual protection with enabled:false. Turning off the AutoMod
+   category or that protection's command switch also stops its event processing.
+
+Anti-raid counts observed joins. At the threshold it checks at most 50 recent
+joiners and can timeout eligible human accounts younger than account-hours for
+10 minutes. It does not ban anyone, timeout older accounts or stop joining.
+It runs one burst response per configured window, not a server lockdown.
+Choose a threshold that fits legitimate event/invite traffic.
+
+Anti-nuke consumes Discord's verified audit entry event and counts actions per
+executor: channel deletion, role deletion, bans, kicks and webhook creation.
+It does NOT monitor every possible permission change or malicious action.
+With strip-roles, it removes editable, non-managed dangerous roles from that
+executor, not from the server. Regular roles stay intact. Administrator,
+Manage Server/Roles/Channels/Webhooks, Ban/Kick/Moderate Members are the monitored
+role permissions. Managed integration roles, owner and higher roles may remain
+outside Prix's control. Existing webhooks are not revoked automatically.
+
+This is reactive containment after events. Deleted channels/messages cannot be
+restored. A compromised owner or bot token cannot be solved by role monitoring.
+Use Discord's native AutoMod/verification settings and restrict staff permissions
+as well. If your server is not receiving audit events, check View Audit Log.
+
+Filters (Manage Server permission):
+/automod enable
+/automod links mode:block
+/automod invites mode:block
+/automod add-word word:your-blocked-phrase
+/automod emojis maximum:8
+/automod status
+/automod emojis maximum:0  turns the emoji filter off.
+Blocked words use case-insensitive substring matching. Link filtering detects
+HTTP(S), www and common bare domains; it is not a universal malicious-link scan.
+Emoji detection counts custom Discord emoji, Unicode emoji and joined sequences.
+Staff with Manage Messages and configured exempt roles/channels bypass filters.
+Prix requires Manage Messages in the affected channels to remove messages.
+
+Spam:
+/shield spam-enable
+/shield spam-limit messages:6
+/shield spam-window seconds:5
+/shield duplicates-enable
+/shield spam-status
+Message-rate/duplicate detection already existed and remains available.
+
+Persistence: security configuration lives in PostgreSQL prix_member_state.
+Short-lived event counters/cooldowns are in prix_security_events and
+prix_security_cooldowns, pruned after about an hour while the bot is running.
+Alerts are recorded in community_events and sent to the configured log channel.
+
+References reviewed for the panel flow and gateway requirements:
+https://docs.tickettool.xyz/general/setup
+https://docs.tickettool.xyz/dashboard/panel-configs
+https://docs.discord.com/developers/events/gateway-events
+This is Prix's own implementation, not Ticket Tool code.

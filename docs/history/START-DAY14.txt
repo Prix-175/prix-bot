@@ -1,0 +1,61 @@
+PRIX DAY14 — START
+
+1. Purane Prix terminal me Ctrl+C dabao.
+2. ZIP naye folder me extract karo. Inner prix-v3-day14 folder kholo.
+3. Apni working .env ko server.js ke paas copy karo.
+   .env.example ko working .env ke upar copy mat karna.
+4. Root folder me CMD kholo:
+
+   notepad .env
+
+Contact ke liye in existing lines ko EDIT karo; line missing ho to ADD karo:
+
+   SUPPORT_DISCORD_USER_ID=YOUR_NUMERIC_DISCORD_USER_ID
+   SUPPORT_INSTAGRAM_USERNAME=your_instagram_username
+   SUPPORT_EMAIL=your_support_email
+   PRIX_BETA_ENABLED=true
+   PRIX_BETA_VERSION=v3-day14
+   LEGAL_OPERATOR_NAME=Your service operator name
+   LEGAL_CONTACT_EMAIL=your_legal_or_support_email
+   LEGAL_EFFECTIVE_DATE=2026-09-19
+
+Discord USER ID chahiye, bot token/client secret nahi.
+Instagram me sirf username: @ ya profile URL ki zarurat nahi.
+SUPPORT_EMAIL wahi rakho jahan contact requests receive karni hain.
+Social profiles/email public website aur bot contact menu me dikhte hain.
+Blank ya invalid contact value ka link nahi dikhega.
+LEGAL_CONTACT_EMAIL blank ho to SUPPORT_EMAIL use hota hai.
+PRIX_BETA_ENABLED=true rakhne se beta notice active rehta hai.
+Old PRIX_BETA_VERSION value bhi reload behavior ko block nahi karti.
+Legal effective date ko apni policy publication date ke hisab se set kar sakte ho.
+
+5. Docker Desktop me Engine running hone do.
+6. Root folder me:
+
+   npm install
+   node server.js
+
+Agli baar sirf node server.js. Ya START-PRIX.bat double-click.
+Dashboard ka launcher me printed URL kholo. Wahi hostname use karo jo OAuth redirect me hai.
+Stop: Ctrl+C ek baar. Purana aur naya Prix saath me mat chalao.
+Database same Docker PostgreSQL/Redis volumes me rahega. Volumes delete mat karna.
+
+DAY14 ME KYA BADLA
+- Landing, setup aur policy UI me seedhi wording.
+- Contact page pe configured Discord, Instagram aur Email first render se available.
+- Beta Ignore sirf current visit ke liye. Reload/new visit par notice phir dikhega.
+- Terms, refund, cancellation aur payment wording proper service-policy format me.
+- !server, /server aur /info server: name, logo, banner, channels, total roles, total members.
+  Banner/logo sirf tab dikhta hai jab server me set hai. Role total me @everyone included hai.
+- Old built-in website headline/description automatically update; custom copy preserved.
+- Existing custom command embed templates still apply if you enabled them in Dashboard.
+
+PAYMENT STATUS
+Policy wording update hui hai. Is update ne live checkout enable nahi kiya.
+Existing test/no-charge checkout aur billing gates wahi hain. Real charges accept karne
+se pehle operator details, chosen provider aur published purchase terms match karna zaruri hai.
+
+QUICK CHECK
+- /contact kholo: apne 3 configured contact links check karo.
+- Beta notice Ignore karo, reload karo: notice phir aana chahiye.
+- Apne prefix ke saath server command chalao; /server bhi check karo.

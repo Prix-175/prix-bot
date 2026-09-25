@@ -1,0 +1,37 @@
+PRIX SPLIT DEPLOYMENT — checks performed 2026-09-25
+
+PASS: Vite static frontend build and separate Node API route bundle.
+PASS: strict frontend TypeScript check.
+PASS: 14 split gateway / browser transport logic tests.
+PASS: 14 deployment/migration + Day22 ticket/security regression tests.
+PASS: 18 backend + 55 bot + 8 shared service tests.
+Total: 109 automated test cases passed in those selected suites.
+
+Additional HTTP integration passed with actual backend route handlers,
+repositories and isolated PGlite SQL running all 20 migrations:
+- OAuth state, verifier-bound one-use handoff, managed-server directory.
+- Prefix save through gateway/private API; SQL value checked and read back.
+- Guild command catalog, owner operations, logout revocation.
+- Static deep-route fallback, built JavaScript and no fixture secrets in bundle.
+Discord/OAuth responses were simulated. This was NOT a real Discord login.
+
+Security behavior checked: disallowed origins, wrong/missing proof, callback
+state mismatch, reuse/expiry, owner preview, permissions, token revocation,
+cookie-only access rejection, service-secret and cookie leakage prevention.
+Only opaque session token hashes are persisted; encrypted Discord session
+values stay in server-side database. Browser sessionStorage is not immune to
+XSS: keep CSP, dependency maintenance and server validation in place.
+Gateway rate limit uses the observed connection IP, not untrusted bearer values
+or forwarded IP headers. Behind Render, clients may share the same 300/minute
+bucket; monitor 429s and configure a verified proxy strategy before scaling.
+
+NOT VERIFIED HERE:
+- Real Render Docker builds/resources, InfinityFree Apache/SSL, actual Discord.
+- Live browser rendering: browser download failed in this environment.
+- All hundreds of commands, live payments, high-volume capacity or uptime.
+- Transfer/restore of your actual PC database (no production data supplied).
+
+Optional browser fixture: tests/split-browser-smoke.mjs; requires Playwright
+and its Chromium installation. It does not use real Discord credentials.
+Before public release, complete step 8 in DEPLOY-START-HERE.txt on your domains.
+No account resources, domain records or production database were changed here.

@@ -1,0 +1,30 @@
+HISTORICAL: all-Render package verification. For the CURRENT split package use
+deployment/split/VERIFICATION.txt and DEPLOY-START-HERE.txt.
+
+Verified in the development workspace
+- Node-target production dashboard build completed.
+- TypeScript typecheck passed.
+- 5 new tests: Render environment/callback validation, API port behavior,
+  all 19 migrations, rollback, checksum/repeat protection and legacy DB adoption.
+- Service suites: 18 API + 55 bot + 8 shared tests passed.
+- Production HTTP smoke: homepage and JS asset, liveness, session route,
+  public catalog through a mock private API, unauthorized owner/settings routes,
+  forwarded HTTPS Discord redirect and HttpOnly/Secure OAuth state cookie.
+- Existing Day22 source preserved; changes are in this deployment copy.
+
+Not verified here
+- A real Render account's Blueprint resource validation and actual Docker build.
+- A live Discord OAuth token exchange, gateway login or slash registration.
+- Your real database import, Brevo mail delivery or production load/uptime.
+- PostgreSQL cross-process advisory-lock behavior (SQL tests use PGlite).
+No credentials were embedded. No paid resource or external account was created.
+The provided InfinityFree folder is an optional static entry page, not the SSR
+application. Render account validation and the launch checks remain necessary.
+
+Run checks locally after npm install:
+  node --test tests/render-deployment.test.mjs
+  node scripts/render-dashboard.js build
+  node tests/render-production-smoke.mjs
+  npm run typecheck
+  npm run test:services
+The smoke uses only dummy credentials and a mock API on localhost:3197/5197.

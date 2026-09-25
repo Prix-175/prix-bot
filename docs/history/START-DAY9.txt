@@ -1,0 +1,85 @@
+PRIX DAY9 - WINDOWS QUICK UPDATE
+
+1. Stop your old Prix terminal with Ctrl+C. Keep a backup of that folder.
+2. Extract this ZIP. Open the INNER prix-v3-day9 folder containing server.js.
+3. Copy your existing working .env into this folder. Do not overwrite it with .env.example.
+4. Open Docker Desktop; wait for Engine running.
+5. Open CMD inside this folder and run:
+
+   npm install
+   node server.js
+
+If replacing files inside an already-installed working folder, no new dependencies
+were added. Keep its .env and node_modules, then just run node server.js.
+
+Open http://localhost:5173 (match your OAuth callback hostname).
+The launcher uses the SAME prix-v3 Docker project and database volumes. Do not run
+old and new versions together. Never use docker compose down -v for this update.
+No new tokens/API keys are required. Anime pictures require outbound HTTPS access
+to api.waifu.pics and Discord must be able to load i.waifu.pics.
+
+Expected slash deployment: 41 roots; 604 catalog actions inside them.
+The new actions appear in Help, category switches, Embed Editor and Plan Maker.
+Standard Free/Pro/Elite/Prime tiers receive new action IDs once. Custom tiers must
+be assigned by the owner. Later owner edits are not undone on restart.
+
+TRY IN YOUR TEST SERVER:
+!help
+/play trivia mode:multi
+/play join
+/play answer text:your-answer
+/play xo mode:multi
+/play rps mode:multi
+/play choose choice:rock
+/play first-tap mode:multi
+/market browse
+/economy daily
+/market buy item:wood quantity:2
+/market offer item:wood price:10 quantity:1
+/market listings
+/expedition hunt
+/expedition map
+/market recipes
+/tools date
+/tools google query:Discord bot
+/react hug member:@friend
+/shield spam-enable
+/shield duplicates-enable
+
+Prefix examples (use your server's saved prefix, p! is only an example):
+p!hug @friend
+p!rps multi
+p!play join
+p!hunt
+p!sell wood 1
+p!channel info #general
+p!reminder ...  (use /help for existing reminder options)
+
+Only !help is universal. Other !commands need the server prefix to be !.
+ENABLE_PREFIX_COMMANDS=true plus Discord Message Content Intent is needed for
+prefix commands. Ordinary typing-game answers and spam checks also require
+ENABLE_MESSAGE_FEATURES=true. For multipart text, use named options or quotes.
+
+ECONOMY: Results now appear in the server for both prefix and slash commands.
+Balances, inventory and history/export responses are visible there. Use a
+suitable channel. Points cannot be bought or cashed out; no wagers or gambling.
+
+GAMES: One active round per channel, ten-minute expiry, three-second start delay.
+Multiplayer players must join explicitly. XO/RPS allow two players; other rounds
+allow up to ten. RPS multiplayer moves MUST use /play choose to remain hidden.
+XO and first-tap have clickable controls. Typing games accept matching ordinary
+messages after the start time, or /play answer. Speed depends on network/server
+receipt time. Reactions kiss/lick/cuddle/roast toward someone need their /react optin.
+Anyone can block targeted reactions using /react optout.
+
+MODERATION: Test only on a disposable channel. Channel nuke permanently loses
+messages/threads/pins and changes the channel ID; the server owner must preview
+and confirm within 60 seconds. Reconfigure dashboard channel references after it.
+Server-wide deletion is not included: /modtools server-lockdown is a reversible
+alternative (up to 50 normal text channels; explicit permission allows can bypass
+@everyone lockdown). Tempbans require Ban Members and role hierarchy. Keep the bot
+running for scheduled releases; overdue bans are checked after restart.
+
+Google command opens a search link. Mail opens an email draft; it does NOT send
+email to other people. Existing Brevo support remains separate. Real payments
+remain disabled. Read DAY9-UPDATE.md for limits and remaining original features.

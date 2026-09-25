@@ -1,0 +1,75 @@
+DAY15 — VERIFIED SCOPE
+
+DELIVERED
+1. Plan Maker compatibility fix:
+   - Day10 removed commands remained in stored older catalogs. The strict current schema
+     rejected them. This was reproduced with actual retired command IDs.
+   - On reading saved catalogs, only known retired command entries and their policies
+     are excluded. Prices, limits and current command selections are preserved.
+   - Unknown, never-recognized commands are still rejected; validation is not disabled.
+   - Built-in legal pages no longer require duplicate policy text in owner supplements.
+   - Save errors now show a persistent field list. Draft export is available on failure.
+   - Edits made while a save response is pending are preserved. Version conflicts still
+     require review; there is no unsafe silent overwrite of newer server data.
+
+2. Local checkout test harness (NOT a payment provider integration):
+   - Owner session, private TEST_GUILD_ID access, same-origin checks and API credential
+     checks protect the route. Backend independently checks owner/test configuration.
+   - Server computes the saved catalog price/discount; client-supplied amounts/PINs
+     or unexpected fields are rejected.
+   - Separate synthetic orders table; no real bank, wallet, card or merchant connection.
+   - Random 15-minute test orders; duplicate requests reuse the original order.
+   - A synthetic signed event exercises amount/currency/recipient/status verification.
+   - A SQL transaction updates the test receipt and 24-hour test entitlement together.
+   - Duplicate confirmation does not extend expiry or add another audit activation.
+   - Active access is not overwritten; reset the private test server to Free first.
+   - Cancelled/failed/expired orders do not grant access. No renewal machinery exists.
+   - Redis invalidation follows commit; existing cache TTL is the fallback.
+   - Success message explicitly says no money was paid.
+
+3. Encryption and data boundaries:
+   - Synthetic receipt identities, amounts, quote and fake recipient are encrypted with
+     AES-256-GCM before insertion, using a dedicated random key and unique nonce.
+   - Encryption is bound to the order ID through authenticated additional data.
+   - Separate derived keys are used for encryption, keyed lookups and event signing.
+   - Search fields contain keyed hashes, random references, status and timestamps.
+   - There are no PIN, OTP, bank password or card credential input/storage fields.
+   - Owner audit logs still identify the Discord account/server for accountability.
+   - This is encrypted storage, NOT a claim that the whole app is end-to-end encrypted.
+   - A running API cleans synthetic receipts older than 30 days after their test access
+     and order expiry. This does not affect ordinary server data or backups.
+   - Never apply this short retention to real payment records; real retention requirements
+     must be checked with the provider/operator before enabling live collection.
+
+NOT DELIVERED / NOT TESTED
+- No real payment collection, provider checkout, real webhook, payouts or live refunds.
+- No real PayPal or FamApp merchant integration.
+- No live buyer transaction or Windows/Docker/user-account test in this environment.
+- No security certification, penetration test or guarantee of perfect safety.
+- No interactive browser QA in this environment.
+
+VALIDATION
+- Production dashboard build passed.
+- Root automated suite: 584 passed, 0 failed, 1 optional Worker runtime skipped.
+- API tests: 18 passed. Bot tests: 55 passed. Shared tests: 8 passed.
+- New PGlite/API tests reproduce the old catalog problem and verify corrected save,
+  validation errors, version conflicts, unauthorized requests, encrypted records,
+  wrong amount/recipient/currency/signature/time/status, repeat confirmation,
+  cancellation/failure/expiry, access expiry and synthetic record cleanup.
+- Real parallel PostgreSQL transaction races and external bank/provider behavior have
+  not been exercised; a local test harness is not evidence that live payments work.
+
+PROVIDER RESEARCH (20 Sep 2026)
+Razorpay merchant eligibility and record obligations:
+https://razorpay.com/terms/
+PayPal India agreement (export/international service scope):
+https://www.paypal.com/in/legalhub/paypal/useragreement-full
+Server-side confirmation requirements, for later adult-operated integration review:
+https://razorpay.com/docs/payments/payment-gateway/web-integration/standard/integration-steps/
+
+LIVE WORK STILL REQUIRED
+An eligible adult merchant operator and approved provider arrangement must be established
+before real integration/activation. Provider-set settlement destination, one-time UPI-only
+checkout, authenticated provider confirmations, recovery/reconciliation, refunds/reversals,
+HTTPS hosting and key/backup operations must be implemented and tested before accepting money.
+A direct transfer screenshot, redirect URL or browser success flag must never grant paid access.

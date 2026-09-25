@@ -1,0 +1,56 @@
+PRIX DAY12 — WINDOWS START
+
+FIRST RUN
+1. Stop any older Prix terminal with Ctrl+C. Do not run two Prix copies together.
+2. Extract this ZIP to a new folder and open the inner prix-v3-day12 folder (the folder that contains server.js).
+3. Copy your existing working .env into this folder. If this is the first setup here, run:
+
+   copy .env.example .env
+   npm install
+
+   Then open it with:
+   notepad .env
+
+4. Keep Docker Desktop open and wait until Engine is running.
+5. In the same CMD window run:
+
+   node server.js
+
+The launcher starts PostgreSQL, Redis, the API, the Discord bot and the dashboard together. It also applies safe migrations and deploys slash commands. Do not open separate API/bot terminals unless you are debugging.
+
+DASHBOARD
+- Open http://127.0.0.1:5173/
+- Public pages: /commands, /contact, /legal, /terms, /privacy, /refunds, /cookies, /acceptable-use, /beta, /security
+- Owner tools: /owner (only the configured OWNER_USER_ID can use owner actions)
+- Stop everything cleanly by pressing Ctrl+C once in the server.js window.
+
+DAY12 ENV VALUES
+Keep all existing Day11 values. Optional public contact values are safe to publish:
+
+SUPPORT_DISCORD_USER_ID=your_discord_user_id
+SUPPORT_INSTAGRAM_USERNAME=your_instagram_username
+SUPPORT_EMAIL=your_support_email@example.com
+PUBLIC_WEBSITE_URL=http://localhost:5173
+PRIX_BETA_ENABLED=true
+PRIX_BETA_VERSION=v3-day12
+LEGAL_OPERATOR_NAME=your_name_or_business
+LEGAL_CONTACT_EMAIL=your_legal_email@example.com
+LEGAL_EFFECTIVE_DATE=2026-09-15
+
+Never put BOT_TOKEN, Discord client secret, database passwords, API keys or owner secrets in a public contact field. Do not paste any secret into chat or screenshots. Billing remains disabled in this build; checkout is a labelled test/no-charge flow only.
+
+COMMAND / HELP CHECK
+- Use !help (or your saved prefix) to browse categories, search, open a command and expand “How to use”.
+- Use /help for the slash version.
+- Use /setup or your prefix + setup to send the beta setup notice with Ignore, Contact us and Dashboard links.
+- The static audit covers all 604 catalog actions. It marks the small set of limited/in-development games clearly; those labels are not a claim of full live certification.
+
+VALIDATION COMMANDS
+Run these from the project root when needed:
+
+   npm run audit:commands
+   npm --prefix services/bot test
+   npm --prefix services/api test
+   npm test
+
+The final ZIP was checked with the automated build and test suites. Do one live Discord test in your own test server after filling .env. Before accepting real customers or payments, review the policy drafts, configure a real support sender/provider, and complete a separate production security review.

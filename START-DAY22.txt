@@ -1,0 +1,44 @@
+PRIX DAY22 — START HERE
+
+1. Stop your old Prix launcher with Ctrl+C and wait for shutdown.
+2. Extract this ZIP into its own prix-v3-day22 folder.
+3. Copy your working .env beside server.js. Keep your database password and
+   Compose project/volume settings unchanged. Do not run two copies together.
+4. Open Docker Desktop and wait for Engine running.
+5. Open CMD in the new folder:
+
+   npm install
+   node server.js
+
+Open http://localhost:5173 (use the same host as your Discord redirect URI).
+Press Ctrl+F5 once. The launcher applies migration 019 and deploys commands.
+Existing records/settings and billing code are kept. No database reset needed.
+For valuable data, use your existing backup workflow before updating.
+
+TICKETS
+In the support channel, run !ticket setup (use your actual saved prefix).
+For a staff role and ticket category, use the slash command:
+/ticket setup support-role:@Support category:Tickets
+Choose the actual role and category in Discord's selectors.
+Members click Create ticket. Each new ticket has Claim / Close / Transcript /
+Reopen controls. Older ticket channels: staff can run /ticket controls.
+
+SECURITY — NOT AUTOMATICALLY ENABLED BY INSTALLING
+For anti-raid, enable Server Members Intent in Discord Developer Portal -> Bot.
+Then change/add ENABLE_MEMBER_EVENTS=true in .env and restart Prix.
+For prefix commands and message filters, keep Message Content Intent on in
+Developer Portal, ENABLE_MESSAGE_FEATURES=true and ENABLE_PREFIX_COMMANDS=true.
+Do not enable a privileged intent in .env before Discord permits it.
+
+Give the Prix role View Audit Log, Manage Roles, Manage Channels, Manage Messages,
+Moderate Members, View Channels, Send Messages, Embed Links, Attach Files and
+Read Message History as needed. Move Prix above staff roles it should contain.
+No blanket Administrator permission is required by these added features.
+
+Server owner: run /security status, then follow docs/DAY22-USAGE.txt.
+Choose a private log channel and begin with alert mode. Automatic timeouts or
+role removal only happen if you explicitly select those actions.
+
+Payments remain disabled. Server permissions and capacity limits still apply.
+The bot must stay online to observe events; no bot can guarantee a fully secure
+server or contain its server owner/higher roles.

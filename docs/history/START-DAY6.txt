@@ -1,0 +1,36 @@
+PRIX V3 — DAY6 UI UPDATE
+
+This release keeps the Day5 backend, database, authentication and command
+catalog unchanged. Day6 is a dashboard polish release only.
+
+WINDOWS QUICK START
+1. Stop the running Prix process with Ctrl+C.
+2. Extract this ZIP. Open the inner `prix-v3-day6` folder.
+3. Copy everything inside that folder into your existing Prix project folder
+   (the folder that already contains `server.js`). Choose Replace when Windows
+   asks. Do not replace your `.env` file.
+4. Keep the existing `node_modules` folder. No fresh install is needed unless
+   your local install is missing.
+5. From the project root run:
+
+   node server.js
+
+6. Open http://localhost:5173 and sign in with Discord.
+
+WHAT CHANGED
+- Manage server cards now show connected/available status, member/online
+  stats, server IDs and clear actions in a Prix-branded layout.
+- The dashboard sidebar has a slide-down COMMAND CATEGORIES drawer.
+- Embed editor command selection is module-first: select a category, then a
+  command. The complete catalog is no longer dumped into one long selector.
+- Message Studio has a high-end live preview with Discord/Showcase modes,
+  field/button/content meters, local counter timer and animated preview chrome.
+- Prix logo is used in the dashboard wordmark and server workspace header.
+- Sidebar, server selector, main content and save bar now clamp overflow on
+  narrow screens.
+
+NOTES
+- The local counter/timer is a visual editor preview only; it does not change
+  the Discord payload or add unsupported fields to a saved template.
+- Tier planning remains owner-only at `/owner`.
+- Existing `.env`, PostgreSQL data and Redis volumes are preserved.

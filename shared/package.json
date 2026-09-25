@@ -1,0 +1,11 @@
+{
+  "name": "@prix/core",
+  "version": "3.0.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    "./settings": "./src/settings.js",
+    "./errors": "./src/errors.js",
+    "./cooldowns": "./src/cooldowns.js"
+  }
+}

@@ -1,0 +1,35 @@
+PRIX DAY8 — QUICK START (WINDOWS)
+
+1. Stop any old Prix process with Ctrl+C and make a backup copy of the project.
+2. Open Docker Desktop and wait until Engine says Running.
+3. Keep your existing .env. If you made a new folder, copy only .env into its
+   root; never copy node_modules or commit/publish .env.
+4. From the project root run:
+
+   node server.js
+
+5. Open the same hostname used by DISCORD_REDIRECT_URI (normally
+   http://localhost:5173). The category drawer is under COMMAND CATEGORIES;
+   use its search field or scroll inside it to reach every category.
+6. Owner-only Plan Maker is at /owner. It is not visible to other Discord users.
+
+If API/database says degraded, do not delete Docker volumes. Check the API
+terminal and run `docker compose ps`; PostgreSQL must be Healthy. If a key was
+changed, restart the launcher so API and dashboard use the same values.
+
+DAY8 SECURITY CHECKLIST
+
+- Rotate the Discord bot token, Discord OAuth client secret, database password,
+  dashboard API key and owner secrets if any of them were pasted into chat,
+  screenshots, tickets or a public repository. Put only the new values in .env.
+- In Discord Developer Portal keep only the Message Content intent if prefix
+  commands need it; keep Member intent off unless welcome/member events are
+  required. Do not grant the bot Administrator; give only needed channel/role
+  permissions and keep its role below protected roles.
+- Leave `TRUST_PROXY=false` for this local setup. Never expose ports 5173, 3100,
+  3101, 5432 or 6379 to the public internet or with router port forwarding.
+- Use HTTPS before any public deployment, a managed PostgreSQL/Redis service,
+  encrypted backups, secret rotation and monitoring. Set TRUST_PROXY=true only
+  after a trusted reverse proxy is in front of the API.
+- Keep Docker volumes for local data. Back up PostgreSQL with a tested restore;
+  a hard-drive copy alone is not a safe backup.

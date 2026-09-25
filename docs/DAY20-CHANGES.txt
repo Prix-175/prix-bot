@@ -1,0 +1,41 @@
+DAY20 — FREE RELEASE
+
+Scope
+All existing available features are free. This does not implement previously
+unfinished command handlers or claim all planned 615 commands exist. The current
+catalog contains 604 command actions in 24 categories, with readiness labels retained.
+
+Shared behavior
+shared/src/access-mode.js defines one release-wide source switch. The bot, API and
+built dashboard consume it consistently. No browser-exposed secret is involved.
+A runtime catalog projects every known command and applicable customization into
+one free tier. The owner catalog in PostgreSQL is not replaced by this projection.
+Expired or linked paid tiers cannot reduce free access. Unknown commands remain invalid.
+
+Paused systems
+Checkout, sandbox checkout, owner tier grants, account subscriptions and slot links
+are blocked at API boundaries. Public pricing/checkout/subscription pages show free
+access. No price, promo or tier edit is accepted while paused. Their implementations
+remain in the source. Existing commercial records and linked servers are retained.
+Website-only owner edits preserve original stored tiers and promos inside the update
+transaction. Cleanup jobs for dormant checkout receipts are paused as well.
+
+Dashboard and setup
+Add Prix enters free setup directly: prefix, update channel and review.
+No optional upgrade step. Owner settings remain private and website editing works.
+Custom embeds/buttons, aliases, cooldown settings, moderation reason/confirmation
+settings and role permission defaults have no paid gate. Discord permission checks,
+role hierarchy, dangerous-action safeguards and per-server switches still apply.
+
+Capacity
+Free does not remove shared service capacity or API/schema safety limits:
+10,000 blocked words; 250 ticket panels; 25 ticket questions; 250 role panels;
+365-day log retention ceiling where the existing retention setting is used.
+Normal rate limits, queue limits and Discord platform limits still apply.
+No subscription-based daily command quota or ten-server access allocation is needed.
+
+Data and future work
+No new database migration is necessary for free mode. Stored tiers, prices, promos,
+expiry values and account-slot records are retained. Existing historical migrations
+still run idempotently through the normal launcher. Monetization remains paused;
+a future release would need a separate review before enabling it.

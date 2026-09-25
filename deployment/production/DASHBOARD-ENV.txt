@@ -1,0 +1,41 @@
+DASHBOARD WORKER: SERVER-SIDE CONFIGURATION
+
+The existing Vinext/Cloudflare Worker target is retained. It handles pages, server-side
+Discord OAuth and same-origin /api proxies. A static HTML-only Pages upload would lose
+those server routes; do not upload dashboard/dist/client alone as the whole app.
+
+Worker secret/config allowlist (set via the deployment operator's provider controls):
+  BOT_TOKEN                     Bot token for server-resource/permission lookups
+  CLIENT_ID                     Discord application ID
+  DISCORD_CLIENT_SECRET         OAuth secret
+  DISCORD_REDIRECT_URI           https://YOUR_DASHBOARD/api/auth/callback
+  OWNER_USER_ID                  Prix owner ID
+  OWNER_SESSION_SECRET          Strong random server session key
+  PRIX_API_URL                   https://YOUR_API_HOSTNAME (not localhost)
+  PRIX_DASHBOARD_API_KEY         Must match production API DASHBOARD_API_KEY
+  ENABLE_LOCAL_OWNER_ACCESS      false
+  PUBLIC_WEBSITE_URL             https://YOUR_DASHBOARD
+  SUPPORT_EMAIL                 Public support contact
+  SUPPORT_DISCORD_USER_ID        Public support profile ID
+  SUPPORT_INSTAGRAM_USERNAME     Public support username
+  PRIX_BETA_ENABLED              true
+  PRIX_BETA_VERSION              v3-day17
+  LEGAL_OPERATOR_NAME / LEGAL_CONTACT_EMAIL / LEGAL_EFFECTIVE_DATE
+
+Never set credentials with VITE_ or NEXT_PUBLIC_ prefixes. Do not commit a populated
+Wrangler vars file. No DATABASE_URL, Redis password, Brevo key or database backup key
+is needed in the dashboard. Production gateway secrets are not used by this release.
+
+Build from project root with npm run build. The generated Worker config is
+  dashboard/dist/server/wrangler.json
+It references the compiled server and ../client assets. Build artifacts are not in the ZIP.
+Use that generated Worker configuration with the deployment operator's existing
+Cloudflare project. Verify its name is prix-dashboard before publishing; publication is
+not performed by node server.js or node scripts/production.js.
+
+DNS/TLS, the exact OAuth callback, provider secrets, external uptime checks and a real
+Worker deployment smoke test are required at the actual host. This downloadable ZIP
+has no provider account access and does not create a VM or publish a domain.
+
+Official architecture reference:
+https://developers.cloudflare.com/workers/framework-guides/web-apps/nextjs/

@@ -1,0 +1,53 @@
+PRIX DAY15 — OWNER SAVE FIX + LOCAL CHECKOUT TESTS
+
+IMPORTANT: Real UPI/GPay/Paytm/PayPal payments are NOT enabled in this ZIP.
+No money is collected. No gateway account, UPI address or payment PIN is needed.
+The new checkout page is visible only to the Prix owner and affects only TEST_GUILD_ID.
+
+START
+1. Purana Prix Ctrl+C se band karo.
+2. ZIP naye folder me extract karo. Inner prix-v3-day15 folder kholo.
+3. Working .env ko server.js ke paas copy karo. Secrets dobara generate mat karna.
+4. Docker Desktop me Engine running hone do.
+5. Root folder ke CMD me:
+
+   npm install
+   node server.js
+
+Plan Maker /owner kholo, Refresh karo, phir tier change aur Save test karo.
+Purane removed-command IDs ab read par clean honge; next Save par clean catalog persist hoga.
+Existing prices, plan limits, valid commands aur custom names preserve hote hain.
+Agar phir error aaye, red panel ki exact error/reference bhejna; .env/secrets nahi.
+Save conflict par Download unsaved draft use karo, phir latest catalog Refresh karke changes review karo.
+
+OPTIONAL: LOCAL CHECKOUT TEST
+Bot stop karke root CMD me:
+
+   npm run prepare:checkout-test
+   node server.js
+
+Ye command root .env me dedicated LOCAL test encryption key banati hai aur
+ENABLE_CHECKOUT_SANDBOX=true set karti hai. Existing key reuse hoti hai; token/API keys change nahi hote.
+.env ko private backup me rakho; encrypted test receipts read karne ke liye key chahiye.
+
+- OWNER_USER_ID apna account hona chahiye.
+- TEST_GUILD_ID apna PRIVATE test server hona chahiye, jise tum manage karte ho.
+- Owner → Website & test access me test server ko Free karo, agar paid/test tier active hai.
+- Owner → Checkout tests kholo; save kiya hua tier aur period select karo.
+- Create test order → Simulate success & activate test tier.
+- Congratulations message + 24-hour test access milega. Actually charged amount hamesha Rs 0.
+- Failure/Cancel bhi test kar sakte ho. Duplicate success access ko extend nahi karta.
+- No automatic renewal. Existing bot expiry logic 24-hour test access expire karta hai.
+- Redis available ho to bot cache immediately invalidate hota hai; otherwise cache TTL applies.
+
+NORMAL START ab bhi sirf node server.js hai.
+Same Docker project/volumes use hote hain. Database reset/delete nahi karna.
+
+LIVE PAYMENT STATUS
+This build cannot collect money, even if BILLING_ENABLED is changed.
+A provider-eligible adult/guardian must be the actual merchant operator and handle the
+merchant account, approvals and settlement responsibility. Do not use a borrowed account
+or someone else's credentials. The live provider adapter, real payment verification,
+public HTTPS webhook and settlement/refund acceptance checks are still outstanding.
+
+See docs/DAY15-CHANGES.txt for exact scope and verification.

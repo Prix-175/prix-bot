@@ -1,0 +1,21 @@
+DAY20 VERIFICATION
+
+npm run build: PASS (strict TypeScript check and production dashboard build).
+node --test tests/*.test.mjs: 585 passed, 0 failed, 12 skipped.
+npm run test:services: backend 18 passed; bot 55 passed; shared 8 passed.
+Total executed passing checks: 666. No failing checks.
+
+The 12 root skips cover paused commercial-mode tests and the optional Worker
+runtime profile unavailable in this environment. Paused tests remain in source.
+New free-mode tests exercise the real Fastify API, PostgreSQL-compatible PGlite
+with all existing migrations, bot policy/settings caches and built dashboard routes.
+
+Verified: free command and advanced customization policies; unknown-command denial;
+commercial endpoints blocked even with old sandbox flags; public pages omit checkout;
+owner website saves preserve stored tier/promo data; account links and original stored
+plan/expiry remain intact; owner and API authentication boundaries remain enforced.
+Existing tenant isolation, CSRF, role permissions and command/handler checks still run.
+
+Limits of verification: no live Discord account, Windows Docker Desktop session,
+real cloud deployment or interactive browser visual pass was available. Live setup
+and command checks on your own server remain necessary. No payment was attempted.

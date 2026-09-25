@@ -1,0 +1,106 @@
+PRIX DAY13 — CODE KAHAN MILEGA?
+
+ROOT (jahan server.js hai)
+  server.js             Ek command se database, API, bot aur dashboard start/stop.
+  .env                  Tumhari existing keys/settings. Sirf root me ek copy.
+  package.json          Root commands aur sab apps ki install list.
+  docker-compose.yml    PostgreSQL, Redis, API aur bot containers.
+
+BOT
+  bot/src/index.js                 Discord login aur events.
+  bot/src/commands/                24 category folders, har command ki apni entry file.
+  bot/src/handlers/                Actual command actions, routing, buttons aur common checks.
+  bot/src/services/               Database, cache, metrics aur background workers.
+  bot/src/utils/                  Small reusable helpers.
+  bot/src/config/environment.js   Root .env se bot configuration.
+  bot/src/registry.js             Category command files ko live bot se jodta hai.
+  bot/src/deploy-commands.js      Discord par slash command list update karta hai.
+
+EXAMPLE: BAN KA CODE
+  1. bot/src/commands/moderation/ban.js kholo.
+  2. Upar command ka kaam, handler aur help/options path comment me hai.
+  3. Actual action: bot/src/handlers/moderation/commands.js
+     Isme "ban command ka kaam" search karo.
+  4. Naam/help: shared/src/command-catalog.js
+     Arguments: shared/src/command-options.js
+
+Har category ka index.js sari entry files load karta hai.
+Entry files sirf list/dummy files nahi hain: live slash/prefix routing inse guzarti hai.
+Similar commands common handlers share karti hain, isliye 604 baar same database code copy nahi kiya.
+Shared handler edit karoge to usko use karne wali related commands par bhi effect ho sakta hai.
+!help ka prefix menu information/help.js entry se chalta hai; /create role ka alias roles/create-alias.js me hai.
+
+DASHBOARD (WEBSITE)
+  dashboard/app/                  Page URLs: page.tsx aur layout.tsx.
+  dashboard/components/prix/      Landing, dashboard, command editor, help, setup UI.
+  dashboard/components/owner/     Plan Maker aur owner-only screens.
+  dashboard/components/ui/        Reusable button, input, dialog components.
+  dashboard/styles/              Purple/blue theme, layout aur responsive CSS.
+  dashboard/public/              Prix logo, icons aur images.
+  dashboard/app/api/             Website ke server routes: login aur API proxy.
+  dashboard/server/              OAuth, session, guild access aur private API helpers.
+  dashboard/lib/                 Browser helpers aur shared UI types.
+
+app/api aur server browser code nahi hain. Ye website ke server par chalte hain.
+Bot token/API key ko components ya public folder me mat rakhna.
+
+BACKEND (PRIVATE API)
+  backend/src/server.js              API routes.
+  backend/src/repositories/          Database me settings/plans save/read.
+  backend/src/schemas/               Request data validation.
+  backend/src/middleware/            Authentication, safe errors aur request checks.
+  backend/src/services/email.js      Brevo support email queue.
+  backend/src/services/test-billing.js  Existing test checkout.
+  backend/src/database/connection.js Database connection.
+
+SHARED
+  shared/src/command-catalog.js      Main command list aur search.
+  shared/src/command-options.js      Main argument definitions.
+  shared/src/catalog/                Community, module, panel, interactive aur extra definitions.
+  shared/src/settings.js             Server defaults.
+  shared/src/commercial-catalog.js   Plan defaults.
+
+QUICK FINDER
+  docs/COMMAND-FILES.txt    Har command ka entry + handler + metadata path.
+  docs/FILE-MOVES.json      Day12 ka old path -> Day13 ka new path.
+  docs/history/            Purane release notes; daily start ke liye START-DAY13.txt use karo.
+
+CHECKS (optional, jab code edit karo)
+  npm run test:organization
+  npm run test:services
+  npm test
+  npm run audit:commands
+
+Aaj gameplay, plans, prices, UI aur database schema ko badalne ka kaam nahi hua.
+
+DAY15 PAYMENT TEST FILES (NO LIVE GATEWAY)
+  backend/src/services/billing/checkout-sandbox.js   Owner-only fake order lifecycle
+  backend/src/services/billing/sandbox-crypto.js     Test receipt encryption/signatures
+  dashboard/components/owner/checkout-sandbox.tsx   Owner checkout test page
+  database/migrations/015_checkout_sandbox.sql      Separate synthetic receipt table
+  shared/src/catalog-compatibility.js                Old retired-command cleanup
+  tests/day15-billing.test.mjs                       Security and saved-catalog regression tests
+
+DAY16 ADDITIONS
+  dashboard/components/owner/bulk-plans.tsx     Bulk category/feature editor and Undo.
+  shared/src/plan-bulk.js                       Shared bulk rules; prices preserved.
+  dashboard/components/owner/command-policies.tsx Individual policy pagination.
+  dashboard/app/checkout-demo/page.tsx          Public zero-charge demo route.
+  dashboard/components/prix/checkout-demo.tsx   Demo selection and simulated results.
+  shared/src/checkout-demo.js                   Read-only demo result calculation.
+  dashboard/styles/day16.css                    Responsive bulk editor and demo styling.
+  tests/day16-plans.test.mjs                    Bulk scope and demo invariants.
+
+DAY17 ADDITIONS
+  dashboard/components/prix/overview/    Server overview and setup recommendations.
+  dashboard/components/owner/operations.tsx   Private operations screen.
+  dashboard/app/{features,docs}/         Public category directory and setup docs.
+  dashboard/lib/hooks/use-unsaved-guard.ts   Link/shared navigation draft guard.
+  shared/src/runtime/                   Bounded queue and heartbeat sampling.
+  backend/src/workers/                   Separate mail/maintenance worker and health check.
+  backend/src/services/operations/       Guild-safe summaries and private service metrics.
+  database/migrations/016_operations.sql Heartbeat storage; no existing data reset.
+  scripts/backup.js                     Encrypt pg_dump; disposable restore drill.
+  scripts/lib/backup-crypto.js           Authenticated streaming encryption/decryption.
+  scripts/benchmark-queue.js             Synthetic local burst probe, no Discord traffic.
+  deployment/production/                Separate cloud-host configuration templates.

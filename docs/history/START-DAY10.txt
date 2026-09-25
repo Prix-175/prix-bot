@@ -1,0 +1,57 @@
+PRIX DAY10 - WINDOWS UPDATE
+
+1. Stop old Prix with Ctrl+C and keep a backup.
+2. Extract the ZIP. Open the INNER prix-v3-day10 folder containing server.js.
+3. Copy your working .env into this folder. Do not replace it with .env.example.
+4. Start Docker Desktop and wait for Engine running.
+5. In CMD opened inside this folder run:
+
+   npm install
+   node server.js
+
+Dashboard: http://localhost:5173
+Owner Plan Maker: http://localhost:5173/owner
+Contact Us: http://localhost:5173/contact
+
+This uses the same PostgreSQL and Redis Docker volumes. Do not run the old and
+new Prix folders together, and never use docker compose down -v.
+
+Day10 catalog: 604 active executable actions after the requested removals.
+Twenty-five new Day10 actions are grouped under /social, /arcade and /extra.
+The previous play arcade actions remain: trivia, word, number, XO, RPS, flag,
+fast typing, hangman and first-tap. Old arithmetic Games actions were removed.
+
+Examples (replace p! with the prefix saved for this server):
+p!social facts
+p!social 8ball question:"Will this ship?"
+p!arcade coinflip
+p!arcade quiz
+p!arcade match-challenge mode:multi
+p!extra calc expression:"25 * 4 + 10"
+p!extra translate from:en to:hi text:"Good morning"
+p!extra weather city:Surat
+p!extra suggest text:"Add a welcome checklist"
+p!extra emojilist
+p!extra shorten url:https://example.com/public-page
+p!extra timer minutes:10 text:"Check the ticket queue"
+p!roles permissions role:@Sub-mod permissions:ManageMessages action:add
+
+Contact Us now supports Query / help, Report a problem and Feedback / suggestion.
+User must sign in with Discord and provide a reply email; no email verification
+code is required for a support request. If Brevo is configured, the owner alert
+is queued. If Brevo is unavailable, the request is still stored in the owner
+Support inbox and the user receives a reference ID. Never enter tokens,
+passwords or payment information.
+
+Brevo delivery requires BREVO_API_KEY, a verified BREVO_SENDER_EMAIL and
+SUPPORT_EMAIL in the API environment. A provider accepting a message is not a
+guarantee it reached the inbox; inspect /owner/email for queued/failed jobs.
+
+Plan Maker now has category presets, selected-category bulk access, feature,
+cooldown and daily-use edits, source-tier copying and one-step undo. Save the
+catalog from the owner header. The top navigation includes Back and owner-only
+View as: Owner, Normal user or Visitor.
+
+No wagering or paid rewards were added. Anime reactions remain SFW and respect
+recipient opt-out rules. Weather/translation/short-link features depend on
+external providers and have timeouts.

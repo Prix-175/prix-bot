@@ -1,0 +1,35 @@
+PRIX DAY20 — FREE ACCESS
+
+1. Stop the old Prix launcher using Ctrl+C and wait for shutdown.
+2. Extract this ZIP into its own prix-v3-day20 folder.
+3. Copy your working .env into this folder, beside server.js.
+   Keep the existing PostgreSQL credentials and Compose project settings.
+   No new secrets or free-mode environment variable are required.
+4. Open Docker Desktop and wait for Engine running.
+5. Open CMD in prix-v3-day20 and run:
+
+   npm install
+   node server.js
+
+6. Open http://localhost:5173 and use the same hostname as your Discord redirect.
+   Hard refresh the browser once (Ctrl+F5) to load the new UI.
+
+Daily start: node server.js
+Daily stop: Ctrl+C once; wait for the launcher to finish.
+
+Do not delete Docker volumes or reset PostgreSQL. The same existing local data
+is reused when the Compose project and volume configuration stay unchanged.
+Do not run old and new launchers at the same time.
+
+DAY20 BEHAVIOR
+- Available commands and advanced message/button editing are free.
+- Custom aliases, role permission defaults and moderation behavior editing are free.
+- Payments, checkout demo and tier/subscription changes are paused server-side.
+- No ten-server subscription slot requirement in this release.
+- /owner now shows private website settings; commercial tabs are paused.
+- Old plan and checkout links explain free access instead of collecting payment.
+- Normal server permissions, disabled modules and abuse protection still apply.
+- Existing .env billing/demo flags cannot override this release's free mode.
+
+Quick check: sign in, select a server you manage, edit a command response,
+save it, then run that command in Discord. Payment links should show free access.

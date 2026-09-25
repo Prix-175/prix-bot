@@ -1,0 +1,49 @@
+PRIX DAY17 — START HERE
+
+LOCAL WINDOWS START (same as before)
+1. Purana Prix Ctrl+C se band karo.
+2. Day17 ZIP naye folder me extract karo. prix-v3-day17 kholo.
+3. Working .env ko server.js ke paas copy karo. Existing secrets regenerate mat karo.
+4. Docker Desktop Engine running hone do.
+5. Root CMD me:
+
+   npm install
+   node server.js
+
+No mandatory new .env values. Worker automatically start/stop hoga.
+Existing local prix-v3 PostgreSQL/Redis volumes same hain. Delete/reset mat karna.
+First build me time lag sakta hai; worker health check ko bhi complete hone do.
+
+CHECK THESE
+http://localhost:5173/dashboard  — new Overview, modules, usage, checklist
+http://localhost:5173/owner      — Day16 bulk Plan Maker preserved
+http://localhost:5173/owner/operations — owner-only queue/service/mail diagnostics
+http://localhost:5173/docs       — setup guide
+http://localhost:5173/features   — current category directory
+http://localhost:5173/checkout-demo — everyone can try a zero-charge demo
+
+On mobile/narrow window, Menu opens the server navigation drawer.
+In Modules: search aliases, filter enabled/locked/configured, paginate commands.
+Bulk enable/disable asks confirmation; Apply/Save remains explicit.
+No real payment is collected in this build.
+
+OPTIONAL LOCAL BACKUP (Docker/PostgreSQL running required)
+   npm run backup:init
+   npm run backup
+   npm run backup:status
+init creates BACKUP_ENCRYPTION_KEY in your local .env, without showing it on screen.
+Copy encrypted backups to a separate safe device/location; keep the key separately.
+To test a specific backup, use its exact filename:
+   node scripts/backup.js verify "backups/local/YOUR-FILE.prixbak"
+This restores to a temporary database and removes ONLY that test database.
+It does not overwrite your running database. Never upload your .env or backup key.
+
+PRODUCTION IS SEPARATE
+node server.js remains LOCAL development; it does not create a cloud host.
+Production templates live in deployment/production, with a separate .env.production.
+Do not replace local compose/env with production examples just to test Day17.
+Actual hosting/DNS/TLS/backup scheduling require configuration on the real host.
+See deployment/production/README.txt and DASHBOARD-ENV.txt when deploying.
+
+What was added/kept/pending: docs/DAY17-BLUEPRINT-MAP.txt
+Verification: docs/DAY17-CHECKS.txt

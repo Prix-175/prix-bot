@@ -1,0 +1,137 @@
+# Run through: node scripts/production.js up
+# Separate project/volumes; never use the local-development database in production.
+name: prix-production
+x-app: &app
+  restart: unless-stopped
+  init: true
+  read_only: true
+  tmpfs: ["/tmp:size=64m,mode=1777"]
+  cap_drop: [ALL]
+  security_opt: ["no-new-privileges:true"]
+  logging:
+    driver: json-file
+    options: {max-size: "10m", max-file: "3"}
+x-db-env: &db-env
+  DATABASE_URL: postgresql://prix_app:${APP_DB_PASSWORD:?Set APP_DB_PASSWORD}@postgres:5432/prix
+  REDIS_URL: redis://redis:6379
+  NODE_ENV: production
+services:
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: prix
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}
+    volumes: ["production_postgres:/var/lib/postgresql/data"]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres -d prix"]
+      interval: 5s
+      retries: 20
+      timeout: 3s
+  redis:
+    image: redis:7.4-alpine
+    restart: unless-stopped
+    command: ["redis-server", "--appendonly", "yes", "--maxmemory", "256mb", "--maxmemory-policy", "noeviction"]
+    volumes: ["production_redis:/data"]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      retries: 20
+      timeout: 3s
+  migrate:
+    image: postgres:17-alpine
+    profiles: [tools]
+    environment:
+      PGHOST: postgres
+      PGDATABASE: prix
+      PGUSER: postgres
+      PGPASSWORD: ${POSTGRES_PASSWORD}
+      APP_DB_PASSWORD: ${APP_DB_PASSWORD}
+    volumes: ["./database/migrations:/migrations:ro", "./deployment/production/grants.sql:/grants.sql:ro"]
+    command: ["sh", "-c", "set -e; for f in /migrations/*.sql; do psql -v ON_ERROR_STOP=1 -f $$f; done; psql -v ON_ERROR_STOP=1 -f /grants.sql"]
+    depends_on:
+      postgres: {condition: service_healthy}
+  api:
+    <<: *app
+    build: {context: ., dockerfile: backend/Dockerfile}
+    environment:
+      <<: *db-env
+      API_HOST: 0.0.0.0
+      API_PORT: 3100
+      RUN_BACKGROUND_JOBS: "false"
+      TRUST_PROXY: "false"
+      DASHBOARD_API_KEY: ${DASHBOARD_API_KEY:?Set DASHBOARD_API_KEY}
+      OWNER_USER_ID: ${OWNER_USER_ID:?Set OWNER_USER_ID}
+      TEST_GUILD_ID: ${TEST_GUILD_ID:-}
+      ENABLE_CHECKOUT_SANDBOX: "false"
+      BREVO_API_KEY: ${BREVO_API_KEY:-}
+      BREVO_SENDER_EMAIL: ${BREVO_SENDER_EMAIL:-}
+      BREVO_SENDER_NAME: ${BREVO_SENDER_NAME:-Prix}
+      SUPPORT_EMAIL: ${SUPPORT_EMAIL:-}
+      PUBLIC_WEBSITE_URL: ${PUBLIC_WEBSITE_URL:?Set PUBLIC_WEBSITE_URL}
+    healthcheck:
+      test: ["CMD", "node", "-e", "fetch('http://127.0.0.1:3100/health').then(r=>process.exit(r.ok?0:1)).catch(()=>process.exit(1))"]
+      interval: 10s
+      timeout: 5s
+      retries: 10
+    depends_on:
+      postgres: {condition: service_healthy}
+      redis: {condition: service_healthy}
+  worker:
+    <<: *app
+    build: {context: ., dockerfile: backend/Dockerfile}
+    command: ["node", "backend/src/workers/index.js"]
+    stop_grace_period: 35s
+    healthcheck:
+      test: ["CMD", "node", "backend/src/workers/health.js"]
+      interval: 15s
+      start_period: 30s
+      timeout: 5s
+      retries: 5
+    environment:
+      <<: *db-env
+      DASHBOARD_API_KEY: ${DASHBOARD_API_KEY}
+      BREVO_API_KEY: ${BREVO_API_KEY:-}
+      BREVO_SENDER_EMAIL: ${BREVO_SENDER_EMAIL:-}
+      BREVO_SENDER_NAME: ${BREVO_SENDER_NAME:-Prix}
+      SUPPORT_EMAIL: ${SUPPORT_EMAIL:-}
+      METRICS_RETENTION_DAYS: ${METRICS_RETENTION_DAYS:-0}
+    depends_on:
+      postgres: {condition: service_healthy}
+  bot:
+    <<: *app
+    build: {context: ., dockerfile: bot/Dockerfile}
+    environment:
+      <<: *db-env
+      BOT_TOKEN: ${BOT_TOKEN:?Set BOT_TOKEN}
+      CLIENT_ID: ${CLIENT_ID:?Set CLIENT_ID}
+      TEST_GUILD_ID: ${TEST_GUILD_ID:-}
+      ENABLE_PREFIX_COMMANDS: ${ENABLE_PREFIX_COMMANDS:-true}
+      ENABLE_MESSAGE_FEATURES: ${ENABLE_MESSAGE_FEATURES:-true}
+      ENABLE_MEMBER_EVENTS: ${ENABLE_MEMBER_EVENTS:-false}
+      HEALTH_PORT: 3101
+      COMMAND_CONCURRENCY: ${COMMAND_CONCURRENCY:-32}
+      COMMAND_QUEUE_LIMIT: ${COMMAND_QUEUE_LIMIT:-200}
+      COMMAND_QUEUE_WAIT_MS: ${COMMAND_QUEUE_WAIT_MS:-5000}
+      SUPPORT_DISCORD_USER_ID: ${SUPPORT_DISCORD_USER_ID:-}
+      SUPPORT_INSTAGRAM_USERNAME: ${SUPPORT_INSTAGRAM_USERNAME:-}
+      SUPPORT_EMAIL: ${SUPPORT_EMAIL:-}
+    depends_on:
+      postgres: {condition: service_healthy}
+      redis: {condition: service_healthy}
+  proxy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    environment:
+      API_HOSTNAME: ${API_HOSTNAME:?Set API_HOSTNAME}
+      ACME_EMAIL: ${ACME_EMAIL:?Set ACME_EMAIL}
+    ports: ["80:80", "443:443", "443:443/udp"]
+    volumes: ["./deployment/production/Caddyfile:/etc/caddy/Caddyfile:ro", "caddy_data:/data", "caddy_config:/config"]
+    depends_on:
+      api: {condition: service_healthy}
+volumes:
+  production_postgres:
+  production_redis:
+  caddy_data:
+  caddy_config:

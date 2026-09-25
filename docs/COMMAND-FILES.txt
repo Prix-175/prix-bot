@@ -1,0 +1,3657 @@
+PRIX DAY13 — COMMAND FILE FINDER
+
+Ctrl+F se command search karo. 604 catalog actions + 5 standalone/alias files.
+
+/social kill
+  Entry: bot/src/commands/fun/social-kill.js
+  Handler: bot/src/handlers/shared/extra-commands.js
+  Name/help: shared/src/catalog/extras.js
+  Arguments: shared/src/catalog/extras.js
+
+/social shoot
+  Entry: bot/src/commands/fun/social-shoot.js
+  Handler: bot/src/handlers/shared/extra-commands.js
+  Name/help: shared/src/catalog/extras.js
+  Arguments: shared/src/catalog/extras.js
+
+/social 8ball
+  Entry: bot/src/commands/fun/social-8ball.js
+  Handler: bot/src/handlers/shared/extra-commands.js
+  Name/help: shared/src/catalog/extras.js
+  Arguments: shared/src/catalog/extras.js
+
+/social ratewaifu
+  Entry: bot/src/commands/fun/social-ratewaifu.js
+  Handler: bot/src/handlers/shared/extra-commands.js
+  Name/help: shared/src/catalog/extras.js
+  Arguments: shared/src/catalog/extras.js
+
+/social howsimp
+  Entry: bot/src/commands/fun/social-howsimp.js
+  Handler: bot/src/handlers/shared/extra-commands.js
+  Name/help: shared/src/catalog/extras.js
+  Arguments: shared/src/catalog/extras.js
+
+/social howgay
+  Entry: bot/src/commands/fun/social-howgay.js
+  Handler: bot/src/handlers/shared/extra-commands.js
+  Name/help: shared/src/catalog/extras.js
+  Arguments: shared/src/catalog/extras.js
+
+/social pickup
+  Entry: bot/src/commands/fun/social-pickup.js
+  Handler: bot/src/handlers/shared/extra-commands.js
+  Name/help: shared/src/catalog/extras.js
+  Arguments: shared/src/catalog/extras.js
+
+/social random-banner
+  Entry: bot/src/commands/fun/social-random-banner.js
+  Handler: bot/src/handlers/shared/extra-commands.js
+  Name/help: shared/src/catalog/extras.js
+  Arguments: shared/src/catalog/extras.js
+
+/social random-pfp
+  Entry: bot/src/commands/fun/social-random-pfp.js
+  Handler: bot/src/handlers/shared/extra-commands.js
+  Name/help: shared/src/catalog/extras.js
+  Arguments: shared/src/catalog/extras.js
+
+/social facts
+  Entry: bot/src/commands/fun/social-facts.js
+  Handler: bot/src/handlers/shared/extra-commands.js
+  Name/help: shared/src/catalog/extras.js
+  Arguments: shared/src/catalog/extras.js
+
+/arcade connect4
+  Entry: bot/src/commands/games/arcade-connect4.js
+  Handler: bot/src/handlers/shared/extra-commands.js
+  Name/help: shared/src/catalog/extras.js
+  Arguments: shared/src/catalog/extras.js
+
+/arcade quiz
+  Entry: bot/src/commands/games/arcade-quiz.js
+  Handler: bot/src/handlers/shared/extra-commands.js
+  Name/help: shared/src/catalog/extras.js
+  Arguments: shared/src/catalog/extras.js
+
+/arcade word-chain
+  Entry: bot/src/commands/games/arcade-word-chain.js
+  Handler: bot/src/handlers/shared/extra-commands.js
+  Name/help: shared/src/catalog/extras.js
+  Arguments: shared/src/catalog/extras.js
+
+/arcade unscramble
+  Entry: bot/src/commands/games/arcade-unscramble.js
+  Handler: bot/src/handlers/shared/extra-commands.js
+  Name/help: shared/src/catalog/extras.js
+  Arguments: shared/src/catalog/extras.js
+
+/arcade wordle
+  Entry: bot/src/commands/games/arcade-wordle.js
+  Handler: bot/src/handlers/shared/extra-commands.js
+  Name/help: shared/src/catalog/extras.js
+  Arguments: shared/src/catalog/extras.js
+
+/arcade match-challenge
+  Entry: bot/src/commands/games/arcade-match-challenge.js
+  Handler: bot/src/handlers/shared/extra-commands.js
+  Name/help: shared/src/catalog/extras.js
+  Arguments: shared/src/catalog/extras.js
+
+/arcade coinflip
+  Entry: bot/src/commands/games/arcade-coinflip.js
+  Handler: bot/src/handlers/shared/extra-commands.js
+  Name/help: shared/src/catalog/extras.js
+  Arguments: shared/src/catalog/extras.js
+
+/arcade truth-dare
+  Entry: bot/src/commands/games/arcade-truth-dare.js
+  Handler: bot/src/handlers/shared/extra-commands.js
+  Name/help: shared/src/catalog/extras.js
+  Arguments: shared/src/catalog/extras.js
+
+/extra translate
+  Entry: bot/src/commands/utility/extra-translate.js
+  Handler: bot/src/handlers/shared/extra-commands.js
+  Name/help: shared/src/catalog/extras.js
+  Arguments: shared/src/catalog/extras.js
+
+/extra weather
+  Entry: bot/src/commands/utility/extra-weather.js
+  Handler: bot/src/handlers/shared/extra-commands.js
+  Name/help: shared/src/catalog/extras.js
+  Arguments: shared/src/catalog/extras.js
+
+/extra suggest
+  Entry: bot/src/commands/utility/extra-suggest.js
+  Handler: bot/src/handlers/shared/extra-commands.js
+  Name/help: shared/src/catalog/extras.js
+  Arguments: shared/src/catalog/extras.js
+
+/extra emojilist
+  Entry: bot/src/commands/utility/extra-emojilist.js
+  Handler: bot/src/handlers/shared/extra-commands.js
+  Name/help: shared/src/catalog/extras.js
+  Arguments: shared/src/catalog/extras.js
+
+/extra shorten
+  Entry: bot/src/commands/utility/extra-shorten.js
+  Handler: bot/src/handlers/shared/extra-commands.js
+  Name/help: shared/src/catalog/extras.js
+  Arguments: shared/src/catalog/extras.js
+
+/extra calc
+  Entry: bot/src/commands/utility/extra-calc.js
+  Handler: bot/src/handlers/shared/extra-commands.js
+  Name/help: shared/src/catalog/extras.js
+  Arguments: shared/src/catalog/extras.js
+
+/extra timer
+  Entry: bot/src/commands/utility/extra-timer.js
+  Handler: bot/src/handlers/shared/extra-commands.js
+  Name/help: shared/src/catalog/extras.js
+  Arguments: shared/src/catalog/extras.js
+
+/tools date
+  Entry: bot/src/commands/utility/tools-date.js
+  Handler: bot/src/handlers/utility/tools.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/tools day
+  Entry: bot/src/commands/utility/tools-day.js
+  Handler: bot/src/handlers/utility/tools.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/tools calendar
+  Entry: bot/src/commands/utility/tools-calendar.js
+  Handler: bot/src/handlers/utility/tools.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/tools countdown
+  Entry: bot/src/commands/utility/tools-countdown.js
+  Handler: bot/src/handlers/utility/tools.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/tools timezone
+  Entry: bot/src/commands/utility/tools-timezone.js
+  Handler: bot/src/handlers/utility/tools.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/tools timezones
+  Entry: bot/src/commands/utility/tools-timezones.js
+  Handler: bot/src/handlers/utility/tools.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/tools google
+  Entry: bot/src/commands/utility/tools-google.js
+  Handler: bot/src/handlers/utility/tools.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/tools mail
+  Entry: bot/src/commands/utility/tools-mail.js
+  Handler: bot/src/handlers/utility/tools.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/tools nickname
+  Entry: bot/src/commands/utility/tools-nickname.js
+  Handler: bot/src/handlers/utility/tools.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/tools nickname-reset
+  Entry: bot/src/commands/utility/tools-nickname-reset.js
+  Handler: bot/src/handlers/utility/tools.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/react hug
+  Entry: bot/src/commands/fun/react-hug.js
+  Handler: bot/src/handlers/fun/reactions.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/react kiss
+  Entry: bot/src/commands/fun/react-kiss.js
+  Handler: bot/src/handlers/fun/reactions.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/react lick
+  Entry: bot/src/commands/fun/react-lick.js
+  Handler: bot/src/handlers/fun/reactions.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/react cry
+  Entry: bot/src/commands/fun/react-cry.js
+  Handler: bot/src/handlers/fun/reactions.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/react smile
+  Entry: bot/src/commands/fun/react-smile.js
+  Handler: bot/src/handlers/fun/reactions.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/react happy
+  Entry: bot/src/commands/fun/react-happy.js
+  Handler: bot/src/handlers/fun/reactions.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/react hit
+  Entry: bot/src/commands/fun/react-hit.js
+  Handler: bot/src/handlers/fun/reactions.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/react slap
+  Entry: bot/src/commands/fun/react-slap.js
+  Handler: bot/src/handlers/fun/reactions.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/react pat
+  Entry: bot/src/commands/fun/react-pat.js
+  Handler: bot/src/handlers/fun/reactions.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/react wave
+  Entry: bot/src/commands/fun/react-wave.js
+  Handler: bot/src/handlers/fun/reactions.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/react highfive
+  Entry: bot/src/commands/fun/react-highfive.js
+  Handler: bot/src/handlers/fun/reactions.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/react dance
+  Entry: bot/src/commands/fun/react-dance.js
+  Handler: bot/src/handlers/fun/reactions.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/react blush
+  Entry: bot/src/commands/fun/react-blush.js
+  Handler: bot/src/handlers/fun/reactions.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/react smug
+  Entry: bot/src/commands/fun/react-smug.js
+  Handler: bot/src/handlers/fun/reactions.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/react poke
+  Entry: bot/src/commands/fun/react-poke.js
+  Handler: bot/src/handlers/fun/reactions.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/react cuddle
+  Entry: bot/src/commands/fun/react-cuddle.js
+  Handler: bot/src/handlers/fun/reactions.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/react wink
+  Entry: bot/src/commands/fun/react-wink.js
+  Handler: bot/src/handlers/fun/reactions.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/react cheer
+  Entry: bot/src/commands/fun/react-cheer.js
+  Handler: bot/src/handlers/fun/reactions.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/react roast
+  Entry: bot/src/commands/fun/react-roast.js
+  Handler: bot/src/handlers/fun/reactions.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/react meme
+  Entry: bot/src/commands/fun/react-meme.js
+  Handler: bot/src/handlers/fun/reactions.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/react jokes
+  Entry: bot/src/commands/fun/react-jokes.js
+  Handler: bot/src/handlers/fun/reactions.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/react dark-joke
+  Entry: bot/src/commands/fun/react-dark-joke.js
+  Handler: bot/src/handlers/fun/reactions.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/react optout
+  Entry: bot/src/commands/fun/react-optout.js
+  Handler: bot/src/handlers/fun/reactions.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/react optin
+  Entry: bot/src/commands/fun/react-optin.js
+  Handler: bot/src/handlers/fun/reactions.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/play trivia
+  Entry: bot/src/commands/games/play-trivia.js
+  Handler: bot/src/handlers/games/rounds.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/play word
+  Entry: bot/src/commands/games/play-word.js
+  Handler: bot/src/handlers/games/rounds.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/play number
+  Entry: bot/src/commands/games/play-number.js
+  Handler: bot/src/handlers/games/rounds.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/play xo
+  Entry: bot/src/commands/games/play-xo.js
+  Handler: bot/src/handlers/games/rounds.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/play rps
+  Entry: bot/src/commands/games/play-rps.js
+  Handler: bot/src/handlers/games/rounds.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/play flag
+  Entry: bot/src/commands/games/play-flag.js
+  Handler: bot/src/handlers/games/rounds.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/play fast-word
+  Entry: bot/src/commands/games/play-fast-word.js
+  Handler: bot/src/handlers/games/rounds.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/play fast-sentence
+  Entry: bot/src/commands/games/play-fast-sentence.js
+  Handler: bot/src/handlers/games/rounds.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/play hangman
+  Entry: bot/src/commands/games/play-hangman.js
+  Handler: bot/src/handlers/games/rounds.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/play first-type
+  Entry: bot/src/commands/games/play-first-type.js
+  Handler: bot/src/handlers/games/rounds.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/play first-tap
+  Entry: bot/src/commands/games/play-first-tap.js
+  Handler: bot/src/handlers/games/rounds.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/play join
+  Entry: bot/src/commands/games/play-join.js
+  Handler: bot/src/handlers/games/rounds.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/play answer
+  Entry: bot/src/commands/games/play-answer.js
+  Handler: bot/src/handlers/games/rounds.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/play letter
+  Entry: bot/src/commands/games/play-letter.js
+  Handler: bot/src/handlers/games/rounds.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/play move
+  Entry: bot/src/commands/games/play-move.js
+  Handler: bot/src/handlers/games/rounds.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/play choose
+  Entry: bot/src/commands/games/play-choose.js
+  Handler: bot/src/handlers/games/rounds.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/play tap
+  Entry: bot/src/commands/games/play-tap.js
+  Handler: bot/src/handlers/games/rounds.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/play status
+  Entry: bot/src/commands/games/play-status.js
+  Handler: bot/src/handlers/games/rounds.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/play stop
+  Entry: bot/src/commands/games/play-stop.js
+  Handler: bot/src/handlers/games/rounds.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/play hint
+  Entry: bot/src/commands/games/play-hint.js
+  Handler: bot/src/handlers/games/rounds.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/play stats
+  Entry: bot/src/commands/games/play-stats.js
+  Handler: bot/src/handlers/games/rounds.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/play leaderboard
+  Entry: bot/src/commands/games/play-leaderboard.js
+  Handler: bot/src/handlers/games/rounds.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/play rules
+  Entry: bot/src/commands/games/play-rules.js
+  Handler: bot/src/handlers/games/rounds.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/market browse
+  Entry: bot/src/commands/economy/market-browse.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/market search
+  Entry: bot/src/commands/economy/market-search.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/market item
+  Entry: bot/src/commands/economy/market-item.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/market buy
+  Entry: bot/src/commands/economy/market-buy.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/market sell
+  Entry: bot/src/commands/economy/market-sell.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/market offer
+  Entry: bot/src/commands/economy/market-offer.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/market listings
+  Entry: bot/src/commands/economy/market-listings.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/market buy-listing
+  Entry: bot/src/commands/economy/market-buy-listing.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/market cancel-listing
+  Entry: bot/src/commands/economy/market-cancel-listing.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/market my-listings
+  Entry: bot/src/commands/economy/market-my-listings.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/market history
+  Entry: bot/src/commands/economy/market-history.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/market gift
+  Entry: bot/src/commands/economy/market-gift.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/market transfer
+  Entry: bot/src/commands/economy/market-transfer.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/market inventory
+  Entry: bot/src/commands/economy/market-inventory.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/market balance
+  Entry: bot/src/commands/economy/market-balance.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/market recipes
+  Entry: bot/src/commands/economy/market-recipes.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/market craft
+  Entry: bot/src/commands/economy/market-craft.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/market salvage
+  Entry: bot/src/commands/economy/market-salvage.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/market favorite
+  Entry: bot/src/commands/economy/market-favorite.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/market favorites
+  Entry: bot/src/commands/economy/market-favorites.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/expedition hunt
+  Entry: bot/src/commands/economy/expedition-hunt.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/expedition forage
+  Entry: bot/src/commands/economy/expedition-forage.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/expedition fish
+  Entry: bot/src/commands/economy/expedition-fish.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/expedition mine
+  Entry: bot/src/commands/economy/expedition-mine.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/expedition map
+  Entry: bot/src/commands/economy/expedition-map.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/expedition travel
+  Entry: bot/src/commands/economy/expedition-travel.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/expedition location
+  Entry: bot/src/commands/economy/expedition-location.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/expedition cooldowns
+  Entry: bot/src/commands/economy/expedition-cooldowns.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/expedition catches
+  Entry: bot/src/commands/economy/expedition-catches.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/expedition bestiary
+  Entry: bot/src/commands/economy/expedition-bestiary.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/expedition quest
+  Entry: bot/src/commands/economy/expedition-quest.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/expedition claim
+  Entry: bot/src/commands/economy/expedition-claim.js
+  Handler: bot/src/handlers/economy/marketplace.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/modtools tempban
+  Entry: bot/src/commands/moderation/modtools-tempban.js
+  Handler: bot/src/handlers/moderation/tools.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/modtools tempbans
+  Entry: bot/src/commands/moderation/modtools-tempbans.js
+  Handler: bot/src/handlers/moderation/tools.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/modtools cancel-tempban
+  Entry: bot/src/commands/moderation/modtools-cancel-tempban.js
+  Handler: bot/src/handlers/moderation/tools.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/modtools channel-nuke-preview
+  Entry: bot/src/commands/moderation/modtools-channel-nuke-preview.js
+  Handler: bot/src/handlers/moderation/tools.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/modtools channel-nuke
+  Entry: bot/src/commands/moderation/modtools-channel-nuke.js
+  Handler: bot/src/handlers/moderation/tools.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/modtools server-lockdown
+  Entry: bot/src/commands/moderation/modtools-server-lockdown.js
+  Handler: bot/src/handlers/moderation/tools.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/shield spam-enable
+  Entry: bot/src/commands/automod/shield-spam-enable.js
+  Handler: bot/src/handlers/automod/spam-filter.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/shield spam-disable
+  Entry: bot/src/commands/automod/shield-spam-disable.js
+  Handler: bot/src/handlers/automod/spam-filter.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/shield spam-limit
+  Entry: bot/src/commands/automod/shield-spam-limit.js
+  Handler: bot/src/handlers/automod/spam-filter.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/shield spam-window
+  Entry: bot/src/commands/automod/shield-spam-window.js
+  Handler: bot/src/handlers/automod/spam-filter.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/shield spam-status
+  Entry: bot/src/commands/automod/shield-spam-status.js
+  Handler: bot/src/handlers/automod/spam-filter.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/shield duplicates-enable
+  Entry: bot/src/commands/automod/shield-duplicates-enable.js
+  Handler: bot/src/handlers/automod/spam-filter.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/shield duplicates-disable
+  Entry: bot/src/commands/automod/shield-duplicates-disable.js
+  Handler: bot/src/handlers/automod/spam-filter.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/shield test
+  Entry: bot/src/commands/automod/shield-test.js
+  Handler: bot/src/handlers/automod/spam-filter.js
+  Name/help: shared/src/catalog/interactive.js
+  Arguments: shared/src/catalog/interactive.js
+
+/afk set
+  Entry: bot/src/commands/utility/afk-set.js
+  Handler: bot/src/handlers/utility/afk.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/afk reason
+  Entry: bot/src/commands/utility/afk-reason.js
+  Handler: bot/src/handlers/utility/afk.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/afk clear-expired
+  Entry: bot/src/commands/utility/afk-clear-expired.js
+  Handler: bot/src/handlers/utility/afk.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/custom create
+  Entry: bot/src/commands/tags/custom-create.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/custom edit
+  Entry: bot/src/commands/tags/custom-edit.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/custom delete
+  Entry: bot/src/commands/tags/custom-delete.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/custom list
+  Entry: bot/src/commands/tags/custom-list.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/custom show
+  Entry: bot/src/commands/tags/custom-show.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/custom enable
+  Entry: bot/src/commands/tags/custom-enable.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/custom disable
+  Entry: bot/src/commands/tags/custom-disable.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/custom rename
+  Entry: bot/src/commands/tags/custom-rename.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/custom channel
+  Entry: bot/src/commands/tags/custom-channel.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/custom clear-channel
+  Entry: bot/src/commands/tags/custom-clear-channel.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/custom preview
+  Entry: bot/src/commands/tags/custom-preview.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/custom run
+  Entry: bot/src/commands/tags/custom-run.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/backup create
+  Entry: bot/src/commands/management/backup-create.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/backup list
+  Entry: bot/src/commands/management/backup-list.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/backup show
+  Entry: bot/src/commands/management/backup-show.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/backup diff
+  Entry: bot/src/commands/management/backup-diff.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/backup restore
+  Entry: bot/src/commands/management/backup-restore.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/backup rename
+  Entry: bot/src/commands/management/backup-rename.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/backup delete
+  Entry: bot/src/commands/management/backup-delete.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/backup export
+  Entry: bot/src/commands/management/backup-export.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/rolemenu create
+  Entry: bot/src/commands/roles/rolemenu-create.js
+  Handler: bot/src/handlers/shared/panels.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/rolemenu list
+  Entry: bot/src/commands/roles/rolemenu-list.js
+  Handler: bot/src/handlers/shared/panels.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/rolemenu show
+  Entry: bot/src/commands/roles/rolemenu-show.js
+  Handler: bot/src/handlers/shared/panels.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/rolemenu add
+  Entry: bot/src/commands/roles/rolemenu-add.js
+  Handler: bot/src/handlers/shared/panels.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/rolemenu remove
+  Entry: bot/src/commands/roles/rolemenu-remove.js
+  Handler: bot/src/handlers/shared/panels.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/rolemenu rename
+  Entry: bot/src/commands/roles/rolemenu-rename.js
+  Handler: bot/src/handlers/shared/panels.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/rolemenu description
+  Entry: bot/src/commands/roles/rolemenu-description.js
+  Handler: bot/src/handlers/shared/panels.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/rolemenu enable
+  Entry: bot/src/commands/roles/rolemenu-enable.js
+  Handler: bot/src/handlers/shared/panels.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/rolemenu disable
+  Entry: bot/src/commands/roles/rolemenu-disable.js
+  Handler: bot/src/handlers/shared/panels.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/rolemenu publish
+  Entry: bot/src/commands/roles/rolemenu-publish.js
+  Handler: bot/src/handlers/shared/panels.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/rolemenu delete
+  Entry: bot/src/commands/roles/rolemenu-delete.js
+  Handler: bot/src/handlers/shared/panels.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/rolemenu join
+  Entry: bot/src/commands/roles/rolemenu-join.js
+  Handler: bot/src/handlers/shared/panels.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/rolemenu leave
+  Entry: bot/src/commands/roles/rolemenu-leave.js
+  Handler: bot/src/handlers/shared/panels.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/schedule create
+  Entry: bot/src/commands/reminders/schedule-create.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/schedule list
+  Entry: bot/src/commands/reminders/schedule-list.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/schedule show
+  Entry: bot/src/commands/reminders/schedule-show.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/schedule edit
+  Entry: bot/src/commands/reminders/schedule-edit.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/schedule pause
+  Entry: bot/src/commands/reminders/schedule-pause.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/schedule resume
+  Entry: bot/src/commands/reminders/schedule-resume.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/schedule cancel
+  Entry: bot/src/commands/reminders/schedule-cancel.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/schedule reschedule
+  Entry: bot/src/commands/reminders/schedule-reschedule.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/schedule delete
+  Entry: bot/src/commands/reminders/schedule-delete.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/schedule history
+  Entry: bot/src/commands/reminders/schedule-history.js
+  Handler: bot/src/handlers/shared/scheduled-records.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/ticketpanel create
+  Entry: bot/src/commands/tickets/ticketpanel-create.js
+  Handler: bot/src/handlers/shared/panels.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/ticketpanel show
+  Entry: bot/src/commands/tickets/ticketpanel-show.js
+  Handler: bot/src/handlers/shared/panels.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/ticketpanel title
+  Entry: bot/src/commands/tickets/ticketpanel-title.js
+  Handler: bot/src/handlers/shared/panels.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/ticketpanel description
+  Entry: bot/src/commands/tickets/ticketpanel-description.js
+  Handler: bot/src/handlers/shared/panels.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/ticketpanel button
+  Entry: bot/src/commands/tickets/ticketpanel-button.js
+  Handler: bot/src/handlers/shared/panels.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/ticketpanel enable
+  Entry: bot/src/commands/tickets/ticketpanel-enable.js
+  Handler: bot/src/handlers/shared/panels.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/ticketpanel disable
+  Entry: bot/src/commands/tickets/ticketpanel-disable.js
+  Handler: bot/src/handlers/shared/panels.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/ticketpanel publish
+  Entry: bot/src/commands/tickets/ticketpanel-publish.js
+  Handler: bot/src/handlers/shared/panels.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/ticketpanel delete
+  Entry: bot/src/commands/tickets/ticketpanel-delete.js
+  Handler: bot/src/handlers/shared/panels.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/ticketpanel open
+  Entry: bot/src/commands/tickets/ticketpanel-open.js
+  Handler: bot/src/handlers/shared/panels.js
+  Name/help: shared/src/catalog/panels-and-records.js
+  Arguments: shared/src/catalog/panels-and-records.js
+
+/notes add
+  Entry: bot/src/commands/notes/add.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/notes show
+  Entry: bot/src/commands/notes/show.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/notes list
+  Entry: bot/src/commands/notes/list.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/notes edit
+  Entry: bot/src/commands/notes/edit.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/notes delete
+  Entry: bot/src/commands/notes/delete.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/notes pin
+  Entry: bot/src/commands/notes/pin.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/notes unpin
+  Entry: bot/src/commands/notes/unpin.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/notes search
+  Entry: bot/src/commands/notes/search.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/notes rename
+  Entry: bot/src/commands/notes/rename.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/notes append
+  Entry: bot/src/commands/notes/append.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/notes archive
+  Entry: bot/src/commands/notes/archive.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/notes restore
+  Entry: bot/src/commands/notes/restore.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/notes archived
+  Entry: bot/src/commands/notes/archived.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/notes export
+  Entry: bot/src/commands/notes/export.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/notes stats
+  Entry: bot/src/commands/notes/stats.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/reminders add
+  Entry: bot/src/commands/reminders/add.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/reminders list
+  Entry: bot/src/commands/reminders/list.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/reminders show
+  Entry: bot/src/commands/reminders/show.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/reminders edit
+  Entry: bot/src/commands/reminders/edit.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/reminders cancel
+  Entry: bot/src/commands/reminders/cancel.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/reminders pause
+  Entry: bot/src/commands/reminders/pause.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/reminders resume
+  Entry: bot/src/commands/reminders/resume.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/reminders snooze
+  Entry: bot/src/commands/reminders/snooze.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/reminders reschedule
+  Entry: bot/src/commands/reminders/reschedule.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/reminders completed
+  Entry: bot/src/commands/reminders/completed.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/reminders delete
+  Entry: bot/src/commands/reminders/delete.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/reminders clear
+  Entry: bot/src/commands/reminders/clear.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/reminders search
+  Entry: bot/src/commands/reminders/search.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/reminders stats
+  Entry: bot/src/commands/reminders/stats.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/reminders timezone
+  Entry: bot/src/commands/reminders/timezone.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/polls create
+  Entry: bot/src/commands/polls/create.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/polls vote
+  Entry: bot/src/commands/polls/vote.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/polls unvote
+  Entry: bot/src/commands/polls/unvote.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/polls results
+  Entry: bot/src/commands/polls/results.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/polls list
+  Entry: bot/src/commands/polls/list.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/polls close
+  Entry: bot/src/commands/polls/close.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/polls reopen
+  Entry: bot/src/commands/polls/reopen.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/polls delete
+  Entry: bot/src/commands/polls/delete.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/polls question
+  Entry: bot/src/commands/polls/question.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/polls options
+  Entry: bot/src/commands/polls/options.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/polls anonymous
+  Entry: bot/src/commands/polls/anonymous.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/polls public
+  Entry: bot/src/commands/polls/public.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/polls my
+  Entry: bot/src/commands/polls/my.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/polls info
+  Entry: bot/src/commands/polls/info.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/polls export
+  Entry: bot/src/commands/polls/export.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/suggestions submit
+  Entry: bot/src/commands/suggestions/submit.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/suggestions view
+  Entry: bot/src/commands/suggestions/view.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/suggestions list
+  Entry: bot/src/commands/suggestions/list.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/suggestions vote
+  Entry: bot/src/commands/suggestions/vote.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/suggestions unvote
+  Entry: bot/src/commands/suggestions/unvote.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/suggestions approve
+  Entry: bot/src/commands/suggestions/approve.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/suggestions reject
+  Entry: bot/src/commands/suggestions/reject.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/suggestions implement
+  Entry: bot/src/commands/suggestions/implement.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/suggestions edit
+  Entry: bot/src/commands/suggestions/edit.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/suggestions withdraw
+  Entry: bot/src/commands/suggestions/withdraw.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/suggestions comment
+  Entry: bot/src/commands/suggestions/comment.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/suggestions comments
+  Entry: bot/src/commands/suggestions/comments.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/suggestions status
+  Entry: bot/src/commands/suggestions/status.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/suggestions stats
+  Entry: bot/src/commands/suggestions/stats.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/suggestions export
+  Entry: bot/src/commands/suggestions/export.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/tags create
+  Entry: bot/src/commands/tags/create.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/tags get
+  Entry: bot/src/commands/tags/get.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/tags list
+  Entry: bot/src/commands/tags/list.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/tags edit
+  Entry: bot/src/commands/tags/edit.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/tags delete
+  Entry: bot/src/commands/tags/delete.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/tags rename
+  Entry: bot/src/commands/tags/rename.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/tags search
+  Entry: bot/src/commands/tags/search.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/tags info
+  Entry: bot/src/commands/tags/info.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/tags raw
+  Entry: bot/src/commands/tags/raw.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/tags random
+  Entry: bot/src/commands/tags/random.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/tags clone
+  Entry: bot/src/commands/tags/clone.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/tags transfer
+  Entry: bot/src/commands/tags/transfer.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/tags lock
+  Entry: bot/src/commands/tags/lock.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/tags unlock
+  Entry: bot/src/commands/tags/unlock.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/tags stats
+  Entry: bot/src/commands/tags/stats.js
+  Handler: bot/src/handlers/shared/community-commands.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/welcome status
+  Entry: bot/src/commands/welcome/status.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/welcome enable
+  Entry: bot/src/commands/welcome/enable.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/welcome disable
+  Entry: bot/src/commands/welcome/disable.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/welcome channel
+  Entry: bot/src/commands/welcome/channel.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/welcome message
+  Entry: bot/src/commands/welcome/message.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/welcome banner
+  Entry: bot/src/commands/welcome/banner.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/welcome color
+  Entry: bot/src/commands/welcome/color.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/welcome preview
+  Entry: bot/src/commands/welcome/preview.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/welcome test
+  Entry: bot/src/commands/welcome/test.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/welcome dm
+  Entry: bot/src/commands/welcome/dm.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/welcome join-role
+  Entry: bot/src/commands/welcome/join-role.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/welcome remove-role
+  Entry: bot/src/commands/welcome/remove-role.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/welcome joins
+  Entry: bot/src/commands/welcome/joins.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/welcome reset
+  Entry: bot/src/commands/welcome/reset.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/welcome variables
+  Entry: bot/src/commands/welcome/variables.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/levels rank
+  Entry: bot/src/commands/levels/rank.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/levels leaderboard
+  Entry: bot/src/commands/levels/leaderboard.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/levels profile
+  Entry: bot/src/commands/levels/profile.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/levels enable
+  Entry: bot/src/commands/levels/enable.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/levels disable
+  Entry: bot/src/commands/levels/disable.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/levels channel
+  Entry: bot/src/commands/levels/channel.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/levels xp-rate
+  Entry: bot/src/commands/levels/xp-rate.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/levels cooldown
+  Entry: bot/src/commands/levels/cooldown.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/levels reset
+  Entry: bot/src/commands/levels/reset.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/levels reset-user
+  Entry: bot/src/commands/levels/reset-user.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/levels give
+  Entry: bot/src/commands/levels/give.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/levels remove
+  Entry: bot/src/commands/levels/remove.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/levels rewards
+  Entry: bot/src/commands/levels/rewards.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/levels reward-add
+  Entry: bot/src/commands/levels/reward-add.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/levels reward-remove
+  Entry: bot/src/commands/levels/reward-remove.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/logging status
+  Entry: bot/src/commands/logging/status.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/logging enable
+  Entry: bot/src/commands/logging/enable.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/logging disable
+  Entry: bot/src/commands/logging/disable.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/logging channel
+  Entry: bot/src/commands/logging/channel.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/logging events
+  Entry: bot/src/commands/logging/events.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/logging event-enable
+  Entry: bot/src/commands/logging/event-enable.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/logging event-disable
+  Entry: bot/src/commands/logging/event-disable.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/logging recent
+  Entry: bot/src/commands/logging/recent.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/logging search
+  Entry: bot/src/commands/logging/search.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/logging member
+  Entry: bot/src/commands/logging/member.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/logging action
+  Entry: bot/src/commands/logging/action.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/logging stats
+  Entry: bot/src/commands/logging/stats.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/logging export
+  Entry: bot/src/commands/logging/export.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/logging retention
+  Entry: bot/src/commands/logging/retention.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/logging clear
+  Entry: bot/src/commands/logging/clear.js
+  Handler: bot/src/handlers/shared/community-settings.js
+  Name/help: shared/src/catalog/community.js
+  Arguments: shared/src/catalog/community.js
+
+/productivity task-add
+  Entry: bot/src/commands/productivity/task-add.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/productivity task-list
+  Entry: bot/src/commands/productivity/task-list.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/productivity task-show
+  Entry: bot/src/commands/productivity/task-show.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/productivity task-edit
+  Entry: bot/src/commands/productivity/task-edit.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/productivity task-rename
+  Entry: bot/src/commands/productivity/task-rename.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/productivity task-done
+  Entry: bot/src/commands/productivity/task-done.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/productivity task-reopen
+  Entry: bot/src/commands/productivity/task-reopen.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/productivity task-delete
+  Entry: bot/src/commands/productivity/task-delete.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/productivity task-priority
+  Entry: bot/src/commands/productivity/task-priority.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/productivity task-due
+  Entry: bot/src/commands/productivity/task-due.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/productivity task-search
+  Entry: bot/src/commands/productivity/task-search.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/productivity task-completed
+  Entry: bot/src/commands/productivity/task-completed.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/productivity task-overdue
+  Entry: bot/src/commands/productivity/task-overdue.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/productivity task-export
+  Entry: bot/src/commands/productivity/task-export.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/productivity task-stats
+  Entry: bot/src/commands/productivity/task-stats.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/productivity card-add
+  Entry: bot/src/commands/productivity/card-add.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/productivity card-list
+  Entry: bot/src/commands/productivity/card-list.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/productivity card-quiz
+  Entry: bot/src/commands/productivity/card-quiz.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/productivity card-answer
+  Entry: bot/src/commands/productivity/card-answer.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/productivity card-delete
+  Entry: bot/src/commands/productivity/card-delete.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/productivity focus-start
+  Entry: bot/src/commands/productivity/focus-start.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/productivity focus-status
+  Entry: bot/src/commands/productivity/focus-status.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/productivity focus-cancel
+  Entry: bot/src/commands/productivity/focus-cancel.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/productivity focus-finish
+  Entry: bot/src/commands/productivity/focus-finish.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/productivity focus-history
+  Entry: bot/src/commands/productivity/focus-history.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/knowledge create
+  Entry: bot/src/commands/knowledge/create.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/knowledge show
+  Entry: bot/src/commands/knowledge/show.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/knowledge list
+  Entry: bot/src/commands/knowledge/list.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/knowledge search
+  Entry: bot/src/commands/knowledge/search.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/knowledge edit
+  Entry: bot/src/commands/knowledge/edit.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/knowledge rename
+  Entry: bot/src/commands/knowledge/rename.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/knowledge delete
+  Entry: bot/src/commands/knowledge/delete.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/knowledge publish
+  Entry: bot/src/commands/knowledge/publish.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/knowledge unpublish
+  Entry: bot/src/commands/knowledge/unpublish.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/knowledge drafts
+  Entry: bot/src/commands/knowledge/drafts.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/knowledge archive
+  Entry: bot/src/commands/knowledge/archive.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/knowledge restore
+  Entry: bot/src/commands/knowledge/restore.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/knowledge archived
+  Entry: bot/src/commands/knowledge/archived.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/knowledge append
+  Entry: bot/src/commands/knowledge/append.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/knowledge clone
+  Entry: bot/src/commands/knowledge/clone.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/knowledge pin
+  Entry: bot/src/commands/knowledge/pin.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/knowledge unpin
+  Entry: bot/src/commands/knowledge/unpin.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/knowledge featured
+  Entry: bot/src/commands/knowledge/featured.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/knowledge topic
+  Entry: bot/src/commands/knowledge/topic.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/knowledge topics
+  Entry: bot/src/commands/knowledge/topics.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/knowledge by-topic
+  Entry: bot/src/commands/knowledge/by-topic.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/knowledge random
+  Entry: bot/src/commands/knowledge/random.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/knowledge export
+  Entry: bot/src/commands/knowledge/export.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/knowledge stats
+  Entry: bot/src/commands/knowledge/stats.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/knowledge link
+  Entry: bot/src/commands/knowledge/link.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/events create
+  Entry: bot/src/commands/events/create.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/events list
+  Entry: bot/src/commands/events/list.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/events show
+  Entry: bot/src/commands/events/show.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/events edit
+  Entry: bot/src/commands/events/edit.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/events rename
+  Entry: bot/src/commands/events/rename.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/events reschedule
+  Entry: bot/src/commands/events/reschedule.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/events publish
+  Entry: bot/src/commands/events/publish.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/events cancel
+  Entry: bot/src/commands/events/cancel.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/events delete
+  Entry: bot/src/commands/events/delete.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/events join
+  Entry: bot/src/commands/events/join.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/events leave
+  Entry: bot/src/commands/events/leave.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/events attendees
+  Entry: bot/src/commands/events/attendees.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/events my
+  Entry: bot/src/commands/events/my.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/events capacity
+  Entry: bot/src/commands/events/capacity.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/events location
+  Entry: bot/src/commands/events/location.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/events link
+  Entry: bot/src/commands/events/link.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/events note
+  Entry: bot/src/commands/events/note.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/events search
+  Entry: bot/src/commands/events/search.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/events upcoming
+  Entry: bot/src/commands/events/upcoming.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/events past
+  Entry: bot/src/commands/events/past.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/events drafts
+  Entry: bot/src/commands/events/drafts.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/events export
+  Entry: bot/src/commands/events/export.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/events stats
+  Entry: bot/src/commands/events/stats.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/events announce
+  Entry: bot/src/commands/events/announce.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/events clone
+  Entry: bot/src/commands/events/clone.js
+  Handler: bot/src/handlers/shared/content-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/embeds create
+  Entry: bot/src/commands/embeds/create.js
+  Handler: bot/src/handlers/embeds/editor.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/embeds list
+  Entry: bot/src/commands/embeds/list.js
+  Handler: bot/src/handlers/embeds/editor.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/embeds show
+  Entry: bot/src/commands/embeds/show.js
+  Handler: bot/src/handlers/embeds/editor.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/embeds title
+  Entry: bot/src/commands/embeds/title.js
+  Handler: bot/src/handlers/embeds/editor.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/embeds description
+  Entry: bot/src/commands/embeds/description.js
+  Handler: bot/src/handlers/embeds/editor.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/embeds color
+  Entry: bot/src/commands/embeds/color.js
+  Handler: bot/src/handlers/embeds/editor.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/embeds footer
+  Entry: bot/src/commands/embeds/footer.js
+  Handler: bot/src/handlers/embeds/editor.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/embeds author
+  Entry: bot/src/commands/embeds/author.js
+  Handler: bot/src/handlers/embeds/editor.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/embeds image
+  Entry: bot/src/commands/embeds/image.js
+  Handler: bot/src/handlers/embeds/editor.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/embeds thumbnail
+  Entry: bot/src/commands/embeds/thumbnail.js
+  Handler: bot/src/handlers/embeds/editor.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/embeds url
+  Entry: bot/src/commands/embeds/url.js
+  Handler: bot/src/handlers/embeds/editor.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/embeds timestamp
+  Entry: bot/src/commands/embeds/timestamp.js
+  Handler: bot/src/handlers/embeds/editor.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/embeds field-add
+  Entry: bot/src/commands/embeds/field-add.js
+  Handler: bot/src/handlers/embeds/editor.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/embeds field-remove
+  Entry: bot/src/commands/embeds/field-remove.js
+  Handler: bot/src/handlers/embeds/editor.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/embeds fields-clear
+  Entry: bot/src/commands/embeds/fields-clear.js
+  Handler: bot/src/handlers/embeds/editor.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/embeds button-add
+  Entry: bot/src/commands/embeds/button-add.js
+  Handler: bot/src/handlers/embeds/editor.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/embeds button-remove
+  Entry: bot/src/commands/embeds/button-remove.js
+  Handler: bot/src/handlers/embeds/editor.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/embeds buttons-clear
+  Entry: bot/src/commands/embeds/buttons-clear.js
+  Handler: bot/src/handlers/embeds/editor.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/embeds validate
+  Entry: bot/src/commands/embeds/validate.js
+  Handler: bot/src/handlers/embeds/editor.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/embeds send
+  Entry: bot/src/commands/embeds/send.js
+  Handler: bot/src/handlers/embeds/editor.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/embeds history
+  Entry: bot/src/commands/embeds/history.js
+  Handler: bot/src/handlers/embeds/editor.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/embeds clone
+  Entry: bot/src/commands/embeds/clone.js
+  Handler: bot/src/handlers/embeds/editor.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/embeds delete
+  Entry: bot/src/commands/embeds/delete.js
+  Handler: bot/src/handlers/embeds/editor.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/embeds import
+  Entry: bot/src/commands/embeds/import.js
+  Handler: bot/src/handlers/embeds/editor.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/embeds export
+  Entry: bot/src/commands/embeds/export.js
+  Handler: bot/src/handlers/embeds/editor.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/profiles show
+  Entry: bot/src/commands/profiles/show.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/profiles bio
+  Entry: bot/src/commands/profiles/bio.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/profiles title
+  Entry: bot/src/commands/profiles/title.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/profiles color
+  Entry: bot/src/commands/profiles/color.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/profiles banner
+  Entry: bot/src/commands/profiles/banner.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/profiles website
+  Entry: bot/src/commands/profiles/website.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/profiles timezone
+  Entry: bot/src/commands/profiles/timezone.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/profiles language
+  Entry: bot/src/commands/profiles/language.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/profiles pronouns
+  Entry: bot/src/commands/profiles/pronouns.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/profiles interests
+  Entry: bot/src/commands/profiles/interests.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/profiles favorite-game
+  Entry: bot/src/commands/profiles/favorite-game.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/profiles favorite-book
+  Entry: bot/src/commands/profiles/favorite-book.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/profiles status
+  Entry: bot/src/commands/profiles/status.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/profiles visibility
+  Entry: bot/src/commands/profiles/visibility.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/profiles clear-bio
+  Entry: bot/src/commands/profiles/clear-bio.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/profiles clear-banner
+  Entry: bot/src/commands/profiles/clear-banner.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/profiles clear-website
+  Entry: bot/src/commands/profiles/clear-website.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/profiles clear-pronouns
+  Entry: bot/src/commands/profiles/clear-pronouns.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/profiles export
+  Entry: bot/src/commands/profiles/export.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/profiles delete
+  Entry: bot/src/commands/profiles/delete.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/profiles preview
+  Entry: bot/src/commands/profiles/preview.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/profiles directory
+  Entry: bot/src/commands/profiles/directory.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/profiles search
+  Entry: bot/src/commands/profiles/search.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/profiles time
+  Entry: bot/src/commands/profiles/time.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/profiles privacy
+  Entry: bot/src/commands/profiles/privacy.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/economy balance
+  Entry: bot/src/commands/economy/balance.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/economy daily
+  Entry: bot/src/commands/economy/daily.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/economy weekly
+  Entry: bot/src/commands/economy/weekly.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/economy work
+  Entry: bot/src/commands/economy/work.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/economy shop
+  Entry: bot/src/commands/economy/shop.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/economy buy
+  Entry: bot/src/commands/economy/buy.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/economy inventory
+  Entry: bot/src/commands/economy/inventory.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/economy equip
+  Entry: bot/src/commands/economy/equip.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/economy unequip
+  Entry: bot/src/commands/economy/unequip.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/economy profile
+  Entry: bot/src/commands/economy/profile.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/economy leaderboard
+  Entry: bot/src/commands/economy/leaderboard.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/economy history
+  Entry: bot/src/commands/economy/history.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/economy item
+  Entry: bot/src/commands/economy/item.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/economy catalog
+  Entry: bot/src/commands/economy/catalog.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/economy collection
+  Entry: bot/src/commands/economy/collection.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/economy gift
+  Entry: bot/src/commands/economy/gift.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/economy transfer
+  Entry: bot/src/commands/economy/transfer.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/economy cooldowns
+  Entry: bot/src/commands/economy/cooldowns.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/economy rules
+  Entry: bot/src/commands/economy/rules.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/economy export
+  Entry: bot/src/commands/economy/export.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/economy reset
+  Entry: bot/src/commands/economy/reset.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/economy donate
+  Entry: bot/src/commands/economy/donate.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/economy donations
+  Entry: bot/src/commands/economy/donations.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/economy rename
+  Entry: bot/src/commands/economy/rename.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/economy stats
+  Entry: bot/src/commands/economy/stats.js
+  Handler: bot/src/handlers/shared/member-records.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/management channel-create
+  Entry: bot/src/commands/management/channel-create.js
+  Handler: bot/src/handlers/management/server-tools.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/management category-create
+  Entry: bot/src/commands/management/category-create.js
+  Handler: bot/src/handlers/management/server-tools.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/management voice-create
+  Entry: bot/src/commands/management/voice-create.js
+  Handler: bot/src/handlers/management/server-tools.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/management channel-rename
+  Entry: bot/src/commands/management/channel-rename.js
+  Handler: bot/src/handlers/management/server-tools.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/management channel-topic
+  Entry: bot/src/commands/management/channel-topic.js
+  Handler: bot/src/handlers/management/server-tools.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/management channel-delete
+  Entry: bot/src/commands/management/channel-delete.js
+  Handler: bot/src/handlers/management/server-tools.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/management channel-move
+  Entry: bot/src/commands/management/channel-move.js
+  Handler: bot/src/handlers/management/server-tools.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/management slowmode
+  Entry: bot/src/commands/management/slowmode.js
+  Handler: bot/src/handlers/management/server-tools.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/management voice-limit
+  Entry: bot/src/commands/management/voice-limit.js
+  Handler: bot/src/handlers/management/server-tools.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/management voice-bitrate
+  Entry: bot/src/commands/management/voice-bitrate.js
+  Handler: bot/src/handlers/management/server-tools.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/management thread-create
+  Entry: bot/src/commands/management/thread-create.js
+  Handler: bot/src/handlers/management/server-tools.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/management thread-archive
+  Entry: bot/src/commands/management/thread-archive.js
+  Handler: bot/src/handlers/management/server-tools.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/management thread-unarchive
+  Entry: bot/src/commands/management/thread-unarchive.js
+  Handler: bot/src/handlers/management/server-tools.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/management thread-lock
+  Entry: bot/src/commands/management/thread-lock.js
+  Handler: bot/src/handlers/management/server-tools.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/management thread-unlock
+  Entry: bot/src/commands/management/thread-unlock.js
+  Handler: bot/src/handlers/management/server-tools.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/management invites
+  Entry: bot/src/commands/management/invites.js
+  Handler: bot/src/handlers/management/server-tools.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/management invite-create
+  Entry: bot/src/commands/management/invite-create.js
+  Handler: bot/src/handlers/management/server-tools.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/management invite-revoke
+  Entry: bot/src/commands/management/invite-revoke.js
+  Handler: bot/src/handlers/management/server-tools.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/management emojis
+  Entry: bot/src/commands/management/emojis.js
+  Handler: bot/src/handlers/management/server-tools.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/management stickers
+  Entry: bot/src/commands/management/stickers.js
+  Handler: bot/src/handlers/management/server-tools.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/management channel-info
+  Entry: bot/src/commands/management/channel-info.js
+  Handler: bot/src/handlers/management/server-tools.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/management categories
+  Entry: bot/src/commands/management/categories.js
+  Handler: bot/src/handlers/management/server-tools.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/management threads
+  Entry: bot/src/commands/management/threads.js
+  Handler: bot/src/handlers/management/server-tools.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/management permissions
+  Entry: bot/src/commands/management/permissions.js
+  Handler: bot/src/handlers/management/server-tools.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/management boost-capacity
+  Entry: bot/src/commands/management/boost-capacity.js
+  Handler: bot/src/handlers/management/server-tools.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/analytics overview
+  Entry: bot/src/commands/analytics/overview.js
+  Handler: bot/src/handlers/analytics/reports.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/analytics commands
+  Entry: bot/src/commands/analytics/commands.js
+  Handler: bot/src/handlers/analytics/reports.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/analytics errors
+  Entry: bot/src/commands/analytics/errors.js
+  Handler: bot/src/handlers/analytics/reports.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/analytics latency
+  Entry: bot/src/commands/analytics/latency.js
+  Handler: bot/src/handlers/analytics/reports.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/analytics hourly
+  Entry: bot/src/commands/analytics/hourly.js
+  Handler: bot/src/handlers/analytics/reports.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/analytics daily
+  Entry: bot/src/commands/analytics/daily.js
+  Handler: bot/src/handlers/analytics/reports.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/analytics success-rate
+  Entry: bot/src/commands/analytics/success-rate.js
+  Handler: bot/src/handlers/analytics/reports.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/analytics command
+  Entry: bot/src/commands/analytics/command.js
+  Handler: bot/src/handlers/analytics/reports.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/analytics warnings
+  Entry: bot/src/commands/analytics/warnings.js
+  Handler: bot/src/handlers/analytics/reports.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/analytics moderation
+  Entry: bot/src/commands/analytics/moderation.js
+  Handler: bot/src/handlers/analytics/reports.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/analytics moderators
+  Entry: bot/src/commands/analytics/moderators.js
+  Handler: bot/src/handlers/analytics/reports.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/analytics tickets
+  Entry: bot/src/commands/analytics/tickets.js
+  Handler: bot/src/handlers/analytics/reports.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/analytics ticket-priority
+  Entry: bot/src/commands/analytics/ticket-priority.js
+  Handler: bot/src/handlers/analytics/reports.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/analytics ticket-staff
+  Entry: bot/src/commands/analytics/ticket-staff.js
+  Handler: bot/src/handlers/analytics/reports.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/analytics community
+  Entry: bot/src/commands/analytics/community.js
+  Handler: bot/src/handlers/analytics/reports.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/analytics polls
+  Entry: bot/src/commands/analytics/polls.js
+  Handler: bot/src/handlers/analytics/reports.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/analytics suggestions
+  Entry: bot/src/commands/analytics/suggestions.js
+  Handler: bot/src/handlers/analytics/reports.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/analytics levels
+  Entry: bot/src/commands/analytics/levels.js
+  Handler: bot/src/handlers/analytics/reports.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/analytics events
+  Entry: bot/src/commands/analytics/events.js
+  Handler: bot/src/handlers/analytics/reports.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/analytics growth
+  Entry: bot/src/commands/analytics/growth.js
+  Handler: bot/src/handlers/analytics/reports.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/analytics settings
+  Entry: bot/src/commands/analytics/settings.js
+  Handler: bot/src/handlers/analytics/reports.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/analytics usage-today
+  Entry: bot/src/commands/analytics/usage-today.js
+  Handler: bot/src/handlers/analytics/reports.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/analytics export
+  Entry: bot/src/commands/analytics/export.js
+  Handler: bot/src/handlers/analytics/reports.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/analytics retention
+  Entry: bot/src/commands/analytics/retention.js
+  Handler: bot/src/handlers/analytics/reports.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/analytics health
+  Entry: bot/src/commands/analytics/health.js
+  Handler: bot/src/handlers/analytics/reports.js
+  Name/help: shared/src/catalog/modules.js
+  Arguments: shared/src/catalog/modules.js
+
+/utility ping
+  Entry: bot/src/commands/utility/ping.js
+  Handler: bot/src/handlers/utility/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/utility choose
+  Entry: bot/src/commands/utility/choose.js
+  Handler: bot/src/handlers/utility/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/utility roll
+  Entry: bot/src/commands/utility/roll.js
+  Handler: bot/src/handlers/utility/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/utility random
+  Entry: bot/src/commands/utility/random.js
+  Handler: bot/src/handlers/utility/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/utility timestamp
+  Entry: bot/src/commands/utility/timestamp.js
+  Handler: bot/src/handlers/utility/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/utility calculate
+  Entry: bot/src/commands/utility/calculate.js
+  Handler: bot/src/handlers/utility/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/utility color
+  Entry: bot/src/commands/utility/color.js
+  Handler: bot/src/handlers/utility/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/utility reverse
+  Entry: bot/src/commands/utility/reverse.js
+  Handler: bot/src/handlers/utility/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/utility percent
+  Entry: bot/src/commands/utility/percent.js
+  Handler: bot/src/handlers/utility/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/info server
+  Entry: bot/src/commands/information/server.js
+  Handler: bot/src/handlers/information/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/info user
+  Entry: bot/src/commands/information/user.js
+  Handler: bot/src/handlers/information/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/info avatar
+  Entry: bot/src/commands/information/avatar.js
+  Handler: bot/src/handlers/information/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/info role
+  Entry: bot/src/commands/information/role.js
+  Handler: bot/src/handlers/information/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/info channel
+  Entry: bot/src/commands/information/channel.js
+  Handler: bot/src/handlers/information/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/info membercount
+  Entry: bot/src/commands/information/membercount.js
+  Handler: bot/src/handlers/information/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/info bot
+  Entry: bot/src/commands/information/bot.js
+  Handler: bot/src/handlers/information/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/info uptime
+  Entry: bot/src/commands/information/uptime.js
+  Handler: bot/src/handlers/information/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/info permissions
+  Entry: bot/src/commands/information/permissions.js
+  Handler: bot/src/handlers/information/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/info snowflake
+  Entry: bot/src/commands/information/snowflake.js
+  Handler: bot/src/handlers/information/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/info emoji
+  Entry: bot/src/commands/information/emoji.js
+  Handler: bot/src/handlers/information/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/info boosts
+  Entry: bot/src/commands/information/boosts.js
+  Handler: bot/src/handlers/information/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/info features
+  Entry: bot/src/commands/information/features.js
+  Handler: bot/src/handlers/information/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/info roles
+  Entry: bot/src/commands/information/roles.js
+  Handler: bot/src/handlers/information/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/info channels
+  Entry: bot/src/commands/information/channels.js
+  Handler: bot/src/handlers/information/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/moderation warn
+  Entry: bot/src/commands/moderation/warn.js
+  Handler: bot/src/handlers/moderation/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/moderation warnings
+  Entry: bot/src/commands/moderation/warnings.js
+  Handler: bot/src/handlers/moderation/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/moderation clear-warnings
+  Entry: bot/src/commands/moderation/clear-warnings.js
+  Handler: bot/src/handlers/moderation/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/moderation timeout
+  Entry: bot/src/commands/moderation/timeout.js
+  Handler: bot/src/handlers/moderation/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/moderation untimeout
+  Entry: bot/src/commands/moderation/untimeout.js
+  Handler: bot/src/handlers/moderation/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/moderation kick
+  Entry: bot/src/commands/moderation/kick.js
+  Handler: bot/src/handlers/moderation/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/moderation ban
+  Entry: bot/src/commands/moderation/ban.js
+  Handler: bot/src/handlers/moderation/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/moderation unban
+  Entry: bot/src/commands/moderation/unban.js
+  Handler: bot/src/handlers/moderation/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/moderation purge
+  Entry: bot/src/commands/moderation/purge.js
+  Handler: bot/src/handlers/moderation/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/moderation slowmode
+  Entry: bot/src/commands/moderation/slowmode.js
+  Handler: bot/src/handlers/moderation/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/moderation lock
+  Entry: bot/src/commands/moderation/lock.js
+  Handler: bot/src/handlers/moderation/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/moderation unlock
+  Entry: bot/src/commands/moderation/unlock.js
+  Handler: bot/src/handlers/moderation/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/moderation nickname
+  Entry: bot/src/commands/moderation/nickname.js
+  Handler: bot/src/handlers/moderation/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/moderation cases
+  Entry: bot/src/commands/moderation/cases.js
+  Handler: bot/src/handlers/moderation/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/moderation case
+  Entry: bot/src/commands/moderation/case.js
+  Handler: bot/src/handlers/moderation/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/roles permissions
+  Entry: bot/src/commands/roles/permissions.js
+  Handler: bot/src/handlers/roles/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/roles add
+  Entry: bot/src/commands/roles/add.js
+  Handler: bot/src/handlers/roles/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/roles remove
+  Entry: bot/src/commands/roles/remove.js
+  Handler: bot/src/handlers/roles/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/roles toggle
+  Entry: bot/src/commands/roles/toggle.js
+  Handler: bot/src/handlers/roles/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/roles info
+  Entry: bot/src/commands/roles/info.js
+  Handler: bot/src/handlers/roles/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/roles list
+  Entry: bot/src/commands/roles/list.js
+  Handler: bot/src/handlers/roles/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/roles create
+  Entry: bot/src/commands/roles/create.js
+  Handler: bot/src/handlers/roles/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/roles delete
+  Entry: bot/src/commands/roles/delete.js
+  Handler: bot/src/handlers/roles/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/roles rename
+  Entry: bot/src/commands/roles/rename.js
+  Handler: bot/src/handlers/roles/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/roles color
+  Entry: bot/src/commands/roles/color.js
+  Handler: bot/src/handlers/roles/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/roles members
+  Entry: bot/src/commands/roles/members.js
+  Handler: bot/src/handlers/roles/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/roles hoist
+  Entry: bot/src/commands/roles/hoist.js
+  Handler: bot/src/handlers/roles/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/roles mentionable
+  Entry: bot/src/commands/roles/mentionable.js
+  Handler: bot/src/handlers/roles/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/roles copy
+  Entry: bot/src/commands/roles/copy.js
+  Handler: bot/src/handlers/roles/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/roles compare
+  Entry: bot/src/commands/roles/compare.js
+  Handler: bot/src/handlers/roles/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/roles highest
+  Entry: bot/src/commands/roles/highest.js
+  Handler: bot/src/handlers/roles/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/ticket open
+  Entry: bot/src/commands/tickets/open.js
+  Handler: bot/src/handlers/tickets/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/ticket close
+  Entry: bot/src/commands/tickets/close.js
+  Handler: bot/src/handlers/tickets/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/ticket claim
+  Entry: bot/src/commands/tickets/claim.js
+  Handler: bot/src/handlers/tickets/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/ticket unclaim
+  Entry: bot/src/commands/tickets/unclaim.js
+  Handler: bot/src/handlers/tickets/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/ticket add
+  Entry: bot/src/commands/tickets/add.js
+  Handler: bot/src/handlers/tickets/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/ticket remove
+  Entry: bot/src/commands/tickets/remove.js
+  Handler: bot/src/handlers/tickets/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/ticket rename
+  Entry: bot/src/commands/tickets/rename.js
+  Handler: bot/src/handlers/tickets/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/ticket priority
+  Entry: bot/src/commands/tickets/priority.js
+  Handler: bot/src/handlers/tickets/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/ticket info
+  Entry: bot/src/commands/tickets/info.js
+  Handler: bot/src/handlers/tickets/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/ticket list
+  Entry: bot/src/commands/tickets/list.js
+  Handler: bot/src/handlers/tickets/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/ticket my
+  Entry: bot/src/commands/tickets/my.js
+  Handler: bot/src/handlers/tickets/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/ticket stats
+  Entry: bot/src/commands/tickets/stats.js
+  Handler: bot/src/handlers/tickets/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/ticket subject
+  Entry: bot/src/commands/tickets/subject.js
+  Handler: bot/src/handlers/tickets/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/ticket reopen
+  Entry: bot/src/commands/tickets/reopen.js
+  Handler: bot/src/handlers/tickets/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/ticket staff
+  Entry: bot/src/commands/tickets/staff.js
+  Handler: bot/src/handlers/tickets/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/automod status
+  Entry: bot/src/commands/automod/status.js
+  Handler: bot/src/handlers/automod/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/automod enable
+  Entry: bot/src/commands/automod/enable.js
+  Handler: bot/src/handlers/automod/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/automod disable
+  Entry: bot/src/commands/automod/disable.js
+  Handler: bot/src/handlers/automod/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/automod add-word
+  Entry: bot/src/commands/automod/add-word.js
+  Handler: bot/src/handlers/automod/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/automod remove-word
+  Entry: bot/src/commands/automod/remove-word.js
+  Handler: bot/src/handlers/automod/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/automod words
+  Entry: bot/src/commands/automod/words.js
+  Handler: bot/src/handlers/automod/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/automod links
+  Entry: bot/src/commands/automod/links.js
+  Handler: bot/src/handlers/automod/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/automod invites
+  Entry: bot/src/commands/automod/invites.js
+  Handler: bot/src/handlers/automod/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/automod caps
+  Entry: bot/src/commands/automod/caps.js
+  Handler: bot/src/handlers/automod/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/automod mentions
+  Entry: bot/src/commands/automod/mentions.js
+  Handler: bot/src/handlers/automod/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/automod reset
+  Entry: bot/src/commands/automod/reset.js
+  Handler: bot/src/handlers/automod/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/automod exempt-role
+  Entry: bot/src/commands/automod/exempt-role.js
+  Handler: bot/src/handlers/automod/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/automod unexempt-role
+  Entry: bot/src/commands/automod/unexempt-role.js
+  Handler: bot/src/handlers/automod/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/automod exempt-channel
+  Entry: bot/src/commands/automod/exempt-channel.js
+  Handler: bot/src/handlers/automod/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/automod unexempt-channel
+  Entry: bot/src/commands/automod/unexempt-channel.js
+  Handler: bot/src/handlers/automod/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/fun coin
+  Entry: bot/src/commands/fun/coin.js
+  Handler: bot/src/handlers/fun/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/fun dice
+  Entry: bot/src/commands/fun/dice.js
+  Handler: bot/src/handlers/fun/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/fun rps
+  Entry: bot/src/commands/fun/rps.js
+  Handler: bot/src/handlers/fun/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/fun shuffle
+  Entry: bot/src/commands/fun/shuffle.js
+  Handler: bot/src/handlers/fun/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/fun magic8
+  Entry: bot/src/commands/fun/magic8.js
+  Handler: bot/src/handlers/fun/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/fun math
+  Entry: bot/src/commands/fun/math.js
+  Handler: bot/src/handlers/fun/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/fun trivia
+  Entry: bot/src/commands/fun/trivia.js
+  Handler: bot/src/handlers/fun/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/fun scramble
+  Entry: bot/src/commands/fun/scramble.js
+  Handler: bot/src/handlers/fun/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/fun number
+  Entry: bot/src/commands/fun/number.js
+  Handler: bot/src/handlers/fun/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/fun rate
+  Entry: bot/src/commands/fun/rate.js
+  Handler: bot/src/handlers/fun/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/fun fact
+  Entry: bot/src/commands/fun/fact.js
+  Handler: bot/src/handlers/fun/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/fun joke
+  Entry: bot/src/commands/fun/joke.js
+  Handler: bot/src/handlers/fun/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/fun would-you-rather
+  Entry: bot/src/commands/fun/would-you-rather.js
+  Handler: bot/src/handlers/fun/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/fun odd-even
+  Entry: bot/src/commands/fun/odd-even.js
+  Handler: bot/src/handlers/fun/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/fun teams
+  Entry: bot/src/commands/fun/teams.js
+  Handler: bot/src/handlers/fun/commands.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js
+
+/ping 
+  Entry: bot/src/commands/utility/ping-shortcut.js
+  Handler: bot/src/handlers/utility/ping.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/help 
+  Entry: bot/src/commands/information/help.js
+  Handler: bot/src/handlers/information/help.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/server 
+  Entry: bot/src/commands/information/server-shortcut.js
+  Handler: bot/src/handlers/information/server.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/setup 
+  Entry: bot/src/commands/management/setup.js
+  Handler: bot/src/handlers/management/beta-notice.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-catalog.js
+
+/create role
+  Entry: bot/src/commands/roles/create-alias.js
+  Handler: bot/src/handlers/management/create.js
+  Name/help: shared/src/command-catalog.js
+  Arguments: shared/src/command-options.js

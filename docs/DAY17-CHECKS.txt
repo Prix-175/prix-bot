@@ -1,0 +1,32 @@
+DAY17 VALIDATION RECORD
+
+Completed during this implementation session:
+- Production dashboard build succeeded.
+- Root test suite: 599 total, 598 passed, 0 failed, 1 optional full Worker-runtime test skipped.
+- Service tests: backend 18 passed, bot 55 passed, shared 8 passed.
+- Final optional-retention config change: backend configuration test passed; worker and
+  production launcher syntax checks passed. Retention defaults to OFF to preserve history.
+- New queue tests: concurrency cap, per-guild fairness, full queue rejection, expired waiting
+  tasks never executed, active tasks retain their slot and shutdown rejects pending work.
+- New backup crypto tests: round trip, wrong key, tampering, truncation and existing-file
+  protection. No restore can start until full authenticated decryption succeeds.
+- PostgreSQL/PGlite tests: own-guild metrics, stale heartbeat, sanitized global operations.
+- HTTP tests: guest/non-manager/cross-guild denied; owner operations denied to normal manager;
+  public docs/features render; earlier checkout demo and premium permission boundaries pass.
+- Launcher regression: one command starts/stops API, bot, worker and storage; no volume deletion.
+- Compose YAML parses; production DB/Redis/API/bot/worker do not publish host ports;
+  runtime apps use read-only filesystem and dropped Linux capabilities.
+- 702 existing command/handler/catalog files compared byte-for-byte with Day16: unchanged.
+
+Synthetic queue probe (10ms local tasks, not real Discord/API/database performance):
+25 / 50 / 100 / 200 tasks accepted, with peak active work capped at 32.
+This does not certify 200 real commands per second or a latency guarantee.
+
+NOT RUN HERE
+Interactive browser/mobile visual QA; actual Windows Docker startup; actual Docker pg_dump/
+pg_restore drill; ARM image builds; production Caddy/TLS/DNS deployment; Cloudflare deployment;
+live Discord/OAuth; real Brevo delivery; remote backup replication; real payments/settlements.
+No cloud host, account, scheduled task or live payment was activated.
+
+Deployment templates and restore drill must be validated on the target host before launch.
+Use START-DAY17.txt for local startup and docs/DAY17-BLUEPRINT-MAP.txt for scope decisions.

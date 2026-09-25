@@ -1,0 +1,29 @@
+DAY21 IMPLEMENTATION NOTES
+
+Scope: 608 catalog actions across the existing 24 categories. Four net additions:
+reminder channel selection and announcement send/preview/template. Ten former
+schedule routes move to the announcement root; their stored queue is retained.
+This is not a claim that all original 615 planned handlers are implemented.
+
+Migration 018 adds indexed stable short references, backfills existing records,
+and uses transactional server/type counters to prevent collisions or number reuse.
+UUIDs remain internal keys for relationships and existing panel buttons. Marketplace
+and temporary-ban tables use separate short-number namespaces with the same counter.
+Saved schedule command settings migrate to their announcement IDs. Existing queued
+posts keep their content and channel. If Reminders had been disabled, old queued
+announcements are paused before switching to the Announcements & Embeds module.
+Stored tier catalogs are interpreted compatibly without erasing prices or policies.
+
+Channel reminders recheck member/channel access at delivery. Failed sends never
+fall back to DM. Lost delivery leases are marked failed rather than automatically
+resent. Legacy reminders without a known destination remain paused until the owner
+chooses a channel and reschedules. No private note content is made public.
+
+Announcements share the validated saved-embed renderer, allow only staff to send,
+check channel permissions and suppress mass mentions. Queued designs are snapshots.
+Normal prefix output no longer has an automatic DM transport. Sensitive categories
+use an explicit private slash response workflow. Existing moderation notification
+and mail implementations remain unchanged.
+
+Day20's free-access switch stays on. Payment/tier checkout remains off, code and data
+remain retained. The launcher is still node server.js; no new .env values are needed.

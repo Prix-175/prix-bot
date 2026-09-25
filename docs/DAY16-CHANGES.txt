@@ -1,0 +1,36 @@
+PRIX DAY16 — DELIVERY SCOPE AND VERIFICATION
+
+CHANGES
+- Owner opens Quick plan setup by default.
+- Target one/multiple/all/paid tiers; select category groups, search or exclude commands.
+- Command access is separate from six customization permissions: message/embed,
+  aliases, cooldown, reason, confirmation and role creation permission defaults.
+- Allow/disable/keep/copy individual features. Minimum cooldown and daily limits optional.
+- Prices and unrelated policies preserved. Inactive/seasonal draft edits use configured
+  policies, not runtime fallback. Copy source cannot also be a target.
+- Review selected command counts and per-tier current access before applying.
+- Apply edits draft; Save publishes through existing owner API validation.
+- Undo guarded against overwriting intervening edits. Advanced command table collapsible;
+  individual customization overrides paginated at 24 commands per page.
+- Public /checkout-demo uses published public catalog only. Guests, members and owner
+  member/guest preview can try simulated success/failure/cancellation with no charge.
+- Demo links in public navigation, each plan card, setup and owner checkout tests.
+- Public demo never writes orders, grants tiers or requests payment details.
+- Existing privileged owner test checkout remains owner-only and TEST_GUILD_ID-only.
+- No new environment variables, database migration or command changes this release.
+
+VERIFIED IN THIS ENVIRONMENT
+npm test: build successful; 591 passed, 0 failed, 1 optional Worker test skipped.
+npm run test:services: backend 18 passed; bot 55 passed; shared 8 passed.
+New tests cover targeted bulk edits, independent permissions, full-catalog schema,
+price preservation, inactive draft copies, invalid selection rejection and demo outcomes.
+Real local HTTP tests with mocked Discord OAuth verify guest/member/preview access,
+owner endpoint denial and unchanged server settings. Database tests use PGlite PostgreSQL.
+Existing save conflict, encrypted private test receipt, replay and CSRF checks pass.
+
+LIMITS
+No interactive browser/visual QA, Windows Docker execution, live Discord session,
+real bank/provider payment, real webhook or settlement was tested here.
+Public demo is a read-only UI demonstration; it does not validate promotional codes.
+Day16 is not a live-payment release and does not establish payment readiness for Day17.
+Prior START instructions are preserved under docs/history.

@@ -1,0 +1,55 @@
+PRIX DAY4 — QUICK WINDOWS UPDATE
+
+Already running Day3? Do only this:
+1. In the running Prix terminal, press Ctrl+C once.
+2. Open the folder containing your current server.js.
+3. Copy the FILES INSIDE this ZIP's prix-v3-day4 folder into that folder.
+   Choose Replace files. Keep your existing .env and node_modules.
+4. Keep Docker Desktop running.
+5. In that folder's CMD, run:
+
+   node server.js
+
+6. Open http://localhost:5173 and sign in with Discord.
+
+No new dependencies, API keys or Discord redirect URL are needed for this update.
+Do not regenerate your secrets. Your existing database volumes are reused.
+
+WHERE EVERYTHING IS
+/          = public landing page
+/plans     = current saved plans and prices
+/servers   = your servers and their Discord member counts
+/dashboard = modules, commands, embed editor and recorded logs
+/owner     = private Plan Maker (your OWNER_USER_ID account only)
+
+FIRST THINGS TO TEST
+1. Owner → Website & test access: set your Prix Discord invite and support email.
+   Set landing copy, then Save. Refresh the landing page to see the published copy.
+2. Owner → Tiers & pricing: edit your prices and per-command features. Save.
+   /plans displays the saved active tiers, prices and included feature counts.
+3. Owner → Website & test access: choose a saved active premium tier and Apply.
+   This affects only TEST_GUILD_ID for 24 hours. It does not take payment.
+4. Dashboard → Reload → Embed editor: pick a command, edit the design, Save changes.
+   You can also open Edit template JSON → Apply JSON to draft → Save changes.
+5. Run that command in Discord. Prefix and slash replies use the same saved design.
+6. /plans → Start free: select your server, authorize Prix, choose prefix and updates
+   channel, choose No thanks on the upgrade step, and save the setup.
+
+PAYMENTS
+This version has OWNER-ONLY no-money checkout preview. A Rs 10 test plan and the
+fixed 20% promo calculate a Rs 8 preview total, but collect Rs 0 and grant no plan.
+No gateway, card entry, UPI PIN or real money collection is connected.
+An eligible adult/business operator must handle any future merchant account.
+Gateway terms: https://razorpay.com/terms/ (merchant registration is 18+).
+
+NOTES
+- Plan edits affect every server using that tier. Test access affects one test server.
+- The FREE tier must remain active, non-seasonal and zero priced.
+- Your updates channel choice is saved. Automatic release announcements are not
+  connected in this build; existing moderation and community logging remain separate.
+- Legal pages have owner-editable drafts. Add the operator's policies and contact
+  email, enable Publish legal pages, and Save when ready. No legal-compliance claim
+  is made by the template.
+- Discord controls the embed background. Use a banner image and accent colour.
+- Server lists show your manageable or explicitly delegated servers, not a global list.
+- Stop everything with Ctrl+C once in the Prix terminal.

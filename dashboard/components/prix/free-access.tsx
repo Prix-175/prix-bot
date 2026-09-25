@@ -1,0 +1,3 @@
+import Link from 'next/link';
+// Old commercial routes stay usable while billing is disabled.
+export default function FreeAccess(){return <main className="sub18-page"><span className="sub18-eyebrow">PRIX · DISCORD COMMUNITY TOOLS</span><h1>Prix is a free-to-use bot.</h1><p>Manage moderation, tickets, roles and custom responses from one dashboard.</p><section className="sub18-panel"><h2>Configure your server</h2><p>Add Prix, choose your prefix and enable the modules your community needs.</p><div className="sub18-actions"><Link href="/setup?tier=free" className="sub18-primary">Add Prix to a server</Link><Link href="/servers">Manage servers</Link><Link href="/commands">Browse commands</Link></div></section></main>;}

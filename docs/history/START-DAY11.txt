@@ -1,0 +1,64 @@
+PRIX DAY11 — WINDOWS UPDATE
+
+1. Stop your old Prix terminal with Ctrl+C.
+2. Extract this ZIP to a new folder. Open the inner prix-v3-day11 folder.
+3. Copy your working Day10 .env into this folder (beside server.js).
+4. Open Docker Desktop; wait for Engine running.
+5. Open CMD in this folder and run:
+
+   npm install
+   node server.js
+
+Open http://localhost:5173 and press Ctrl+F5 once.
+server.js starts the services and updates the slash command definitions.
+Keep the same .env, PostgreSQL password and Docker volumes. Do not run old and
+new Prix together. No new environment values or manual database changes are
+needed for Day11.
+
+WHAT CHANGED
+
+HELP
+- !help -> choose a category -> use Previous/Next to browse every command.
+- Pick an entry from "How to use — choose a command" for full arguments.
+- !help roles create shows the current syntax including role permissions.
+- !help show now pages through all matching commands; results are not capped
+  at 15 or sliced halfway through a command.
+- Help uses the current option schema, matching prefix and slash commands.
+- Multiword text goes in double quotes. <placeholders> must be replaced;
+  [optional] brackets are notation and should not be typed.
+- If Embed Links is unavailable, Prix uses complete text or a text attachment
+  when Attach Files is allowed. Menus remain usable.
+
+POLLS
+Replace p! below with the prefix saved for your server. !help always works.
+
+p!poll create question:"Start an event?" options:"Yes,No"
+p!poll create question:"Ready?" options:"Y,N"
+p!poll create question:"Ready?" options:"Yes No"
+p!poll create question:"When?" options:"This weekend | Next weekend"
+
+/polls create question:Ready? options:Y,N
+
+- One character per option is accepted.
+- The old 150-character maximum per option was removed.
+- Keep 2–10 distinct, non-empty options. All options together can use up to
+  3,500 characters for display safety; ordinary prefix messages also remain
+  subject to Discord's own message length limit.
+- Use commas, | or newlines for multiword choices. With no delimiter, spaces
+  separate simple choices (Yes No).
+- The created poll displays its options, ID and voting command.
+- Existing polls still cannot change options after votes are recorded.
+
+LANDING PAGE
+- Back is hidden only on /. Other pages keep Back.
+- The standard headline displays on three lines:
+  Your Community
+  A little more
+  Extraordinary
+- Custom owner-written headlines remain editable.
+
+VALIDATION
+Dashboard build and automated integration checks passed. Help was checked for
+all 604 catalog actions. Poll creation, option edits, votes and results were
+tested through prefix/slash adapters against a PostgreSQL-compatible test DB.
+Live Discord still needs a quick check with your bot token and test server.

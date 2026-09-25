@@ -1,0 +1,22 @@
+# Enter in Render Environment, not in browser config or source control.
+# Required on prix-web-api: exact InfinityFree HTTPS origin, no path.
+PUBLIC_WEBSITE_URL=https://YOUR-INFINITYFREE-SITE.example
+# PUBLIC_API_URL is optional: Render's own gateway hostname is auto-detected.
+# Set only for a custom backend domain; also update Discord callback + CSP.
+# PUBLIC_API_URL=https://api.your-domain.com
+
+# Public contact settings: prix-web-api and prix-bot
+SUPPORT_EMAIL=
+SUPPORT_DISCORD_USER_ID=
+SUPPORT_INSTAGRAM_USERNAME=
+
+# Private support email delivery settings: prix-api only
+BREVO_API_KEY=
+BREVO_SENDER_EMAIL=
+BREVO_SENDER_NAME=Prix
+# SUPPORT_EMAIL and PUBLIC_WEBSITE_URL (InfinityFree address) also on prix-api.
+
+# prix-bot: optional test registration / member events
+# TEST_GUILD_ID=YOUR_TEST_SERVER_ID
+# ENABLE_MEMBER_EVENTS=true
+# Enable corresponding Discord privileged intent before turning member events on.

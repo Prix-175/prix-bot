@@ -1,0 +1,119 @@
+# PAID DEPLOYMENT. Review Render's resource/usage estimate before applying.
+# One bot instance, one API, one web API gateway. No autoscaling or payment activation.
+# The free Key Value instance holds cache/invalidation messages, not user records.
+services:
+  - type: keyvalue
+    name: prix-cache
+    region: singapore
+    plan: free
+    ipAllowList: []
+    maxmemoryPolicy: allkeys-lru
+  - type: pserv
+    name: prix-api
+    runtime: docker
+    region: singapore
+    plan: 0.5c-512mb
+    numInstances: 1
+    autoDeployTrigger: "off"
+    dockerfilePath: ./deployment/render/api.Dockerfile
+    dockerContext: .
+    preDeployCommand: node backend/src/deployment/render.js migrate
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: API_HOST
+        value: 0.0.0.0
+      - key: API_PORT
+        value: '3100'
+      - key: DATABASE_URL
+        fromDatabase: {name: prix-db, property: connectionString}
+      - key: REDIS_URL
+        fromService: {name: prix-cache, type: keyvalue, property: connectionString}
+      - key: DASHBOARD_API_KEY
+        generateValue: true
+      - key: OWNER_USER_ID
+        sync: false
+      - key: ENABLE_CHECKOUT_SANDBOX
+        value: 'false'
+      - key: RUN_BACKGROUND_JOBS
+        value: 'true'
+      - key: TRUST_PROXY
+        value: 'false'
+  - type: worker
+    name: prix-bot
+    runtime: docker
+    region: singapore
+    plan: 0.5c-512mb
+    numInstances: 1
+    autoDeployTrigger: "off"
+    dockerfilePath: ./deployment/render/bot.Dockerfile
+    dockerContext: .
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        fromDatabase: {name: prix-db, property: connectionString}
+      - key: REDIS_URL
+        fromService: {name: prix-cache, type: keyvalue, property: connectionString}
+      - key: BOT_TOKEN
+        sync: false
+      - key: CLIENT_ID
+        sync: false
+      - key: TEST_GUILD_ID
+        value: ''
+      - key: ENABLE_PREFIX_COMMANDS
+        value: 'true'
+      - key: ENABLE_MESSAGE_FEATURES
+        value: 'true'
+      - key: ENABLE_MEMBER_EVENTS
+        value: 'false'
+      - key: DEPLOY_SLASH_COMMANDS
+        value: 'true'
+      - key: SETTINGS_CACHE_TTL_MS
+        value: '30000'
+  - type: web
+    name: prix-web-api
+    runtime: docker
+    region: singapore
+    plan: 0.5c-512mb
+    numInstances: 1
+    autoDeployTrigger: "off"
+    dockerfilePath: ./deployment/render/gateway.Dockerfile
+    dockerContext: .
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PUBLIC_WEBSITE_URL
+        sync: false
+      - key: DATABASE_URL
+        fromDatabase: {name: prix-db, property: connectionString}
+      - key: PRIX_API_HOSTPORT
+        fromService: {name: prix-api, type: pserv, property: hostport}
+      - key: PRIX_DASHBOARD_API_KEY
+        fromService: {name: prix-api, type: pserv, envVarKey: DASHBOARD_API_KEY}
+      - key: OWNER_USER_ID
+        fromService: {name: prix-api, type: pserv, envVarKey: OWNER_USER_ID}
+      - key: BOT_TOKEN
+        fromService: {name: prix-bot, type: worker, envVarKey: BOT_TOKEN}
+      - key: CLIENT_ID
+        fromService: {name: prix-bot, type: worker, envVarKey: CLIENT_ID}
+      - key: DISCORD_CLIENT_SECRET
+        sync: false
+      - key: OWNER_SESSION_SECRET
+        generateValue: true
+      - key: ENABLE_LOCAL_OWNER_ACCESS
+        value: 'false'
+      - key: ENABLE_CHECKOUT_SANDBOX
+        value: 'false'
+      - key: PRIX_BETA_ENABLED
+        value: 'true'
+databases:
+  - name: prix-db
+    region: singapore
+    plan: 0.5c-1g
+    diskSizeGB: 5
+    postgresMajorVersion: '17'
+    databaseName: prix
+    user: prix
+    ipAllowList: []

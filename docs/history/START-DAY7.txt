@@ -1,0 +1,36 @@
+PRIX DAY7 — QUICK UPDATE (WINDOWS)
+
+Existing installation:
+1. Stop the running Prix launcher with Ctrl+C.
+2. Back up your existing project folder. Open this ZIP's inner prix-v3-day7 folder.
+   Copy its CONTENTS into your current working project root; replace matching files.
+   Keep your existing .env and node_modules. No new secrets or dependencies are needed.
+3. Open Docker Desktop and wait for Engine running.
+4. In your existing project root run: node server.js
+
+The launcher applies migrations, rebuilds the API/bot and registers 34 slash-command
+roots (512 catalog actions inside them). Keep that one terminal open.
+Open http://localhost:5173 (use the same hostname as your OAuth redirect).
+Do not run Docker volume-delete/reset commands for this update.
+
+If you prefer a new folder, copy only your existing .env into prix-v3-day7, run
+npm install once there, then node server.js. Stop the old launcher first.
+
+TRY FIRST:
+!help
+!help afk
+/afk set reason:Studying
+/custom create name:greet text:Hello {{username}}
+Then your saved prefix + greet, for example p!greet
+
+OWNER DISCOUNT:
+Open /owner -> Promo codes -> select/create code -> Discount (%) -> Save.
+Whole percentages 1 through 100 are supported. Existing 20% codes keep their value.
+Checkout remains a simulation: no real payment is taken or plan activated.
+
+Help shortcuts need ENABLE_PREFIX_COMMANDS=true and Discord Message Content Intent.
+Other prefix commands still use the server's saved prefix. /help also works.
+Use slash commands if DMs are closed for a private staff command.
+
+The original 615-action wishlist is not fully implemented. This package contains
+512 actual catalog actions, including 62 added in Day7. See DAY7-UPDATE.md for scope.

@@ -1,0 +1,10 @@
+BEGIN;
+CREATE TABLE IF NOT EXISTS email_contacts(user_id text PRIMARY KEY,email text NOT NULL,verified_at timestamptz,updates boolean NOT NULL DEFAULT false,consent_at timestamptz,unsubscribe_token text NOT NULL,updated_at timestamptz NOT NULL DEFAULT now());
+CREATE TABLE IF NOT EXISTS email_challenges(id uuid PRIMARY KEY,user_id text NOT NULL,email text NOT NULL,code_hash text NOT NULL,attempts integer NOT NULL DEFAULT 0,expires_at timestamptz NOT NULL,created_at timestamptz NOT NULL DEFAULT now());
+CREATE INDEX IF NOT EXISTS email_challenge_user_idx ON email_challenges(user_id,created_at);
+CREATE INDEX IF NOT EXISTS email_challenge_email_idx ON email_challenges(email,created_at);
+CREATE TABLE IF NOT EXISTS support_requests(id uuid PRIMARY KEY,user_id text NOT NULL,email text NOT NULL,kind text NOT NULL,subject text NOT NULL,message text NOT NULL,state text NOT NULL DEFAULT 'open',created_at timestamptz NOT NULL DEFAULT now());
+CREATE INDEX IF NOT EXISTS support_user_idx ON support_requests(user_id,created_at);
+CREATE TABLE IF NOT EXISTS email_outbox(id uuid PRIMARY KEY,recipient text NOT NULL,subject text NOT NULL,body text NOT NULL,reply_to text,kind text NOT NULL DEFAULT 'support',user_id text,state text NOT NULL DEFAULT 'pending',attempts integer NOT NULL DEFAULT 0,next_attempt timestamptz NOT NULL DEFAULT now(),last_error text,created_at timestamptz NOT NULL DEFAULT now());
+CREATE INDEX IF NOT EXISTS email_outbox_due_idx ON email_outbox(state,next_attempt);
+COMMIT;

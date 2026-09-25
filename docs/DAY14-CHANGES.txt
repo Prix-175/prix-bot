@@ -1,0 +1,40 @@
+DAY14 — Plain copy, public contacts and server information
+
+Changed files:
+- dashboard/components/prix/public-site.tsx: landing/help/contact/status wording.
+- dashboard/components/prix/setup-flow.tsx: plain setup and confirmation copy.
+- dashboard/components/prix/beta-notice.tsx: dismissal is memory-only; page restore resets it.
+- dashboard/app/layout.tsx: passes an allowlisted public runtime config at initial render.
+- shared/src/public-contact.js + .env.example: Day14 defaults and contact instructions.
+- dashboard/lib/legal-policies.ts: service Terms, payment/refund/cancellation sections;
+  privacy/cookie text matches actual notice storage behavior.
+- dashboard/components/prix/legal-center.tsx: plain policy navigation and headings.
+- shared/src/public-site.js: new website default text.
+- database/migrations/014_day14_copy.sql: one-time exact-match replacement of old built-in copy.
+- bot/src/handlers/management/beta-notice.js: plain setup beta message.
+- bot/src/handlers/information/server.js: shared server-details embed builder.
+- bot/src/handlers/information/commands.js: /info server uses the same builder.
+
+No credentials are bundled. Support contacts are intentionally public; runtime projection
+never serializes the full environment. Existing user-authored website text is preserved.
+Existing premium embed overrides still apply; disable a server-command override if you
+want the default server-details layout exactly.
+
+Policies use original Prix wording. The terms are not a legal certification. They preserve
+statutory rights, describe checkout disclosures and distinguish fixed-term purchases from
+explicitly authorized renewals. No imaginary gateway, refund deadline or jurisdiction is
+stated. Actual live billing implementation remains disabled/unchanged.
+
+Validation:
+- Dashboard production build passed.
+- Bot unit tests: 55 passed; API: 18 passed; shared: 8 passed.
+- New server tests verify prefix and slash output, no graphics, failed refresh and DM rejection.
+- New PGlite test verifies existing saved defaults upgrade once and custom text/plans survive.
+- HTTP integration verifies configured Discord/Instagram/email links in initial contact HTML,
+  no credential leakage, and existing OAuth/API access behavior.
+- Initial root suite: 571 passed, with one outdated landing-heading assertion causing
+  its nested parent tests to fail. Updated the expected heading for the requested wording;
+  the affected connection suite then passed (33 pass, 1 optional Worker-emulator skip).
+
+Not performed here: a live Discord login/command against your account, Windows Docker startup,
+real-money checkout or interactive browser testing. Check the short steps in START-DAY14.txt.

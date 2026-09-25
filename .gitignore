@@ -1,0 +1,19 @@
+# Install/build output; each app can have its own cache.
+node_modules/
+dist/
+.next/
+.wrangler/
+coverage/
+*.log
+*.tsbuildinfo
+# Keep secrets and local database backups out of source control.
+.env*
+!.env.example
+backups/
+.DS_Store
+
+**/.env*
+!**/.env.example
+!**/env.example
+*.dump
+*.prixbak

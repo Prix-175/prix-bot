@@ -1,0 +1,37 @@
+PRIX DAY21 — START HERE
+
+1. Stop your current Prix launcher using Ctrl+C. Wait for shutdown.
+2. Extract this ZIP into a separate prix-v3-day21 folder.
+3. Copy your working .env into the new folder beside server.js.
+   No new keys or environment settings are required.
+4. Open Docker Desktop and wait for Engine running.
+5. Open CMD in the new folder and run:
+
+   npm install
+   node server.js
+
+The launcher runs the new migration, starts services and deploys the updated
+slash commands. Open http://localhost:5173 using the hostname configured in
+your Discord redirect URI. Hard refresh once with Ctrl+F5.
+
+Keep your existing PostgreSQL/Compose settings. Do not delete Docker volumes,
+reset the database or run old and new launchers together. Back up valuable
+existing data before any release upgrade.
+
+WHAT CHANGED
+- Reminders arrive in the server channel where you created them.
+- Normal prefix results no longer automatically open DMs.
+- Private notes/tasks and sensitive logs use slash commands for private replies.
+- Warning/ban notifications, configured welcome DMs and explicit mail/DM features
+  keep their existing behavior. No email notification is newly enabled by this release.
+- Saved records use stable #1, #2 style numbers. Full old IDs still work.
+- The old /schedule group is now /announcement in Announcements & Embeds.
+- Day20 free mode stays active; billing stays paused.
+
+EXISTING REMINDERS
+Old DM reminders have no saved channel and are paused during migration.
+Run /reminders list or /reminders show, choose the channel with /reminders channel,
+and then use /reminders reschedule. No reminder content is sent to a guessed channel.
+The list includes paused entries so you can find and resume them.
+
+COMMAND EXAMPLES: docs/DAY21-USAGE.txt

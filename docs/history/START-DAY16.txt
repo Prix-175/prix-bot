@@ -1,0 +1,45 @@
+PRIX DAY16 — QUICK PLAN SETUP + PUBLIC CHECKOUT DEMO
+
+START
+1. Purana Prix Ctrl+C se band karo.
+2. ZIP naye folder me extract karo; prix-v3-day16 folder kholo.
+3. Working .env ko server.js ke paas copy karo. Keys regenerate nahi karni.
+4. Docker Desktop Engine running hone do.
+5. Root CMD me:
+
+   npm install
+   node server.js
+
+No new environment variable required. Same database and Docker volumes.
+Database reset/delete mat karna. Daily start still only node server.js.
+
+EASY PLAN MAKER
+http://localhost:5173/owner
+Quick plan setup default screen hai.
+1. Target tiers choose karo: one/multiple/all/paid tiers.
+2. Categories choose karo. Search/exclusions optional hain.
+3. Command access aur customization permissions alag choose karo.
+   Embed/message editor; aliases; cooldown; moderation reason/confirmation;
+   role creation permission defaults. Keep existing means no change.
+4. Review > Apply > upar Save. Apply sirf draft edit karta hai.
+Undo last bulk edit tab tak available hai jab tak next edit/Save nahi kiya.
+Full command table Advanced section me hai. Individual policies 24 per page hain.
+Embed permission me text, colour, image/banner, fields/buttons grouped hain.
+Prices Tiers & pricing tab me separately editable hain.
+
+PUBLIC CHECKOUT DEMO
+http://localhost:5173/checkout-demo
+Plans page aur setup screen par bhi link hai.
+Guest, normal member aur owner preview sab try kar sakte hain.
+Saved public tiers/prices automatically load hote hain; edits ke baad Save karo,
+phir demo me Refresh published plans dabao.
+Success/failure/cancellation screen try karo. Always Rs 0 charged; no tier grant.
+No payment details, PIN, QR or provider account required. Promo validation isn't
+included in this read-only public demo. Live payments remain disabled.
+
+PRIVATE OWNER TEST
+Existing owner Checkout tests can still grant 24-hour access only to TEST_GUILD_ID.
+Its setup is unchanged; see docs/history/START-DAY15.txt if needed.
+Public visitors cannot access that privileged action, including owner member/guest preview.
+
+Verification and changed paths: docs/DAY16-CHANGES.txt

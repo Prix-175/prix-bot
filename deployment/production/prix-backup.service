@@ -1,0 +1,13 @@
+[Unit]
+Description=Prix encrypted database backup (preconfigured existing host)
+Requires=docker.service
+After=docker.service
+
+[Service]
+Type=oneshot
+User=prix
+WorkingDirectory=/opt/prix
+ExecStart=/usr/bin/node /opt/prix/scripts/backup.js create --production
+UMask=0077
+NoNewPrivileges=true
+PrivateTmp=true

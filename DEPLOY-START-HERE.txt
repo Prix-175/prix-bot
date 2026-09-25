@@ -1,0 +1,108 @@
+PRIX — INFINITYFREE FRONTEND + RENDER BACKEND (Day22 baseline)
+
+The package is prepared; it has NOT been deployed to your accounts.
+The ENTIRE website/dashboard is now a static frontend for InfinityFree.
+Discord login, private requests and database work run on Render.
+Payments stay disabled. Existing bot commands are preserved.
+
+COST FIRST
+render.yaml creates THREE PAID compute services and PAID PostgreSQL/storage.
+Key Value cache uses a free instance. Review Render's current estimate BEFORE
+Apply. This is not a fully free hosting setup or an uptime guarantee.
+
+1 — INFINITYFREE ADDRESS
+Create your InfinityFree hosting account/subdomain. Activate HTTPS/SSL first.
+Choose ONE exact address, e.g. https://your-name.example — use it consistently.
+Do not alternate www/non-www. Keep that URL for PUBLIC_WEBSITE_URL below.
+
+2 — UPLOAD SOURCE TO PRIVATE GITHUB
+Extract Prix-Complete-Deployment.zip into a NEW folder. Keep old folder/data.
+Publish that folder's CONTENTS in a private GitHub repository: render.yaml must
+be at the repo root. GitHub Desktop is convenient for many files.
+Never commit .env, tokens, database dumps, backups or node_modules. Use 2FA.
+You do NOT need npm install or Docker Desktop on your PC for cloud builds.
+
+3 — EXISTING DATA
+Render's database starts empty. Local Docker data is NOT copied by this ZIP.
+To keep existing settings/tickets/economy, follow deployment/render/DATA-MOVE.txt
+BEFORE inviting public users. Do not overwrite a populated cloud database.
+Keep your original local volume and a verified backup. No reset is required.
+Stop the local bot before the Render bot connects with the same token.
+
+4 — RENDER
+Render Dashboard → New → Blueprint → connect that private repository.
+Select render.yaml. Review all billed resources before applying.
+Enter these values when prompted, ONLY in Render:
+  prix-api:     OWNER_USER_ID = your Discord user ID
+  prix-bot:     BOT_TOKEN = current token; CLIENT_ID = application ID
+  prix-web-api: DISCORD_CLIENT_SECRET = application's OAuth2 client secret
+                PUBLIC_WEBSITE_URL = exact InfinityFree HTTPS origin from step 1
+API/session secrets are generated and linked automatically. Database/cache URLs
+are linked automatically. Never use localhost URLs in Render environment.
+All services use Singapore. If a listed plan is unavailable, choose a current
+paid equivalent in one region. Keep bot instances at ONE.
+Wait for migrations, API startup, bot_ready and prix-web-api /health to pass.
+
+5 — DISCORD CALLBACK
+Copy the ACTUAL Render address for prix-web-api (it may include a suffix).
+Discord Developer Portal → application → OAuth2 → Redirects → add and save:
+  https://YOUR-ACTUAL-WEB-API.onrender.com/api/auth/callback
+This callback is on RENDER. The website remains on INFINITYFREE.
+The API derives its callback from its Render hostname automatically.
+Do not paste the old localhost callback into cloud environment.
+
+6 — UPLOAD WEBSITE
+Open frontend/dist inside this same extracted project.
+Open frontend/dist/prix-config.js with Notepad.
+Replace https://YOUR-PRIX-WEB-API.onrender.com with the ACTUAL address from step 5.
+Keep the quotes. No /api suffix. This file contains a public URL, no secrets.
+Upload frontend/dist CONTENTS into InfinityFree htdocs:
+  index.html, prix-config.js, .htaccess, assets/ and the supplied image files.
+index.html must be directly inside htdocs, not inside a nested dist folder.
+Show hidden files in your upload tool so .htaccess is uploaded too.
+Never upload source code, .env, backend, gateway or bot to htdocs.
+Open the exact HTTPS InfinityFree URL → Continue with Discord → Manage server.
+No frontend rebuild is needed just to change prix-config.js.
+
+7 — DISCORD INTENTS / SUPPORT
+Discord Developer Portal → Bot → enable Message Content for prefix commands.
+ENABLE_MEMBER_EVENTS is false by default. For welcome/member-based anti-raid,
+enable Server Members Intent there, then set ENABLE_MEMBER_EVENTS=true on
+prix-bot and redeploy. Discord may require approval as your bot grows.
+Slash commands register globally at bot startup. TEST_GUILD_ID can restrict beta
+registration to a test server; clear it later for global commands.
+Optional support email/contact variables: deployment/render/optional-env.example.
+Brevo requires a verified sender. Credentials never go in prix-config.js.
+
+8 — LIVE CHECKS BEFORE INVITING USERS
+- Login on your InfinityFree URL; refresh /servers and /dashboard directly.
+- Only permitted servers appear; a different user cannot open owner controls.
+- Change prefix → save → refresh → test it in Discord.
+- Test /ping, help, ticket setup/open/close and a reminder in a test server.
+- Check status and Render logs; /health proves gateway/DB liveness, not every
+  bot command or Discord permission.
+- Logout → protected endpoints must reject the old session.
+- Verify cloud backups and restore a copy to a SEPARATE database.
+The reported economy issue is not claimed fixed by a deployment-only change.
+Browser/provider checks still need your live domains/accounts.
+
+9 — DAILY USE / UPDATES
+Once cloud deployment succeeds, PC and Docker Desktop can be off.
+Keep a single bot instance; don't run the old local bot at the same time.
+API/service auto-deploy is off. Set Blueprint Auto Sync to No if you want to
+review infrastructure changes first. Update order: backup → push reviewed code
+→ API migrations → bot → web API → rebuilt frontend assets.
+For frontend code edits run npm ci then npm run build:split locally; upload
+frontend/dist CONTENTS again and restore your actual prix-config.js URL.
+node server.js remains the separate local development option.
+Don't edit SQL migrations already applied to production.
+
+TROUBLESHOOT
+Website setup screen: fix prix-config.js API URL and refresh without cache.
+Login failed: callback must match Render URL; start from the exact configured
+InfinityFree domain in the SAME tab. Sign-in session lasts up to one hour.
+Direct page refresh 404: check .htaccess and htdocs location.
+CORS failure: PUBLIC_WEBSITE_URL must exactly match browser origin, HTTPS included.
+503: read prix-web-api/prix-api logs; confirm DB migrations and service health.
+A custom backend domain also needs frontend/public/.htaccess connect-src updated.
+Do not solve errors by disabling HTTPS, CORS checks, auth or deleting DB volumes.

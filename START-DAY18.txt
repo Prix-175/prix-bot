@@ -1,0 +1,42 @@
+PRIX DAY18 — ACCOUNT SUBSCRIPTIONS (UP TO 10 SERVERS)
+
+This release adds account access and server slots. Real payments are NOT enabled.
+No new secrets or payment credentials are needed.
+
+START ON WINDOWS
+1. Stop the old Prix launcher with Ctrl+C. Keep your database volumes.
+2. Extract this ZIP into a new folder; open prix-v3-day18.
+3. Copy your working .env from Day17 beside server.js. Do not post secrets in chat.
+4. Open Docker Desktop and wait until its engine is running.
+5. In this folder run:
+   npm install
+   node server.js
+6. Open http://localhost:5173 using the same host as your existing OAuth redirect.
+   The launcher applies the new migration automatically. No database reset.
+
+TRY THE NEW ACCOUNT ACCESS
+1. Sign in as the configured Prix owner.
+2. Open Plan Maker > Account access (http://localhost:5173/owner/subscriptions).
+3. Enter your Discord USER ID, Load account, choose an active tier and number of days.
+4. Click Grant complimentary access. This grants free access; it does not confirm a payment.
+5. Open My subscription (http://localhost:5173/subscription).
+6. Select a server you manage that already has Prix installed. Click Link server.
+7. You can link up to 10 distinct servers. Server 11 is blocked until a slot is freed.
+8. Unlink removes this account's premium access but retains server settings.
+
+If an old private test server already has premium access, return it to Free in the
+existing Website & test access control BEFORE linking it to an account subscription.
+Previous guild-only test grants are preserved, not guessed or assigned to a user.
+
+No automatic renewal. Account expiry/revocation stops its linked servers' premium access.
+An expired account keeps its server selections until the subscriber removes them.
+A subscriber can unlink their own server slot even after leaving that server.
+Linking always checks current Discord Manage Server/Administrator/Owner permission.
+
+LIVE PAYMENTS
+There is no production gateway adapter or live payment activation in Day18.
+Complimentary grants and existing checkout demos do not collect money.
+A supported merchant integration and provider eligibility/approval are still required.
+FamApp advertises its consumer account for ages 11+; that alone does not establish
+approval or API access for automated commercial collection. No merchant account,
+real payment or settlement was tested here. A UPI address is not a verification API.

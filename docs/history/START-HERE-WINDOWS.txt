@@ -1,0 +1,63 @@
+DAY4 UPDATE: Read START-DAY4.txt first. Existing Day3 users only replace project files, keep .env/node_modules, and run node server.js.
+
+PRIX DAY3 — DISCORD LOGIN / LOCAL NODE RUNTIME UPDATE
+
+Already installed the previous connection-fixed ZIP?
+1. Stop Prix with Ctrl+C. Leave Docker Desktop open.
+2. Copy this ZIP's contents into your CURRENT project folder, the folder that
+   contains server.js. Choose Replace files. Keep your .env and node_modules.
+3. Run: node server.js
+4. Expect: [Prix] Dashboard runtime: Node.js (local mode)
+5. Open http://localhost:5173 and sign in again.
+No npm install or new secrets are required for this update.
+
+The remaining instructions below are only for a fresh folder/install.
+
+Already using Day3? Follow only these steps:
+
+1. In the OLD Prix terminal, press Ctrl+C once. Wait for shutdown.
+   Keep Docker Desktop open.
+
+2. Extract this ZIP to a NEW folder, for example:
+   D:\Prix v3\prix-v3-day3-fixed
+
+3. Copy your existing working .env into this new folder.
+   Do NOT replace it with .env.example or regenerate all keys.
+   Keep the same PostgreSQL password, database and user.
+
+4. Open CMD in the new folder (the one containing server.js).
+   Run:
+
+   npm install
+   node server.js
+
+5. Wait for:
+   [Prix] API connection and credentials verified.
+   Then Vite should show that the dashboard is ready.
+
+6. Open http://localhost:5173 in the browser.
+   Sign in with Discord again. Select your server.
+   Change the prefix, Save changes, then Reload to confirm it stayed saved.
+   Plan Maker: http://localhost:5173/owner (your owner account only).
+
+No separate bot/API installs, deploy command or extra start terminals needed.
+The existing prix-v3 Docker project and database volumes are reused.
+Never run 'docker compose down -v' or delete Docker volumes for this update.
+
+CHECK THESE VALUES ONLY IF STARTUP REPORTS A CONFIGURATION ERROR:
+
+API_PORT=3100
+PRIX_API_URL=http://127.0.0.1:3100
+DISCORD_REDIRECT_URI=http://localhost:5173/api/auth/callback
+
+Keep the same redirect URI in Discord Developer Portal -> OAuth2 -> Redirects.
+DASHBOARD_API_KEY and PRIX_DASHBOARD_API_KEY must have the same value.
+Never send your .env, token, client secret or service keys in chat/screenshots.
+
+If an error remains, copy the error CODE and Reference shown in the dashboard.
+The terminal prints the same reference without exposing credentials.
+Optional check while Prix is running: npm run doctor
+
+This package contains the complete Day3 project, including .env.example.
+Existing 15 categories / 225 command definitions are retained.
+Checkout is still a clearly labelled no-charge simulation.

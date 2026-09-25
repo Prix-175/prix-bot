@@ -1,0 +1,31 @@
+PRIX DAY22 — VALIDATION
+
+PASS: npm run build (strict TypeScript and production dashboard bundle).
+PASS: main integration suite: 604 passed, 12 intentional skips, 0 failures.
+PASS: backend suite: 18 checks.
+PASS: bot suite: 55 checks.
+PASS: shared suite: 8 checks (catalog expectation updated from 608 to 618).
+PASS: final targeted rerun: 21 checks, covering Day22 tickets/security,
+      built commercial-page behavior, registry contract and shared catalog.
+PASS: static command audit: 618 catalog actions, 45 roots, 116 help category
+      pages, no routing, argument, permission-label or help-size failures.
+
+Day22 tests use PGlite PostgreSQL with every migration and mocked Discord objects:
+- Setup reuses its panel; nonmanagers cannot create it.
+- New ticket channel denies @everyone and explicitly includes its opener/staff.
+- Open-ticket limit is enforced; action buttons store the message ID.
+- Copied controls, nonstaff claims/reopens and outsider transcript requests fail.
+- Command switches still apply to ticket buttons.
+- Claim, close, reopen and transcript paths work against persisted ticket state.
+- Server-owner permission gates security configuration.
+- Audit events ignore stale/unmonitored/owner/trusted actions.
+- Event deduplication and cooldowns survive service restart.
+- Dangerous editable roles alone are removed at the configured threshold.
+- Join bursts timeout recent human accounts, not old accounts.
+- Emoji/link/word filters work and honor staff/channel exemptions.
+- Checkout stays disabled and does not make commercial upstream calls.
+
+Not performed: real Discord gateway/permissions, Windows Docker Desktop launch,
+real-member raid drills, production load tests or authenticated browser UI QA.
+Do a small private-server test before enabling automatic containment on a large
+community. These results are not a security certification.

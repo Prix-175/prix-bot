@@ -1,0 +1,36 @@
+DAY18 VALIDATION
+
+PASS: npm run build (final source).
+PASS: root suite: 608 total, 607 passed, 0 failed, 1 optional Worker-runtime skip.
+PASS: backend 18 tests, bot 55 tests, shared 8 tests.
+PASS: new account access integration tests with PGlite PostgreSQL engine and real API routes:
+ - unauthorized/non-owner, body identity spoofing, strict request validation
+ - optimistic grant versions, owner catalog tier checks
+ - ten links, duplicate link, rejected eleventh link, SQL slot constraints
+ - other subscriber isolation, unlink, slot reuse
+ - same effective tier in bot/API; protected base settings on save
+ - expiry, revocation, regrant, saved configuration retention, legacy access conflict
+ - migration re-run without resetting data
+PASS: built dashboard route tests with mocked external Discord/API responses:
+ - signed OAuth session, guest rejection, same-origin checks
+ - fresh manager permission on link, missing-bot rejection
+ - subscriber unlink after permission loss, owner page isolation and page rendering
+
+PASS (Day18 follow-up): strict TypeScript check now has zero diagnostics. All eight
+previous errors were caused by inferred mixed command tuples and missing string-ID
+lookup types. Explicit shared CommandDefinition and CommandOption contracts resolve them.
+Runtime catalog and option values are byte-for-byte-equivalent as JSON to Day17
+(604 catalog entries); no command behavior was changed by these declarations.
+The root production build now includes the typecheck gate.
+
+Not performed here: Windows/Docker runtime, real Discord login/bot interaction,
+visual browser/mobile QA, multi-connection Postgres load/concurrency testing,
+production deployment, merchant account setup or any real payment/settlement.
+Database constraints and transactional locking are implemented, but load capacity
+and live payment readiness have not been claimed or certified.
+
+Command definitions/handlers/catalogs were not modified for this release.
+No real credentials were bundled; .env.example remains the setup template.
+
+Follow-up recheck: strict typecheck and gated build pass. Plan Maker, organization,
+account subscription and built dashboard authorization suites were rerun after the fix.

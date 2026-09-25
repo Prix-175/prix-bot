@@ -1,0 +1,33 @@
+PRIX DAY13 — PEHLE YE PADHO
+
+1. Purane Prix terminal me Ctrl+C dabao.
+2. ZIP ko NAYE folder me extract karo. Purane folder me files mix/replace mat karo.
+3. Inner prix-v3-day13 folder kholo: isme server.js, dashboard, backend aur bot milenge.
+4. Day12 ki WORKING .env copy karke server.js ke paas paste karo.
+   .env.example ko working .env ke upar copy mat karna.
+5. Docker Desktop kholo aur Engine running hone do.
+6. Isi root folder me CMD kholo, phir:
+
+   npm install
+   node server.js
+
+Bas. npm install dashboard + backend + bot, teeno ki dependencies install karega.
+Agli baar sirf:
+
+   node server.js
+
+Ya START-PRIX.bat double-click karo.
+Dashboard: http://127.0.0.1:5173/
+Stop: isi terminal me Ctrl+C ek baar.
+
+NEW ENV VALUE? Nahi. Day12 ki .env as-is use karo.
+DATABASE? Same Docker project naam aur same PostgreSQL/Redis volumes hain.
+Purane aur naye bot ko ek saath mat chalao. Docker volumes delete mat karna.
+
+CODE DHOONDHNA
+FILE-GUIDE.txt kholo. Specific command ke liye docs/COMMAND-FILES.txt me Ctrl+F.
+Example: bot/src/commands/moderation/ban.js
+Us file ke upar actual handler ka path comment me likha hai.
+
+Aaj sirf organization hui hai. Commands add/remove, prices, plans ya UI change nahi ki.
+Existing beta limitations bhi wahi hain. Fresh Discord login/command ka ek live check apne PC par kar lena.

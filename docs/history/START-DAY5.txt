@@ -1,0 +1,67 @@
+PRIX DAY 5 — WINDOWS UPDATE
+
+This update has 450 command actions across 24 current dashboard categories.
+It does NOT complete every action from the original 615-action plan.
+Read DAY5-UPDATE.md for the remaining scope.
+
+1. Press Ctrl+C once in the running Prix terminal.
+2. Keep a backup copy of your existing project folder.
+3. Extract this ZIP and open its prix-v3-day5 folder.
+4. Copy the CONTENTS into your existing project folder (the one with server.js).
+   Choose Replace. Keep your existing .env and node_modules.
+5. Open Docker Desktop and wait for Engine running.
+6. Open CMD in your existing project folder. Run:
+
+   notepad .env
+
+Add these lines at the bottom, filling your own values:
+
+BREVO_API_KEY=
+BREVO_SENDER_EMAIL=
+BREVO_SENDER_NAME=Prix
+SUPPORT_EMAIL=
+PUBLIC_WEBSITE_URL=http://localhost:5173
+
+BREVO_API_KEY: your Brevo API key (not an SMTP password).
+BREVO_SENDER_EMAIL: a sender email verified/authorized in your Brevo account.
+SUPPORT_EMAIL: your inbox that should receive all reports. It can be the same email.
+PUBLIC_WEBSITE_URL: keep localhost for your local test; use your HTTPS domain when hosted.
+
+7. Save Notepad, then run:
+
+   node server.js
+
+No extra terminal or dependency installation is needed when updating a working Day4 folder.
+For a NEW folder without node_modules, run npm install once before node server.js.
+The launcher applies migrations and deploys the new slash commands automatically.
+No database reset and no new Discord/API secrets are required.
+
+OPEN THESE PAGES:
+http://localhost:5173/             Public website with your logo and theme
+http://localhost:5173/dashboard    Server modules and commands
+http://localhost:5173/contact      Verify your email, submit help/bug/feedback
+http://localhost:5173/owner/email  Private support inbox and update emails
+http://localhost:5173/owner        Prices and command tier access
+
+FIRST TESTS:
+- /games addition, then /games answer text:<your answer>
+- /productivity task-add title:Revision text:Maths chapter
+- /economy daily, then /economy shop
+- /knowledge create title:Rules text:Our server rules (manager only)
+- /events create title:Community date:2026-09-27T18:30:00+05:30 text:Meetup
+- /embeds create title:Hello text:Welcome (Pro/Elite/Prime by default)
+Use /help or /commands on the website for exact options and examples.
+Prefix versions use the SAME paths: p!games addition, p!economy daily, etc.
+Private prefix results arrive by DM; use slash commands if your DMs are closed.
+
+BREVO TEST:
+Open /contact -> sign in -> enter YOUR email -> Send verification code -> Verify.
+Submit one help request. It is saved in PostgreSQL and email delivery is queued.
+The queue runs every 15 seconds while Prix API runs.
+Check SUPPORT_EMAIL and your own acknowledgement email (including Spam).
+For update emails, tick the opt-in box on /contact, then use /owner/email.
+User updates always include an unsubscribe link.
+A provider failure does not delete saved support reports.
+If Brevo is not configured, the bot and dashboard can still run; email stays unavailable.
+
+Real payment collection remains disabled. No card or UPI payments are taken by this update.

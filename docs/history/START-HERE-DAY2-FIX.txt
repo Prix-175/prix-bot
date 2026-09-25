@@ -1,0 +1,68 @@
+PRIX DAY2 - COMMAND & DASHBOARD UPDATE
+
+EXISTING WORKING DAY2 FOLDER (recommended)
+1. Stop the old Prix terminal with Ctrl+C. Keep Docker Desktop open.
+2. Back up your existing .env somewhere private.
+3. Extract this ZIP into a temporary folder. Copy its CONTENTS into your
+   existing prix-v3-day2 folder. Replace matching project files.
+   This ZIP has NO .env or node_modules: keep your existing ones.
+   Do not delete Docker volumes. No database reset is needed.
+4. In the prix-v3-day2 terminal, run:
+
+   node server.js
+
+   Dependencies have not changed; npm install is not required for this update
+   if the old folder already worked. If using a fresh extracted folder,
+   copy your existing .env into it and run npm install once first.
+
+5. Open http://localhost:5173 and hard-refresh with Ctrl+F5.
+6. Enter OWNER_ACCESS_KEY from your .env (NOT BOT_TOKEN).
+7. Click a category -> edit/toggle commands -> Save changes.
+   Bot appearance contains the prefix, default embed colour and footer.
+8. Plan Maker is in the left sidebar and has a card on the categories page.
+   Direct address: http://localhost:5173/owner
+
+ROLE CREATE TEST
+The old defaults place roles.create in PRO. To enable it for FREE:
+Plan Maker -> Command access -> search roles.create -> tick FREE -> Save.
+Go back to Dashboard and Reload so tier badges update.
+
+In Discord (assuming your saved prefix is p!):
+   p!create role name:"VIP Members" color:#7955ef
+   p!roles create name:"VIP Members" color:#7955ef
+   /roles create name:VIP color:#7955ef
+   /create role name:VIP color:#7955ef
+
+Prix needs Manage Roles. Move the Prix role above roles it should manage.
+You also need Manage Roles or a configured Prix role-manager role.
+Creating a role without a name now shows usage instead of silently failing.
+
+PREFIX CHECK
+Root .env: ENABLE_PREFIX_COMMANDS=true
+Discord Developer Portal -> your application -> Bot -> Message Content Intent ON.
+Use the actual saved prefix. /help and p!help show usage and category menus.
+Multiword arguments: quote them. Example: reason:"Repeated spam" confirm:true
+Use name:value to skip optional arguments. Duplicate command names need a group.
+Custom aliases are prefix-only. Slash command names are not renamed per server.
+
+SAVING & TESTING
+Switches, cooldowns, aliases, channel/role restrictions and response appearance
+apply to BOTH prefix and slash. They never bypass Discord permissions or tiers.
+If Redis is unavailable, changes wait for the configured cache TTL (default 60s).
+Sensitive prefix results (warnings, cases, blocked words) are sent by DM.
+If DMs are blocked, use slash for private replies instead.
+Only fun slash responses are public by default; most staff/tool replies are private.
+
+SCOPE
+7 existing categories, 105 unique grouped commands + compatibility shortcuts.
+No new architecture. PostgreSQL, Redis, bot, API, dashboard remain in place.
+Payment collection is DISABLED. Prices and fixed 20% promos are configuration.
+Ticket panel publishing, transcripts, auto-close and self-role panels are not
+implemented in Day2; their unfinished controls are not presented as working.
+Only blockedWords is currently enforced among the stored commercial numeric
+limits. Other limits are reserved; command entitlement switches are enforced.
+This is a LOCAL OWNER dashboard, not a public customer site. Keep it on localhost.
+Discord OAuth, customer authorization and production hardening are still needed.
+
+Do not share .env, owner keys or bot tokens. Daily startup remains node server.js.
+Ctrl+C stops the launcher and containers without deleting their volumes.

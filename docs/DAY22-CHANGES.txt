@@ -1,0 +1,49 @@
+PRIX DAY22 — RELEASE NOTES
+
+- Public branding: Prix is a free-to-use Discord bot.
+- Dashboard: removed active tier pills, Free access badges, paid-availability
+  filters, plan counts and plan-expiry recommendations. Setup and owner screens
+  use ordinary server/website settings labels. Commercial pages show bot setup.
+- Current policy views explain the no-payment service; earlier commercial
+  policy source and any transaction rights are retained.
+- No billing code, saved plans or promo definitions were deleted. Day20's
+  FREE_ACCESS_MODE remains true and commercial API endpoints remain disabled.
+- !ticket setup / /ticket setup posts or refreshes one persistent support panel.
+- Ticket welcome messages include Claim, Close, Transcript and Reopen buttons.
+  Button identity is checked against guild, channel and stored message ID.
+- /ticket controls adds or replaces controls in existing ticket channels.
+- /ticket transcript exports up to the latest 500 messages for opener/staff.
+- Added emoji flooding detection and common bare-domain link recognition.
+  Existing word, invite, mention, capitals, rate and duplicate filters remain.
+- Added server-owner-controlled anti-raid/anti-nuke with verified event counters,
+  persisted deduplication/cooldowns, optional containment and private alert logs.
+- Added AutoMod/ticket setup guidance inside the dashboard.
+- Migration 019 is additive: a ticket control message ID and two security tables.
+- All earlier Day21 reminder, short record number and announcement changes stay.
+
+FILES TO EDIT
+shared/src/catalog/day22.js                  New command metadata/options
+bot/src/commands/tickets/setup.js            Quick setup command entry
+bot/src/handlers/tickets/setup.js            Panel creation/refresh
+bot/src/handlers/tickets/commands.js         Ticket channel/actions/transcript
+bot/src/handlers/tickets/controls.js         Durable button routing
+bot/src/handlers/automod/security.js         Owner security configuration
+bot/src/services/server-security.js         Raid/nuke event processing
+bot/src/handlers/automod/message-filter.js   Emoji/link/word detection
+backend/src/schemas/settings.js             Validated emoji setting
+shared/src/settings.js                     Shared settings defaults
+shared/src/access-mode.js                  Preserved disabled billing switch
+
+The catalog contains 618 actions / 24 categories / 45 slash roots, with 623
+command entry files including standalone commands/aliases. This is routing
+coverage, not a claim that every action is fully implemented. Earlier known
+limitations remain: 3 games in development and 7 limited actions. See
+shared/src/command-readiness.js and docs/audits/COMMAND-AUDIT.json.
+
+Saved custom owner-written website text is not overwritten. If you previously
+wrote plan sales text yourself, change it in Owner settings -> Website settings.
+
+SETUP AND LIMITATIONS
+START-DAY22.txt and docs/DAY22-USAGE.txt contain the exact commands and needed
+Discord permissions/intents. Filters/security are opt-in and need an online bot.
+No server can be guaranteed fully secure by a Discord bot.

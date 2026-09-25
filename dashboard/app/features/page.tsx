@@ -1,0 +1,4 @@
+import {PublicHeader,PublicFooter} from '@/components/prix/public-site';
+import {COMMAND_CATEGORIES,COMMAND_CATALOG} from '../../../shared/src/command-catalog.js';
+import Link from 'next/link';
+export default function Features(){return <div className="public-shell"><PublicHeader/><main className="public-page"><p className="public-kicker">PRIX FEATURES</p><h1>One dashboard for your server tools.</h1><p>{COMMAND_CATALOG.length} catalog commands across {COMMAND_CATEGORIES.length} categories. Availability depends on server settings, Discord permissions and plan rules.</p><div className="overview17-grid">{COMMAND_CATEGORIES.map(c=><article key={c.id}><h2>{c.emoji} {c.name}</h2><p>{c.description}</p><Link href={'/commands?category='+c.id}>Browse commands →</Link></article>)}</div><p><Link href="/plans">Compare saved plans</Link> · <Link href="/servers">Manage your servers</Link></p></main><PublicFooter/></div>;}
