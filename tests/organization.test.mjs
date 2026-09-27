@@ -16,27 +16,29 @@ const stable = value => value && typeof value === "object"
   : value;
 const hash = value => createHash("sha256").update(JSON.stringify(stable(value))).digest("hex");
 
-test("Day22 command layout matches the reviewed release contract", async () => {
+test("Existing Day22 command layout remains unchanged after adding chatpack", async () => {
   const saved = JSON.parse(await readFile(new URL("./fixtures/day22-contract-hashes.json", import.meta.url)));
   const registry = createRegistry();
   const slash = registry.json();
   assert.equal(slash.find(c => c.name === "server").description, "Show server name, logo, banner, channels, roles and members.");
   // Day14 only changes this public description; compare the rest to the original contract.
   slash.find(c => c.name === "server").description = "Show current Prix configuration for this server.";
+  slash.find(c=>c.name==="moderation").options = slash.find(c=>c.name==="moderation").options.filter(o=>o.name!=="chatpack");
+  const withoutChatpack = value => Array.isArray(value) ? value.filter(v=>v!=="moderation.chatpack" && v?.id!=="moderation.chatpack").map(withoutChatpack) : value && typeof value === "object" ? Object.fromEntries(Object.entries(value).filter(([k])=>k!=="moderation.chatpack").map(([k,v])=>[k,withoutChatpack(v)])) : value;
   const values = {
     commands: COMMAND_CATALOG, categories: COMMAND_CATEGORIES, options: COMMAND_OPTIONS,
     slash, settings: DEFAULT_GUILD_SETTINGS, commercial: DEFAULT_COMMERCIAL_CATALOG,
     groups: registry.list().map(command => ({ name: command.data.name, moduleKey: command.moduleKey, cooldownMs: command.cooldownMs,
       hasPrefix: typeof command.executePrefix === "function", hasAutocomplete: typeof command.autocomplete === "function" })),
   };
-  for (const [name, value] of Object.entries(values)) assert.equal(hash(value), saved[name], `${name} changed during organization`);
+  for (const [name, value] of Object.entries(values)) assert.equal(hash(withoutChatpack(value)), saved[name], `${name} changed during organization`);
 });
 
 test("All 24 category folders and every catalog entry are loaded by the live registry", async () => {
   const directory = new URL("../bot/src/commands/", import.meta.url);
   const folders = (await readdir(directory, { withFileTypes: true })).filter(entry => entry.isDirectory()).map(entry => entry.name).sort();
   assert.deepEqual(folders, COMMAND_CATEGORIES.map(category => category.id).sort());
-  assert.equal(commandEntries.length, 623);
+  assert.equal(commandEntries.length, 624);
   for (const definition of COMMAND_CATALOG) {
     const file = new URL(`${definition.category}/${definition.id.split(".")[1]}.js`, directory);
     const { command } = await import(file.href);

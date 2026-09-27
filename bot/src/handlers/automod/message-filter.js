@@ -1,5 +1,5 @@
 /* automod ka message filter handler. Interaction se input leta hai aur result/reply deta hai. */
-import { PermissionFlagsBits } from "discord.js";
+import { isMessageFilterExempt } from './exemptions.js';
 const linkPattern = /https?:\/\/|\bwww\.|\b(?:[a-z0-9-]+\.)+(?:com|net|org|gg|io|co|in|xyz|app|dev|me|ru|uk)(?:\b|\/)/i;
 const invitePattern = /(?:discord\.gg|discord(?:app)?\.com\/invite)\//i;
 export function countEmojis(content) {
@@ -11,8 +11,7 @@ export function countEmojis(content) {
 export async function inspectMessage(message, settings) {
   const rule = settings.automod;
   if (!rule?.enabled || !message.guild || !message.member || !message.content) return false;
-  if (message.member.permissions.has(PermissionFlagsBits.ManageMessages)) return false;
-  if (rule.exemptChannelIds.includes(message.channelId) || rule.exemptRoleIds.some(id => message.member.roles.cache.has(id))) return false;
+  if (isMessageFilterExempt(message, settings)) return false;
   const lower = message.content.toLocaleLowerCase("en-IN");
   let reason = "";
   if (rule.blockedWords.some(phrase => phrase && lower.includes(phrase.toLocaleLowerCase("en-IN")))) reason = "blocked phrase";else if (rule.blockInvites && invitePattern.test(message.content)) reason = "Discord invite";else if (rule.blockLinks && linkPattern.test(message.content)) reason = "external link";else if (rule.maxMentions > 0 && message.mentions.users.size + message.mentions.roles.size > rule.maxMentions) reason = "too many mentions";else if (rule.maxEmojis > 0 && countEmojis(message.content) > rule.maxEmojis) reason = "emoji flooding";else if (rule.capsPercentage > 0) {

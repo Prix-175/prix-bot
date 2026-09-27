@@ -11,7 +11,7 @@ import "../styles/public-site.css";
 import "../styles/prix-orbit.css";
 export const metadata: Metadata = {
   title: "Prix Control Center",
-  description: "Configure Prix modules, commands, permissions and plan limits.",
+  description: "Configure Prix modules, commands, permissions and messages.",
   other: {
     "codex-preview": "development"
   },
@@ -33,3 +33,5 @@ export default function RootLayout({
 import "../styles/day17.css";
 
 import '../styles/day18.css';
+
+import "../styles/public-update.css";

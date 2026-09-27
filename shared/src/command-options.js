@@ -23,6 +23,7 @@ const bool = (name, description, required = true) => option("boolean", name, des
 /** @type {Record<string, import("./command-types").CommandOption[]>} */
 export const COMMAND_OPTIONS = {
   ...DAY22_OPTIONS,
+  "moderation.chatpack": [text("action", "Start or stop this server's message pack", false, {choices:["start","stop"]}), text("text", "Message text (required to start; mentions will not notify)", false, {maxLength:500}), integer("count", "Number of messages, maximum 5", false, {min:1,max:5}), integer("interval", "Seconds between messages, minimum 5", false, {min:5,max:30})],
   ...DAY10_OPTIONS,
   "roles.permissions": [{
     type: "role",

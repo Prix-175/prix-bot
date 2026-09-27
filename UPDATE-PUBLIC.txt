@@ -1,0 +1,129 @@
+PRIX PUBLIC UPDATE — 26 SEPTEMBER 2026
+
+IS ZIP ME KYA HAI
+Complete current project + ready-to-upload frontend/dist.
+Current Render/InfinityFree architecture is retained. No database reset or new
+secret is needed. Billing code remains disabled; it has not been deleted.
+
+CHANGES
+1. Moderation > Chat packer
+   !chatpack text:"Server notice" count:3 interval:5
+   !chatpack action:stop
+   /moderation chatpack action:start text:Notice count:3 interval:5
+   /moderation chatpack action:stop
+   Replace ! with your saved prefix. !chatpacker also works.
+   Manage Messages + View Channel + Send Messages are required in the channel.
+   Max 5 posts, 5–30 seconds apart; first post is delayed too. Max one active
+   pack per server, then a 60-second server cooldown. Stop button included.
+   No DM delivery and no notification pings. Jobs end on restart; they do not
+   replay later. Permissions are rechecked before each post. An in-flight
+   Discord send may complete after Stop is pressed. Only use in an appropriate
+   server channel, e.g. a staff-approved announcement/test channel.
+
+2. Staff message-filter bypass
+   Server owner and members with Administrator, Manage Server, Manage Messages,
+   Moderate Members, Kick Members or Ban Members bypass Prix message filters:
+   links/invites, bad words, emoji, caps, mention, burst and duplicate checks.
+   A role merely named 'Mod' is NOT enough. Additional trusted roles can be
+   added with /automod exempt-role or Dashboard > AutoMod > Category settings.
+   This does not change Discord's own AutoMod rules, bot command permissions,
+   role hierarchy, anti-raid or anti-nuke containment. Those checks stay active.
+
+3. Clearer dashboard
+   Overview: live snapshot, prefix, enabled modules, command usage, setup
+   checklist, quick actions, recent activity, guide and support buttons.
+   Category cards: explicit 'Open commands & settings' labels.
+   Command rows: visible Configure/Close settings + Copy name buttons.
+   Category toolbar: Category settings, Embed editor and Logs shortcuts.
+   Tickets and AutoMod include quick copy buttons for relevant setup commands.
+   AutoMod settings explain the staff exemption behavior.
+
+4. Free public website
+   Removed refund/cancellation from footer, legal index, policy navigation,
+   privacy purchase section and owner website editor while free mode is on.
+   Existing /refunds bookmarks open the policy index.
+   Features/setup pages no longer promote plans in free mode.
+   Paid policies/code remain stored for a future intentional billing release.
+
+UPLOAD — EXISTING DEPLOYMENT
+1. Extract this ZIP somewhere separate first.
+2. Copy the CONTENTS of its prix-complete folder into your existing:
+   D:\Prix v3\prix-deployment\prix-complete
+   Choose Replace for project files. Keep your existing .git folder and .env.
+   This ZIP contains no real .env. Do NOT run git init again.
+3. In CMD:
+   cd /d "D:\Prix v3\prix-deployment\prix-complete"
+   git status --short
+   git add .
+   git commit -m "Add staff filter bypass and public dashboard update"
+   git push origin main
+4. Render uses your existing build/start commands. Let auto-deploy finish, or
+   choose Manual Deploy > Deploy latest commit if auto-deploy is disabled.
+5. New PREFIX commands work after the new bot starts. For SLASH registration,
+   set DEPLOY_SLASH_COMMANDS=true in Render Environment and deploy once.
+   - TEST_GUILD_ID filled: updates that test server only.
+   - TEST_GUILD_ID blank: updates global commands for public servers.
+   If you previously registered a test-server command set, update it first
+   with its existing TEST_GUILD_ID. Then blank TEST_GUILD_ID and deploy once
+   more with DEPLOY_SLASH_COMMANDS=true to update global commands as well.
+   After successful registration, set DEPLOY_SLASH_COMMANDS=false again.
+   This avoids re-registering commands on every normal startup.
+6. InfinityFree File Manager: upload the CONTENTS of frontend/dist into htdocs.
+   Upload the assets folder, index.html, prix-config.js and .htaccess too.
+   Do not upload the entire source project or a real .env to htdocs.
+   Public API URL is already https://prix-bot.onrender.com in prix-config.js.
+   Do not change your working OAuth redirect, database URL or Render secrets.
+7. Open https://prix.wuaze.com and press Ctrl+Shift+R for a hard refresh.
+
+QUICK LIVE CHECK
+- Dashboard > Overview: open AutoMod, Tickets, Embed editor and Logs.
+- AutoMod > Category settings: review the staff exemption note; save any edits.
+- Test blocked links with a non-staff account, then an authorized moderator.
+- In a staff-approved test channel run !chatpack text:"Test notice" count:2.
+- Press Stop before the first message; then check the final status and Logs.
+- Confirm a member without Manage Messages cannot use it.
+- Open Features, Privacy and Legal: no plan/refund navigation should appear.
+- Prefix save still works; existing prefix stays unchanged.
+
+WHERE TO EDIT LATER
+bot/src/commands/moderation/chatpack.js
+  Command entry; both prefix and slash reach the same moderation handler.
+bot/src/services/chat-packs.js
+  Repeat job, stop control, permission checks, audit and fixed safety limits.
+bot/src/handlers/automod/exemptions.js
+  Shared staff exemption rules; used by message-filter.js and spam-filter.js.
+shared/src/command-catalog.js + shared/src/command-options.js
+  Command name/help/arguments. New slash metadata needs command registration.
+bot/src/handlers/routing/prefix-router.js
+  Short names: chatpack and chatpacker.
+dashboard/components/prix/overview/server-overview.tsx
+  Overview copy, cards and working navigation actions.
+dashboard/components/prix/prix-dashboard.tsx
+  Category/command buttons and AutoMod settings explanation.
+dashboard/components/prix/copy-command-button.tsx
+  Reusable clipboard button with manual-copy fallback.
+dashboard/styles/public-update.css
+  Overview layout, colors, spacing and narrow-screen rules.
+dashboard/components/prix/public-site.tsx
+  Public header/footer.
+dashboard/lib/legal-policies.ts + dashboard/components/prix/legal-center.tsx
+  Stored policy text and public free-mode policy presentation.
+dashboard/app/features/page.tsx + dashboard/components/prix/setup-flow.tsx
+  Features and setup links.
+frontend/public/prix-config.js
+  Public Render API origin only. Rebuild frontend after source/UI changes.
+
+Future frontend edits: run npm run build:split locally, then upload the new
+frontend/dist contents. A Git push updates Render; it does not upload files
+to InfinityFree for you.
+
+CHECKS PERFORMED
+- 65 focused tests passed: staff/ordinary-member behavior, chat-pack limits,
+  stop, permissions, audit failure, delivery failure, shutdown, command routing,
+  existing release contract, Render startup and rendered public UI.
+- Frontend TypeScript check and static frontend/API build passed.
+- Isolated HTTP integration passed: login handoff, authorized server list,
+  prefix persistence through API + SQL, owner access and logout revocation.
+- No live Discord messages were sent by these tests. Browser visual testing
+  could not run because Chromium is absent here; check mobile/desktop layout
+  after upload. This is not a claim of zero bugs or a full security audit.

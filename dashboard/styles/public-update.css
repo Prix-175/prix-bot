@@ -1,0 +1,51 @@
+/* Public dashboard: visible actions, readable cards and narrow-screen layouts. */
+.prix-overview-public {display:grid;gap:24px;min-width:0}
+.prix-overview-hero {display:flex;align-items:center;justify-content:space-between;gap:24px;padding:30px;border:1px solid #7160bb55;border-radius:22px;background:radial-gradient(ellipse at top right,#29327570,transparent 65%),linear-gradient(125deg,#17112d,#101624)}
+.prix-overview-hero h1 {font-size:clamp(24px,3vw,34px);letter-spacing:-.035em;line-height:1.2;margin:10px 0;color:#f5f2ff}
+.prix-overview-hero p {color:#bbb6cd;max-width:620px;line-height:1.6}
+.prix-overview-checked {display:block;font-size:12px;color:#aaa5bb;margin-top:18px}
+.prix-overview-public .overview17-cards {margin:0;grid-template-columns:repeat(4,minmax(0,1fr))}
+.prix-overview-public .overview17-cards article {min-width:0;border-radius:16px;padding:22px;background:#111523}
+.prix-overview-public .overview17-cards strong {overflow-wrap:anywhere}
+.prix-overview-public .overview17-cards .prix-online {color:#66dfc3;text-transform:capitalize}
+.prix-overview-public .overview17-cards button {text-align:left;color:#bbb0ff;cursor:pointer}
+.prix-overview-section-title {display:flex;align-items:center;justify-content:space-between;gap:14px;flex-wrap:wrap;margin-bottom:16px}
+.prix-overview-section-title h2,.prix-overview-help h2 {font-size:18px;font-weight:650;margin:0}
+.prix-overview-section-title a {display:flex;gap:6px;align-items:center;font-size:13px;color:#c0b4ff}
+.prix-quick-actions {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.prix-quick-action {display:flex;align-items:center;gap:14px;padding:20px;text-align:left;border:1px solid #ffffff17;background:#111523;border-radius:16px;cursor:pointer;min-width:0;transition:background .15s,border-color .15s}
+.prix-quick-action:hover {background:#1c1b34;border-color:#9780ff88}
+.prix-quick-action>span:nth-child(2) {flex:1;min-width:0}
+.prix-quick-action b {display:block;font-size:14px;color:#f3efff}
+.prix-quick-action small {display:block;font-size:12px;color:#aaa8bf;line-height:1.6;margin-top:5px}
+.prix-action-icon {display:grid;place-items:center;flex-shrink:0;width:42px;height:42px;border-radius:12px;color:#b7a7ff;background:linear-gradient(135deg,#7960e22c,#4cbbec22)}
+.prix-action-icon svg {width:21px;height:21px}
+.prix-quick-action>svg {color:#a99de0;flex-shrink:0}
+.prix-overview-public .overview17-grid {margin:0;align-items:start}
+.prix-overview-public .overview17-grid>article {border-radius:16px;padding:24px;min-width:0}
+.prix-overview-public .overview17-task {width:100%;cursor:pointer;gap:16px;text-align:left}
+.prix-overview-public .overview17-task small {display:block;color:#9895ac;margin:4px 0 0 19px}
+.prix-overview-command {display:flex;justify-content:space-between;align-items:center;gap:14px;padding:14px 0;border-bottom:1px solid #ffffff12}
+.prix-overview-command b {display:block;font-size:13px;font-weight:500}
+.prix-overview-command code {display:block;color:#bdb1f5;margin-top:5px;font-size:12px;overflow-wrap:anywhere}
+.prix-copy-control {display:inline-flex;align-items:center;gap:8px;flex-wrap:wrap;max-width:100%}
+.prix-copy-control code {white-space:normal;overflow-wrap:anywhere;font-size:12px}
+.prix-usage-action {display:block;width:100%;padding:12px 0;text-align:left;cursor:pointer}
+.prix-usage-action>span {display:flex;justify-content:space-between;gap:12px;font-size:13px}
+.prix-usage-action>span>span {color:#aca3c9}
+.prix-usage-action progress {display:block;width:100%;height:5px;margin-top:9px;accent-color:#9777ef;border:0;border-radius:10px;overflow:hidden}
+.prix-usage-action progress::-webkit-progress-bar {background:#242337}
+.prix-usage-action progress::-webkit-progress-value {background:linear-gradient(90deg,#695ce4,#51b3ef)}
+.prix-overview-help {display:flex;align-items:center;gap:14px;flex-wrap:wrap;padding:24px;border:1px solid #ffffff17;border-radius:16px;background:#111523}
+.prix-overview-help>div {flex:1;min-width:180px}
+.prix-overview-help p {font-size:13px;color:#aaa5bc;margin-top:7px}
+.prix-category-actions {display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:16px 0}
+.prix-settings-anchor {scroll-margin-top:110px}
+.prix-command-summary {flex-wrap:wrap;gap:10px}
+.prix-command-summary .prix-command-title {flex:1;min-width:180px}
+.prix-command-summary button {cursor:pointer}
+.prix-category-footer b {display:inline-block;margin-top:7px;color:#c4b3ff;font-size:12px}
+.prix-overview-public button:focus-visible,.prix-overview-public a:focus-visible {outline:2px solid #b2a0ff;outline-offset:4px}
+@media(max-width:1100px){.prix-quick-actions{grid-template-columns:repeat(2,minmax(0,1fr))}.prix-overview-public .overview17-cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.prix-overview-hero{align-items:flex-start;flex-direction:column;padding:22px}.prix-quick-actions{grid-template-columns:1fr}.prix-overview-public .overview17-grid{grid-template-columns:1fr}.prix-overview-public .overview17-cards article{padding:16px}.prix-overview-help{padding:20px}.prix-command-summary .prix-command-title{min-width:150px}.prix-overview-command{flex-wrap:wrap}}
+@media(prefers-reduced-motion:reduce){.prix-quick-action{transition:none}}

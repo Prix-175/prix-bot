@@ -3,6 +3,7 @@ import {handleTicketControl} from "./handlers/tickets/controls.js";
 import {BoundedQueue} from "../../shared/src/runtime/bounded-queue.js";
 import {startHeartbeat} from "../../shared/src/runtime/heartbeat.js";
 /* Bot ka main start point. Discord login aur message/button events yahan judte hain. */
+import { createChatPacks } from "./services/chat-packs.js";
 import { handleBetaButton } from "./handlers/management/beta-notice.js";
 import { handleGameButton } from "./handlers/games/buttons.js";
 import { startDay9Runtime } from "./services/workers/games-and-moderation.js";
@@ -61,6 +62,7 @@ const services = {
   cooldowns,
   metrics
 };
+services.chatPacks = createChatPacks(services);
 let healthServer;
 let communityWorkers;
 let stopping = false;
@@ -115,6 +117,7 @@ client.on(Events.InteractionCreate, async interaction => {
   }
   if (interaction.isButton() || interaction.isModalSubmit()) {
     try {
+      if (interaction.isButton() && await services.chatPacks.handleButton(interaction)) return;
       if (await handleBetaButton(interaction)) return;else if (interaction.customId.startsWith("prix:help:")) await handleHelpMenu(interaction, await settingsCache.get(interaction.guildId), services);else if (await handleTicketControl(interaction,services)) return;else if (!(await handleGameButton(interaction, services)) && !(await handleDay7Panel(interaction, services))) await handleTemplateAction(interaction, services);
     } catch (error) {
       await safeReply(interaction, {
@@ -270,7 +273,7 @@ async function shutdown(signal, exitCode = 0) {
   commandQueue.close();
   const forcedExit = setTimeout(() => process.exit(1), 10_000).unref();
   await heartbeat.close();
-  await Promise.allSettled([communityWorkers?.close(), services.day7?.close(), services.day9?.close(), services.security?.close()]);
+  await Promise.allSettled([services.chatPacks.close(), communityWorkers?.close(), services.day7?.close(), services.day9?.close(), services.security?.close()]);
   await Promise.allSettled([client.destroy(), settingsCache.close(), commercialCache.close(), metrics.close(), healthServer?.close(), database.close()]);
   clearTimeout(forcedExit);
   process.exit(exitCode);

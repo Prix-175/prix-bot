@@ -1,0 +1,33 @@
+Changed/new source files compared with the Free Beta ZIP:
+
+UPDATE-PUBLIC.txt
+bot/src/commands/moderation/chatpack.js
+bot/src/commands/moderation/index.js
+bot/src/handlers/automod/exemptions.js
+bot/src/handlers/automod/message-filter.js
+bot/src/handlers/automod/spam-filter.js
+bot/src/handlers/moderation/commands.js
+bot/src/handlers/routing/prefix-router.js
+bot/src/index.js
+bot/src/services/chat-packs.js
+dashboard/app/features/page.tsx
+dashboard/app/layout.tsx
+dashboard/app/refunds/page.tsx
+dashboard/components/owner/website-editor.tsx
+dashboard/components/prix/copy-command-button.tsx
+dashboard/components/prix/legal-center.tsx
+dashboard/components/prix/overview/server-overview.tsx
+dashboard/components/prix/prix-dashboard.tsx
+dashboard/components/prix/public-site.tsx
+dashboard/components/prix/setup-flow.tsx
+dashboard/lib/legal-policies.ts
+dashboard/styles/public-update.css
+frontend/public/prix-config.js
+frontend/src/main.tsx
+shared/src/command-catalog.js
+shared/src/command-options.js
+tests/organization.test.mjs
+tests/public-update-ui.test.mjs
+tests/public-update.test.mjs
+
+Also rebuilt frontend/dist and gateway/dist.

@@ -48,6 +48,7 @@ export const moderationCommand = {
   }) {
     const subcommand = interaction.options.getSubcommand();
     const pool = services.database.pool;
+    if (subcommand === "chatpack") return services.chatPacks.execute(interaction);
     if (["warn", "warnings", "clear-warnings", "timeout", "untimeout", "cases", "case"].includes(subcommand)) guard(interaction, "ModerateMembers");
     // kick command ka kaam yahan hota hai.
     if (subcommand === "kick") guard(interaction, "KickMembers");

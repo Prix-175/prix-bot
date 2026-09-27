@@ -1,5 +1,5 @@
 /* automod ka spam filter handler. Interaction se input leta hai aur result/reply deta hai. */
-import { PermissionFlagsBits } from 'discord.js';
+import { isMessageFilterExempt } from './exemptions.js';
 import { state, saveState, say } from '../../utils/content-helpers.js';
 const configs = new Map(),
   bursts = new Map();
@@ -47,9 +47,8 @@ export async function shield({
   return say(settings, 'Spam protection', `Message bursts: ${d.enabled ? 'on' : 'off'}\nRepeated messages: ${d.duplicates ? 'on' : 'off'}\nLimit: ${d.limit} messages / ${d.seconds}s.\nThe AutoMod module must be enabled. Staff and configured exemptions are respected.`);
 }
 export async function inspectBurst(message, settings, pool) {
-  if (!settings.modules.automod || message.author.bot || !message.member || message.member.permissions.has(PermissionFlagsBits.ManageMessages)) return false;
-  const rule = settings.automod;
-  if (rule.exemptChannelIds.includes(message.channelId) || rule.exemptRoleIds.some(id => message.member.roles.cache.has(id))) return false;
+  if (!settings.modules.automod || message.author.bot || !message.member) return false;
+  if (isMessageFilterExempt(message, settings)) return false;
   let entry = configs.get(message.guildId);
   if (!entry || entry.until < Date.now()) {
     const d = (await pool.query("SELECT data FROM prix_member_state WHERE guild_id=$1 AND user_id=$1 AND kind='shield'", [message.guildId])).rows[0]?.data || {};

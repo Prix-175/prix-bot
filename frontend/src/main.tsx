@@ -26,3 +26,5 @@ async function start(){
  root.render(<PublicRuntimeProvider><NavigationBar/><BetaNotice/>{content}</PublicRuntimeProvider>);
 }
 void start();
+
+import "../../dashboard/styles/public-update.css";

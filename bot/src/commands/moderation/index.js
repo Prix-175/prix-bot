@@ -22,7 +22,10 @@ import { command as command18 } from "./nickname.js";
 import { command as command19 } from "./cases.js";
 import { command as command20 } from "./case.js";
 
+import { command as chatpack } from "./chatpack.js";
+
 export const commands = [
+  chatpack,
   command0, // /modtools tempban
   command1, // /modtools tempbans
   command2, // /modtools cancel-tempban

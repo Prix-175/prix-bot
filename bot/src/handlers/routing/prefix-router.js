@@ -49,6 +49,8 @@ export function resolvePrefix(input, settings = {}) {
   const head = tokens[0].toLowerCase(),
     second = tokens[1]?.toLowerCase();
   const shortcuts = {
+    chatpack: "moderation.chatpack",
+    chatpacker: "moderation.chatpack",
     trivia: 'games.play-trivia',
     xo: 'games.play-xo',
     rps: 'games.play-rps',
